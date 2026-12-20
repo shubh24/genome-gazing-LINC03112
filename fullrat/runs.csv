@@ -1,0 +1,2 @@
+run,species,bytes,expected_bytes,prefix_md5,complete_md5_match,reads,expected_reads,matches,distinct_reads,positions_covering_35
+SRR9596299,Rattus norvegicus,627786997,627786997,c5ee6b8bdcbb234068c1e04683830b1c,True,31248323,31248323,124,91,63

@@ -1,0 +1,605 @@
+a score=2496980.000000
+s hg38.chrX                      2584025 37 + 156040895 T----CAG--ATG----CCGT--GG---TCACAG---TCCACATCGCGGCAGATG
+s panTro4.chrX                   2496319 37 + 156848144 T----CAG--ATG----CCGT--GG---TCACAG---TCCACATCGCGGCAGATG
+i panTro4.chrX                 C 0 C 0
+s ponAbe2.chrX                   2187727 37 + 156195299 T----CAG--ATG----CCGT--GG---TCACAG---TCCACATCGCGGCAGATG
+i ponAbe2.chrX                 C 0 C 0
+s nomLeu3.chrX                    823057 37 + 141252148 T----CAG--ATG----CCGT--GG---TCACAG---TCCACATCGCGGCAGATG
+i nomLeu3.chrX                 C 0 C 0
+s macFas5.chrX                    197979 37 + 152835861 T----CAG--ATG----CCAT--GG---TCGCAG---TCCACATCGCGGCAGATG
+i macFas5.chrX                 C 0 C 0
+s chlSab2.chrX                    708850 37 + 130038232 T----CAG--ATG----CCAT--GG---TCGCAG---TCCACATCGCGGCAGATG
+i chlSab2.chrX                 C 0 C 0
+s otoGar3.GL873584               1713081 37 +  11138919 T----CAG--ATG----CCGT--GG---TCGCAG---TCCACATCTCGGCAGATG
+i otoGar3.GL873584             C 0 C 0
+s hetGla2.JH602147               1118105 37 +   7591030 T----CAC--AGG----CCGT--GG---TCGCAG---TCCACATCGCGGCAGATG
+i hetGla2.JH602147             C 0 C 0
+s orcOrc1.KB316854              14351776 37 -  21612454 T----CAG--ATG----CCGT--GG---TCGCAG---TCCACATCGCGGCAGATG
+i orcOrc1.KB316854             C 0 C 0
+s canFam3.chrX                   1358606 37 + 123869142 T----CAG--ATG----CCGT--GG---TCGCAG---TCCACATAAAGGCAGATG
+i canFam3.chrX                 C 0 C 0
+s odoRosDiv1.KB228985            1473585 37 +   2646752 T----CAG--ATC----CCGT--GG---TCGCAG---TCCACATCGCGGCAGATG
+i odoRosDiv1.KB228985          C 0 C 0
+s loxAfr3.scaffold_170            609700 37 -    805605 T----CAG--ATG----CCGT--GG---TCGCAG---TCCACGTCGCGGCAGATG
+i loxAfr3.scaffold_170         C 0 I 848
+s chrAsi1.JH823628               1687382 37 +   2139641 T----CAG--ATG----CCGT--GG---TCACAG---TCCACGTCGCGGCAGATG
+i chrAsi1.JH823628             C 0 C 0
+s dasNov3.JH574807                 55008 37 -   1140149 T----CAG--ATC----CCGT--GG---TCGCAG---TCCACATCTCGGCAGATG
+i dasNov3.JH574807             C 0 C 0
+s monDom5.chr7                 213299861 37 - 260857928 T----CAG--ATG----CCGT--GG---TCGCAA---TCCACATCGCGGCAGATG
+i monDom5.chr7                 C 0 C 0
+s sarHar1.chr3_GL849822_random    244567 37 -   1195144 T----CAG--ATG----CCGT--GG---TCGCAA---TCCACATCGCGGCAGATG
+i sarHar1.chr3_GL849822_random C 0 C 0
+s macEug2.GL115498                 50566 37 -     58493 T----CAG--ATG----CCGT--GG---TCGCAA---TCCACATCGCGGCAGATG
+i macEug2.GL115498             C 0 C 0
+s ornAna1.Ultra86                 912625 37 +   1198897 T----CAG--ATG----CCGT--GG---TCGCAG---TCGACGTCCCGGCAGATG
+i ornAna1.Ultra86              C 0 C 0
+s colLiv1.KB375380               9595338 37 -  13781134 T----CAG--ATC----CCAT--GG---TCGCAA---TCCACATCGCGGCAGATG
+i colLiv1.KB375380             C 0 C 0
+s falChe1.KB397769                603610 43 -   1419399 TCGC-CTG--CAC----CCAC--AGTTGTTGTTG---TCTCTATCCCTACAAATG
+i falChe1.KB397769             C 0 C 0
+s falPer1.KB391303               6370645 39 +   6783989 TCGCGCCG--CTC----TGGG--AG-----GTTT---TCCGCATCTCCTCAGACA
+i falPer1.KB391303             C 0 C 0
+s ficAlb2.chr1                  37119564 37 + 120002344 T----CAG--ATC----CCAT--GG---TCGCAA---TCCACATCGCGGCAGATG
+i ficAlb2.chr1                 C 0 C 0
+s geoFor1.JH739971                628326 34 -   3356848 T----CCC--GCC----TGGT--GC---CCCCAT---GCGCCTCCGCTGC---TG
+i geoFor1.JH739971             C 0 C 0
+s taeGut2.chr1                  35184420 37 + 118548696 T----CAG--ATC----CCAT--GG---TCGCAT---TCCTCATCACGGCAAATG
+i taeGut2.chr1                 C 0 C 0
+s pseHum1.KB221188              27008684 37 -  77483305 T----CAG--ATC----CCAT--GG---TCGCAA---TCCACATCGCGGCAGATG
+i pseHum1.KB221188             C 0 C 0
+s melUnd1.JH556609               9036083 37 +  24160058 T----CAG--ATC----CCAT--GG---TCGCAA---TCCACATCGCGGCAGATG
+i melUnd1.JH556609             C 0 C 0
+s amaVit1.AOCU01206665               106 37 -       330 T----CAG--ATC----CCAT--GG---TCGCAA---TCCACATCGCGGCAGATG
+i amaVit1.AOCU01206665         C 0 C 0
+s araMac1.AOUJ01130327              4897 39 +     18342 T----ACG--GCA----GACT--GG---GAGCAGACCTCCCCACTACCGCGGG-G
+i araMac1.AOUJ01130327         C 0 C 0
+s anaPla1.KB743176                895000 34 -   2484420 T----CAG---------GCAC--AG---Ccactg---tccccatccctgctaATG
+i anaPla1.KB743176             C 0 C 0
+s galGal4.chr26                  1762599 41 -   5329985 G----CCG--GCGGGATGCGC--AG---CCCCGA---GCCCCGCCGTTGGAACGG
+i galGal4.chr26                C 0 C 0
+s allMis1.JH733697                170073 37 +    361439 T----CAG--ATG----CCGT--GG---TCGCAA---TCCACATCGCGGCAGATG
+i allMis1.JH733697             C 0 C 0
+s cheMyd1.KB539796               4900726 37 +   6717191 T----CAG--ATT----CCGT--GG---TCGCAA---TCCACATCTCGGCAGATA
+i cheMyd1.KB539796             C 0 C 0
+s chrPic2.chrUn_KK082916v1       5936370 37 -  14685897 T----CAG--ATT----CCGT--GA---TCGCAA---TCCACATCTCGGCAGATA
+i chrPic2.chrUn_KK082916v1     C 0 C 0
+s pelSin1.JH205574                647380 37 -   6633642 T----CAG--ATT----CCGT--GA---TCGCAA---TCCACATCCCGGCAGATG
+i pelSin1.JH205574             C 0 C 0
+s apaSpi1.KB930255               1102804 37 -   5445708 T----CAG--ATT----CCGT--GA---TCGCAA---TCCACATCCCGGCAGATG
+i apaSpi1.KB930255             C 0 C 0
+s anoCar2.chr3                 113766977 37 + 204416410 T----CAG--ATG----CCAT--GG---TCGCAG---TCCACGTCGCGGCAGATG
+i anoCar2.chr3                 C 0 C 0
+s latCha1.JH127116                685031 37 -   1186698 T----CAG--ATT----CCGT--GA---TCACAA---TCCACATCGCGACAGATA
+i latCha1.JH127116             I 87985 C 0
+s tetNig2.chrUn_random          84829671 36 - 107808587 -----TTG--ACG----GCGTCGGG---CTGGAA---CTCCAGCTTCTCCGA--G
+i tetNig2.chrUn_random         C 0 C 0
+s fr3.chr1                       5705645 37 -  23260604 T----CAG--ATG----CCGT--GG---TCACAG---TCCACGTCTCTGCAAATG
+i fr3.chr1                     C 0 C 0
+s takFla1.KE121292                333477 37 -    876716 T----CAG--ATG----CCGT--GG---TCACAG---TCCACGTCTCTGCAAATG
+i takFla1.KE121292             C 0 C 0
+s oreNil2.chrLG16-21            14894115 37 -  34890008 T----CAA--ATG----CCGT--GG---TCGCAG---TCCACGTCTCTGCAAATG
+i oreNil2.chrLG16-21           C 0 C 0
+s neoBri1.JH422363               1516047 37 -   2560549 T----CAA--ATG----CCGT--GG---TCGCAG---TCCACGTCTCTGCAAATG
+i neoBri1.JH422363             C 0 C 0
+s hapBur1.JH425512                686620 37 +   1151867 T----CAA--ATG----CCGT--GG---TCGCAG---TCCACGTCTCTGCAAATG
+i hapBur1.JH425512             C 0 C 0
+s mayZeb1.JH720537               1630786 37 -   4491568 T----CAA--ATG----CCGT--GG---TCGCAG---TCCACGTCTCTGCAAATG
+i mayZeb1.JH720537             C 0 C 0
+s punNye1.JH419214                450993 37 +   7065483 T----CAA--ATG----CCGT--GG---TCGCAG---TCCACGTCTCTGCAAATG
+i punNye1.JH419214             C 0 C 0
+s oryLat2.chr21                 20326500 37 +  31883787 T----CAA--ATG----CCGT--GG---TCACAG---TCCACGTCTCTGCATATG
+i oryLat2.chr21                C 0 C 0
+s xipMac1.JH556713                346858 37 -   2427191 T----CAA--ATT----CCGT--GG---TCACAG---TCCACGTCCCTACAGATG
+i xipMac1.JH556713             C 0 C 0
+s gasAcu1.chrXVI                 5197086 37 -  18115788 T----CAA--ATG----CCGT--GG---TCGCAG---TCCACGTCTCTGCAAATG
+i gasAcu1.chrXVI               C 0 C 0
+s gadMor1.HE570407                329074 37 +   2482501 T----CAA--ATG----CCGT--GA---TCACAG---TCCACGTCTCTGCAAATG
+i gadMor1.HE570407             C 0 C 0
+s danRer10.chr9                   593930 37 -  56892771 T----CAG--ATG----CCGT--GA---TCGCAG---TCCACGTCTCTGCATATG
+i danRer10.chr9                C 0 C 0
+s astMex1.KB882101               3375067 37 +   4055774 T----CAG--ATG----CCAT--GG---TCGCAG---TCCACGTCCCTGCATATG
+i astMex1.KB882101             C 0 C 0
+s lepOcu1.chrLG7                46799571 39 +  50812227 T----TGAGCACG----GCGC--AG---TCGGCC---TCCAGCACGCGGTAGGTG
+i lepOcu1.chrLG7               I 29 C 0
+e equCab2.chrX                    219809 1565 + 124114077 I
+e tupChi1.KB364439               1284165 713 -   1380143 M
+e triMan1.JH594740               1818536 2373 -   7894848 I
+e felCat8.chrX                   1136202 630 + 127282370 I
+e camFer1.KB017303                227944 2402 +    385562 M
+e pteAle1.KB030851                640481 1078 -   1471442 M
+e musFur1.GL897031               1311902 1176 -   6327728 I
+e ailMel1.GL192789.1              706102 981 -   1415839 I
+e cerSim1.JH767819               1702785 820 -   7485276 M
+e vicPac2.KB632541               1256633 1126 +   6251970 M
+e saiBol1.JH378105              58356292 869 +  72162052 M
+e gorGor3.chrX                   2209944 835 + 154045127 M
+e lepWed1.KB717370                141010 1103 +    360878 I
+e rheMac3.chrX                    133011 887 + 155416530 M
+
+a score=407563.000000
+s hg38.chrX                      2584062 5 + 156040895 TACCA
+s panTro4.chrX                   2496356 5 + 156848144 TACCA
+i panTro4.chrX                 C 0 C 0
+s ponAbe2.chrX                   2187764 5 + 156195299 TACCA
+i ponAbe2.chrX                 C 0 C 0
+s nomLeu3.chrX                    823094 5 + 141252148 TACCA
+i nomLeu3.chrX                 C 0 C 0
+s macFas5.chrX                    198016 5 + 152835861 TACCA
+i macFas5.chrX                 C 0 C 0
+s chlSab2.chrX                    708887 5 + 130038232 TACCA
+i chlSab2.chrX                 C 0 C 0
+s otoGar3.GL873584               1713118 5 +  11138919 TACCA
+i otoGar3.GL873584             C 0 C 0
+s hetGla2.JH602147               1118142 5 +   7591030 TACCA
+i hetGla2.JH602147             C 0 C 0
+s orcOrc1.KB316854              14351813 5 -  21612454 TACCA
+i orcOrc1.KB316854             C 0 C 0
+s canFam3.chrX                   1358643 5 + 123869142 TACCA
+i canFam3.chrX                 C 0 C 0
+s odoRosDiv1.KB228985            1473622 5 +   2646752 TACCA
+i odoRosDiv1.KB228985          C 0 C 0
+s chrAsi1.JH823628               1687419 5 +   2139641 TACCA
+i chrAsi1.JH823628             C 0 C 0
+s dasNov3.JH574807                 55045 5 -   1140149 TACCA
+i dasNov3.JH574807             C 0 C 0
+s monDom5.chr7                 213299898 5 - 260857928 TACCA
+i monDom5.chr7                 C 0 C 0
+s sarHar1.chr3_GL849822_random    244604 5 -   1195144 TACCA
+i sarHar1.chr3_GL849822_random C 0 C 0
+s macEug2.GL115498                 50603 5 -     58493 TACCA
+i macEug2.GL115498             C 0 C 0
+s ornAna1.Ultra86                 912662 5 +   1198897 TACCA
+i ornAna1.Ultra86              C 0 C 0
+s colLiv1.KB375380               9595375 5 -  13781134 TACCA
+i colLiv1.KB375380             C 0 C 0
+s falChe1.KB397769                603653 5 -   1419399 GAACA
+i falChe1.KB397769             C 0 I 2
+s falPer1.KB391303               6370684 5 +   6783989 AGCTG
+i falPer1.KB391303             C 0 I 3
+s ficAlb2.chr1                  37119601 5 + 120002344 TACCA
+i ficAlb2.chr1                 C 0 C 0
+s geoFor1.JH739971                628360 5 -   3356848 TGCCC
+i geoFor1.JH739971             C 0 I 42
+s taeGut2.chr1                  35184457 5 + 118548696 TATCT
+i taeGut2.chr1                 C 0 C 0
+s pseHum1.KB221188              27008721 5 -  77483305 TACCA
+i pseHum1.KB221188             C 0 C 0
+s melUnd1.JH556609               9036120 5 +  24160058 TACCA
+i melUnd1.JH556609             C 0 C 0
+s amaVit1.AOCU01206665               143 5 -       330 TACCA
+i amaVit1.AOCU01206665         C 0 C 0
+s araMac1.AOUJ01130327              4936 5 +     18342 TACCA
+i araMac1.AOUJ01130327         C 0 C 0
+s anaPla1.KB743176                895034 4 -   2484420 TACC-
+i anaPla1.KB743176             C 0 C 0
+s galGal4.chr26                  1762640 4 -   5329985 GAGC-
+i galGal4.chr26                C 0 C 0
+s allMis1.JH733697                170110 5 +    361439 TACCA
+i allMis1.JH733697             C 0 C 0
+s cheMyd1.KB539796               4900763 5 +   6717191 TACCA
+i cheMyd1.KB539796             C 0 C 0
+s chrPic2.chrUn_KK082916v1       5936407 5 -  14685897 TACCA
+i chrPic2.chrUn_KK082916v1     C 0 C 0
+s pelSin1.JH205574                647417 5 -   6633642 TACCA
+i pelSin1.JH205574             C 0 C 0
+s apaSpi1.KB930255               1102841 5 -   5445708 TACCA
+i apaSpi1.KB930255             C 0 C 0
+s anoCar2.chr3                 113767014 5 + 204416410 TACCA
+i anoCar2.chr3                 C 0 C 0
+s latCha1.JH127116                685068 5 -   1186698 TACCA
+i latCha1.JH127116             C 0 C 0
+s tetNig2.chrUn_random          84829707 5 - 107808587 CCGCA
+i tetNig2.chrUn_random         C 0 C 0
+s fr3.chr1                       5705682 5 -  23260604 TACCA
+i fr3.chr1                     C 0 C 0
+s takFla1.KE121292                333514 5 -    876716 TACCA
+i takFla1.KE121292             C 0 C 0
+s oreNil2.chrLG16-21            14894152 5 -  34890008 TACCA
+i oreNil2.chrLG16-21           C 0 C 0
+s neoBri1.JH422363               1516084 5 -   2560549 TACCA
+i neoBri1.JH422363             C 0 C 0
+s hapBur1.JH425512                686657 5 +   1151867 TACCA
+i hapBur1.JH425512             C 0 C 0
+s mayZeb1.JH720537               1630823 5 -   4491568 TACCA
+i mayZeb1.JH720537             C 0 C 0
+s punNye1.JH419214                451030 5 +   7065483 TACCA
+i punNye1.JH419214             C 0 C 0
+s oryLat2.chr21                 20326537 5 +  31883787 TACCA
+i oryLat2.chr21                C 0 C 0
+s xipMac1.JH556713                346895 5 -   2427191 TACCA
+i xipMac1.JH556713             C 0 C 0
+s gasAcu1.chrXVI                 5197123 5 -  18115788 TACCA
+i gasAcu1.chrXVI               C 0 C 0
+s gadMor1.HE570407                329111 5 +   2482501 TACCA
+i gadMor1.HE570407             C 0 C 0
+s danRer10.chr9                   593967 5 -  56892771 TACCA
+i danRer10.chr9                C 0 C 0
+s astMex1.KB882101               3375104 5 +   4055774 TACCA
+i astMex1.KB882101             C 0 C 0
+s lepOcu1.chrLG7                46799610 5 +  50812227 TAGTA
+i lepOcu1.chrLG7               C 0 C 0
+e equCab2.chrX                    219809 1565 + 124114077 I
+e tupChi1.KB364439               1284165 713 -   1380143 M
+e loxAfr3.scaffold_170            609737 848 -    805605 I
+e triMan1.JH594740               1818536 2373 -   7894848 I
+e felCat8.chrX                   1136202 630 + 127282370 I
+e camFer1.KB017303                227944 2402 +    385562 M
+e pteAle1.KB030851                640481 1078 -   1471442 M
+e musFur1.GL897031               1311902 1176 -   6327728 I
+e ailMel1.GL192789.1              706102 981 -   1415839 I
+e cerSim1.JH767819               1702785 820 -   7485276 M
+e vicPac2.KB632541               1256633 1126 +   6251970 M
+e saiBol1.JH378105              58356292 869 +  72162052 M
+e gorGor3.chrX                   2209944 835 + 154045127 M
+e lepWed1.KB717370                141010 1103 +    360878 I
+e rheMac3.chrX                    133011 887 + 155416530 M
+
+a score=1320259.000000
+s hg38.chrX                      2584067 20 + 156040895 GAGGATCACGTAGAGGATGA
+s panTro4.chrX                   2496361 20 + 156848144 GAGGATCACGTAGAGGATGA
+i panTro4.chrX                 C 0 C 0
+s ponAbe2.chrX                   2187769 20 + 156195299 GAGGATCACGTAGAGGATGA
+i ponAbe2.chrX                 C 0 C 0
+s nomLeu3.chrX                    823099 20 + 141252148 GAGGATCACGTAGAGGATGA
+i nomLeu3.chrX                 C 0 C 0
+s macFas5.chrX                    198021 20 + 152835861 TAGGATCACATAGAGGATGA
+i macFas5.chrX                 C 0 C 0
+s chlSab2.chrX                    708892 20 + 130038232 TAGGATCACATAGAGGATGA
+i chlSab2.chrX                 C 0 C 0
+s otoGar3.GL873584               1713123 20 +  11138919 GAGGATCACGTAGAGGATGA
+i otoGar3.GL873584             C 0 C 0
+s hetGla2.JH602147               1118147 20 +   7591030 GAGGATCACGTAGAGGATGA
+i hetGla2.JH602147             C 0 C 0
+s orcOrc1.KB316854              14351818 20 -  21612454 GAGGATCACGTACAGGATGA
+i orcOrc1.KB316854             C 0 C 0
+s canFam3.chrX                   1358648 20 + 123869142 GAGGATCACGTAGAGGATGA
+i canFam3.chrX                 C 0 C 0
+s odoRosDiv1.KB228985            1473627 20 +   2646752 GAGGATCACGTACAGGATGA
+i odoRosDiv1.KB228985          C 0 C 0
+s chrAsi1.JH823628               1687424 20 +   2139641 CAGGATCACATAGAGGATAA
+i chrAsi1.JH823628             C 0 C 0
+s dasNov3.JH574807                 55050 20 -   1140149 GAGGATCACGTAGAGGATGA
+i dasNov3.JH574807             C 0 M 983
+s monDom5.chr7                 213299903 20 - 260857928 AAGGATAACATAGAGGATCA
+i monDom5.chr7                 C 0 C 0
+s sarHar1.chr3_GL849822_random    244609 20 -   1195144 AAGGATAACATAGAGGATCA
+i sarHar1.chr3_GL849822_random C 0 C 0
+s macEug2.GL115498                 50608 20 -     58493 AAGGATAACATAGAGGATCA
+i macEug2.GL115498             C 0 C 0
+s ornAna1.Ultra86                 912667 20 +   1198897 GAGGATCACGTAGAGGATGA
+i ornAna1.Ultra86              C 0 C 0
+s colLiv1.KB375380               9595380 20 -  13781134 CAGAATCACGTAGAGGATCA
+i colLiv1.KB375380             C 0 C 0
+s falChe1.KB397769                603660 18 -   1419399 --GGATCACATGAAGGATGA
+i falChe1.KB397769             I 2 C 0
+s falPer1.KB391303               6370692 14 +   6783989 CTGTGCCACCTGGA------
+i falPer1.KB391303             I 3 C 0
+s ficAlb2.chr1                  37119606 20 + 120002344 CAGAATCACGTAGAGGATCA
+i ficAlb2.chr1                 C 0 C 0
+s taeGut2.chr1                  35184462 20 + 118548696 CAGATTCTCGTTGAGGATCA
+i taeGut2.chr1                 C 0 C 0
+s pseHum1.KB221188              27008726 20 -  77483305 CAGAATCACGTAGAGGATCA
+i pseHum1.KB221188             C 0 C 0
+s melUnd1.JH556609               9036125 20 +  24160058 CAGAATCACGTAGAGGATCA
+i melUnd1.JH556609             C 0 C 0
+s amaVit1.AOCU01206665               148 20 -       330 CAGAATCACGTAGAGGATCA
+i amaVit1.AOCU01206665         C 0 C 0
+s araMac1.AOUJ01130327              4941 15 +     18342 ATGCCCCCC-----GGCTCG
+i araMac1.AOUJ01130327         C 0 C 0
+s anaPla1.KB743176                895038 18 -   2484420 --AGATCACATAAAGGATGA
+i anaPla1.KB743176             C 0 C 0
+s galGal4.chr26                  1762644 18 -   5329985 --GTGTCCGGTGAGCGCTGA
+i galGal4.chr26                C 0 C 0
+s allMis1.JH733697                170115 20 +    361439 GAGGATCACGTAGAGGATGA
+i allMis1.JH733697             C 0 C 0
+s cheMyd1.KB539796               4900768 20 +   6717191 GAGAATCACATAGAGGATCA
+i cheMyd1.KB539796             C 0 C 0
+s chrPic2.chrUn_KK082916v1       5936412 20 -  14685897 GAGAATCACATAGAGGATCA
+i chrPic2.chrUn_KK082916v1     C 0 C 0
+s pelSin1.JH205574                647422 20 -   6633642 CAGGATCACATAGAGAATCA
+i pelSin1.JH205574             C 0 C 0
+s apaSpi1.KB930255               1102846 20 -   5445708 CAGGATCACATAGAGGATCA
+i apaSpi1.KB930255             C 0 C 0
+s anoCar2.chr3                 113767019 20 + 204416410 GAGGATCACGTAGAGGATGA
+i anoCar2.chr3                 C 0 C 0
+s latCha1.JH127116                685073 20 -   1186698 CAGAATCACGTAAAGAATGA
+i latCha1.JH127116             C 0 C 0
+s tetNig2.chrUn_random          84829712 20 - 107808587 GAGCTTCCAGTAGAGGATGA
+i tetNig2.chrUn_random         C 0 C 0
+s fr3.chr1                       5705687 20 -  23260604 AAGGATCACATAGAGGATGA
+i fr3.chr1                     C 0 C 0
+s takFla1.KE121292                333519 20 -    876716 AAGGATCACATAGAGGATGA
+i takFla1.KE121292             C 0 C 0
+s oreNil2.chrLG16-21            14894157 20 -  34890008 AAGGATCACATAGAGAATGA
+i oreNil2.chrLG16-21           C 0 C 0
+s neoBri1.JH422363               1516089 20 -   2560549 AAGGATCACATAGAGAATGA
+i neoBri1.JH422363             C 0 C 0
+s hapBur1.JH425512                686662 20 +   1151867 AAGGATCACATAGAGAATGA
+i hapBur1.JH425512             C 0 C 0
+s mayZeb1.JH720537               1630828 20 -   4491568 AAGGATCACATAGAGAATGA
+i mayZeb1.JH720537             C 0 C 0
+s punNye1.JH419214                451035 20 +   7065483 AAGGATCACATAGAGAATGA
+i punNye1.JH419214             C 0 C 0
+s oryLat2.chr21                 20326542 20 +  31883787 CAGGATCACATACAGAATGA
+i oryLat2.chr21                C 0 C 0
+s xipMac1.JH556713                346900 20 -   2427191 GAGGATCACATAGAGGATCA
+i xipMac1.JH556713             C 0 C 0
+s gasAcu1.chrXVI                 5197128 20 -  18115788 CAGGATCACATAGAGGATGA
+i gasAcu1.chrXVI               C 0 C 0
+s gadMor1.HE570407                329116 20 +   2482501 AAGAATCACGtacaggatga
+i gadMor1.HE570407             C 0 C 0
+s danRer10.chr9                   593972 20 -  56892771 CAGGATCACGTACAGGATCA
+i danRer10.chr9                C 0 C 0
+s astMex1.KB882101               3375109 20 +   4055774 CAGGATCACGTAGAGGATGA
+i astMex1.KB882101             C 0 C 0
+s lepOcu1.chrLG7                46799615 20 +  50812227 GAGGGTGCGGGTGATGTGGA
+i lepOcu1.chrLG7               C 0 C 0
+e equCab2.chrX                    219809 1565 + 124114077 I
+e tupChi1.KB364439               1284165 713 -   1380143 M
+e loxAfr3.scaffold_170            609737 848 -    805605 I
+e triMan1.JH594740               1818536 2373 -   7894848 I
+e felCat8.chrX                   1136202 630 + 127282370 I
+e camFer1.KB017303                227944 2402 +    385562 M
+e pteAle1.KB030851                640481 1078 -   1471442 M
+e musFur1.GL897031               1311902 1176 -   6327728 I
+e ailMel1.GL192789.1              706102 981 -   1415839 I
+e cerSim1.JH767819               1702785 820 -   7485276 M
+e vicPac2.KB632541               1256633 1126 +   6251970 M
+e saiBol1.JH378105              58356292 869 +  72162052 M
+e gorGor3.chrX                   2209944 835 + 154045127 M
+e lepWed1.KB717370                141010 1103 +    360878 I
+e geoFor1.JH739971                628365 42 -   3356848 I
+e rheMac3.chrX                    133011 887 + 155416530 M
+
+a score=1115011.000000
+s hg38.chrX                      2584087 20 + 156040895 G---GAGGATGGCGAAGAT----GA--AG
+s panTro4.chrX                   2496381 20 + 156848144 G---GAGGATGGCGAAGAT----GA--AG
+i panTro4.chrX                 C 0 C 0
+s ponAbe2.chrX                   2187789 20 + 156195299 G---GAGGATGGCGAAGAT----GA--AG
+i ponAbe2.chrX                 C 0 C 0
+s nomLeu3.chrX                    823119 20 + 141252148 G---GAGGATGGCAAAGAT----GA--AG
+i nomLeu3.chrX                 C 0 C 0
+s macFas5.chrX                    198041 20 + 152835861 G---GAGGATGGCGAAGAT----GA--AG
+i macFas5.chrX                 C 0 C 0
+s chlSab2.chrX                    708912 20 + 130038232 G---GAGGATGGCGAAGAT----GA--AG
+i chlSab2.chrX                 C 0 C 0
+s otoGar3.GL873584               1713143 20 +  11138919 G---GAGGATGGCGAAGAT----GA--AC
+i otoGar3.GL873584             C 0 C 0
+s hetGla2.JH602147               1118167 20 +   7591030 G---CAGGATGGCGAAGAT----GA--AC
+i hetGla2.JH602147             C 0 C 0
+s orcOrc1.KB316854              14351838 20 -  21612454 G---CAGGATGGCGAAGAT----GA--AG
+i orcOrc1.KB316854             C 0 C 0
+s canFam3.chrX                   1358668 20 + 123869142 G---CAGGATGGCGAAGAT----GA--AC
+i canFam3.chrX                 C 0 C 0
+s odoRosDiv1.KB228985            1473647 20 +   2646752 G---CAGGATGGCGAAGAT----GA--AC
+i odoRosDiv1.KB228985          C 0 C 0
+s chrAsi1.JH823628               1687444 20 +   2139641 G---TAGGATGGCGAAGAT----GA--AG
+i chrAsi1.JH823628             C 0 C 0
+s monDom5.chr7                 213299923 20 - 260857928 G---TAGGATGGCAAAGAT----GA--AC
+i monDom5.chr7                 C 0 C 0
+s sarHar1.chr3_GL849822_random    244629 20 -   1195144 G---GAGGATGGCAAAGAT----GA--AC
+i sarHar1.chr3_GL849822_random C 0 C 0
+s macEug2.GL115498                 50628 20 -     58493 G---GAGGATGGCAAAGAT----GA--AC
+i macEug2.GL115498             C 0 C 0
+s ornAna1.Ultra86                 912687 20 +   1198897 G---CAGGATGGCGAAGAT----GA--AG
+i ornAna1.Ultra86              C 0 C 0
+s colLiv1.KB375380               9595400 20 -  13781134 G---CAGGATGGCGAAGAT----GA--AC
+i colLiv1.KB375380             C 0 C 0
+s falChe1.KB397769                603678 20 -   1419399 G---CAGGATGGTGAAAAG----GAGG--
+i falChe1.KB397769             C 0 C 0
+s falPer1.KB391303               6370706 14 +   6783989 -------GCTGATGAAGAA----GC----
+i falPer1.KB391303             C 0 C 0
+s ficAlb2.chr1                  37119626 20 + 120002344 G---CAGGATGGCGAAGAT----GA--AC
+i ficAlb2.chr1                 C 0 C 0
+s taeGut2.chr1                  35184482 20 + 118548696 C---CAGGATGGCCAAGAT----GA--AC
+i taeGut2.chr1                 C 0 C 0
+s pseHum1.KB221188              27008746 20 -  77483305 G---CAGGATGGCGAAGAT----GA--AC
+i pseHum1.KB221188             C 0 C 0
+s melUnd1.JH556609               9036145 20 +  24160058 G---CAGGATGGCGAAGAT----GA--AC
+i melUnd1.JH556609             C 0 C 0
+s amaVit1.AOCU01206665               168 20 -       330 G---CAGGATGGCGAAGAT----GA--AC
+i amaVit1.AOCU01206665         C 0 C 0
+s araMac1.AOUJ01130327              4956 16 +     18342 G-----GGATGGAGGCCAT----G----C
+i araMac1.AOUJ01130327         C 0 C 0
+s anaPla1.KB743176                895056 20 -   2484420 G---CAGGGTGGTGAAAAGGAAG------
+i anaPla1.KB743176             C 0 C 0
+s galGal4.chr26                  1762662 19 -   5329985 GCTCCTGCGTAGCGCTggg----------
+i galGal4.chr26                C 0 C 0
+s allMis1.JH733697                170135 20 +    361439 G---CAGGATGGCAAAGAT----GA--AC
+i allMis1.JH733697             C 0 C 0
+s cheMyd1.KB539796               4900788 20 +   6717191 G---GAGGATGGCAAAGAT----GA--AC
+i cheMyd1.KB539796             C 0 C 0
+s chrPic2.chrUn_KK082916v1       5936432 20 -  14685897 G---GAGGATGGCAAAGAT----GA--AC
+i chrPic2.chrUn_KK082916v1     C 0 C 0
+s pelSin1.JH205574                647442 20 -   6633642 G---GAGGATGGCAAAGAT----GA--AC
+i pelSin1.JH205574             C 0 C 0
+s apaSpi1.KB930255               1102866 20 -   5445708 G---GAGGATGGCAAAGAT----GA--AC
+i apaSpi1.KB930255             C 0 C 0
+s anoCar2.chr3                 113767039 20 + 204416410 G---CAGAATGGCGAAGAT----GA--AG
+i anoCar2.chr3                 C 0 C 0
+s latCha1.JH127116                685093 20 -   1186698 G---CAAGATAGCAAAGAT----GA--AC
+i latCha1.JH127116             C 0 C 0
+s tetNig2.chrUn_random          84829732 11 - 107808587 ------------CGACGAT----GA--AG
+i tetNig2.chrUn_random         C 0 C 0
+s fr3.chr1                       5705707 20 -  23260604 G---GAGTATGGCGAAGAT----AA--AG
+i fr3.chr1                     C 0 C 0
+s takFla1.KE121292                333539 20 -    876716 G---GAGTATGGCGAAGAT----AA--AG
+i takFla1.KE121292             C 0 C 0
+s oreNil2.chrLG16-21            14894177 20 -  34890008 G---GAGAATGGCGAAGAT----GA--AG
+i oreNil2.chrLG16-21           C 0 C 0
+s neoBri1.JH422363               1516109 20 -   2560549 G---GAGAATGGCGAAGAT----GA--AG
+i neoBri1.JH422363             C 0 C 0
+s hapBur1.JH425512                686682 20 +   1151867 G---GAGAATGGCGAAGAT----GA--AG
+i hapBur1.JH425512             C 0 C 0
+s mayZeb1.JH720537               1630848 20 -   4491568 G---GAGAATGGCGAAGAT----GA--AG
+i mayZeb1.JH720537             C 0 C 0
+s punNye1.JH419214                451055 20 +   7065483 G---GAGAATGGCGAAGAT----GA--AG
+i punNye1.JH419214             C 0 C 0
+s oryLat2.chr21                 20326562 20 +  31883787 G---GAGTATGGCGAAAAT----GA--AG
+i oryLat2.chr21                C 0 C 0
+s xipMac1.JH556713                346920 20 -   2427191 G---CAGGATGGCGAAGAT----GA--AG
+i xipMac1.JH556713             C 0 C 0
+s gasAcu1.chrXVI                 5197148 20 -  18115788 G---GAGTATGGCGAAGAT----GA--AG
+i gasAcu1.chrXVI               C 0 C 0
+s gadMor1.HE570407                329136 20 +   2482501 g---gaggatggcgAAGAT----AA--AA
+i gadMor1.HE570407             C 0 C 0
+s danRer10.chr9                   593992 20 -  56892771 G---CAGAATGGCGAAAAT----GA--AG
+i danRer10.chr9                C 0 C 0
+s astMex1.KB882101               3375129 20 +   4055774 G---TAAGATGGCGAAGAT----GA--AG
+i astMex1.KB882101             C 0 C 0
+s lepOcu1.chrLG7                46799635 20 +  50812227 A---GGGCACGAAGCAGAG----GG--CG
+i lepOcu1.chrLG7               C 0 C 0
+e equCab2.chrX                    219809 1565 + 124114077 I
+e dasNov3.JH574807                 55070 983 -   1140149 M
+e tupChi1.KB364439               1284165 713 -   1380143 M
+e loxAfr3.scaffold_170            609737 848 -    805605 I
+e triMan1.JH594740               1818536 2373 -   7894848 I
+e felCat8.chrX                   1136202 630 + 127282370 I
+e camFer1.KB017303                227944 2402 +    385562 M
+e pteAle1.KB030851                640481 1078 -   1471442 M
+e musFur1.GL897031               1311902 1176 -   6327728 I
+e ailMel1.GL192789.1              706102 981 -   1415839 I
+e cerSim1.JH767819               1702785 820 -   7485276 M
+e vicPac2.KB632541               1256633 1126 +   6251970 M
+e saiBol1.JH378105              58356292 869 +  72162052 M
+e gorGor3.chrX                   2209944 835 + 154045127 M
+e lepWed1.KB717370                141010 1103 +    360878 I
+e geoFor1.JH739971                628365 42 -   3356848 I
+e rheMac3.chrX                    133011 887 + 155416530 M
+
+a score=2877086.000000
+s hg38.chrX                      2584107 48 + 156040895 AGGGCCAC-CAGGATCGCCTTG------GTCACCGGCGA----G----ATGAGAGA----------CTGCATG
+s panTro4.chrX                   2496401 48 + 156848144 AGGGCCAC-CAGGATCGCCTTG------GTCACCGGCGA----G----ATGAGAGA----------CTGCATG
+i panTro4.chrX                 C 0 C 0
+s ponAbe2.chrX                   2187809 48 + 156195299 AGGGCCAC-CAGGATCGCCTTG------GTCACCGGCGA----G----ATGAGAGA----------CTGCATG
+i ponAbe2.chrX                 C 0 C 0
+s nomLeu3.chrX                    823139 48 + 141252148 AGGGCCAC-CAGGATCGCCTTG------GTCACCGGCGA----G----ATGAGAGA----------CTGCATG
+i nomLeu3.chrX                 C 0 C 0
+s macFas5.chrX                    198061 48 + 152835861 AGGGCCAC-CAGGATCGCCTTG------GTCACCGGCGA----G----ATGAGAGA----------CTGCATG
+i macFas5.chrX                 C 0 M 978
+s chlSab2.chrX                    708932 48 + 130038232 AGGGCCAC-CAGGATCGCCTTG------GTCACCGGCGA----G----ATGAGAGA----------CTGCATG
+i chlSab2.chrX                 C 0 C 0
+s otoGar3.GL873584               1713163 48 +  11138919 AGGGCCAC-CAGGATCGCCTTG------GTCACCGGCGA----G----ATGAGCGA----------CTGCATG
+i otoGar3.GL873584             C 0 C 0
+s hetGla2.JH602147               1118187 48 +   7591030 AGGGCCAC-CAGGATCGCCTTG------GTCACCGGCGA----G----ATGAGCGA----------CTGCATG
+i hetGla2.JH602147             C 0 I 4
+s orcOrc1.KB316854              14351858 48 -  21612454 AGGGCCAC-CAGGATCGCCTTG------GTCACCGGCGA----G----ATGAGCGA----------CTGCATG
+i orcOrc1.KB316854             C 0 C 0
+s canFam3.chrX                   1358688 48 + 123869142 AGAGCCAC-CAGGATCGCCTTG------GTCACCGGCGA----G----ATGAGCGA----------CTGCATG
+i canFam3.chrX                 C 0 C 0
+s odoRosDiv1.KB228985            1473667 48 +   2646752 AGGGCCAC-CAAGATCGCCTTG------GTCACCGGCGA----G----ATGAGCGA----------CTGCATG
+i odoRosDiv1.KB228985          C 0 C 0
+s chrAsi1.JH823628               1687464 48 +   2139641 AGCGCGAC-CAGGATCGCCTTG------GTCACCGGCGA----A----ATAAGCGA----------CTGCATG
+i chrAsi1.JH823628             C 0 I 5282
+s monDom5.chr7                 213299943 48 - 260857928 AAAGCCAC-CAGAATCGCCTTG------GTCACTGGAGA----G----ATAAGGGA----------CTGCATG
+i monDom5.chr7                 C 0 I 12
+s sarHar1.chr3_GL849822_random    244649 48 -   1195144 AAAGCCAC-CAGAATCGCCTTG------GTCACCGGAGA----G----ATAAGGGA----------CTGCATG
+i sarHar1.chr3_GL849822_random C 0 I 12
+s macEug2.GL115498                 50648 48 -     58493 AAAGCCAC-CAGAATCGCCTTG------GTCACCGGAGA----G----ATAAGGGA----------CTGCATG
+i macEug2.GL115498             C 0 I 12
+s ornAna1.Ultra86                 912707 48 +   1198897 AGGGCCAC-CAGGATGGCCTTG------GTCACCGGAGA----G----ATCAGGGA----------CTGCATG
+i ornAna1.Ultra86              C 0 I 1
+s colLiv1.KB375380               9595420 41 -  13781134 AAAGCCAC-CAGGATAGCCTTG------GTCACCGGAGA----G----ACG-----------------GCAGG
+i colLiv1.KB375380             C 0 C 0
+s falChe1.KB397769                603698 48 -   1419399 AGTGCAAG-GAAGACAGCCTTT------GTCATCAGGGA----C----ACCACGGG----------CCGTACG
+i falChe1.KB397769             C 0 C 0
+s falPer1.KB391303               6370720 33 +   6783989 --TGC--------ACGACC----------TCATCAAGGA----G----ATCTCGCG----------CTACA--
+i falPer1.KB391303             C 0 C 0
+s ficAlb2.chr1                  37119646 52 + 120002344 AAAGCCAC-CAGGATAGCCTTG------GTCACcggaga----ggggggggggggg----------ggggggg
+i ficAlb2.chr1                 C 0 C 0
+s geoFor1.JH739971                628407 51 -   3356848 --agccccaccctgctccctct------ggCATCGCCCA----GGGAAAGGGGCGG----------CCACGCT
+i geoFor1.JH739971             I 42 C 0
+s taeGut2.chr1                  35184502 49 + 118548696 AAAGCCACTCTTAATAGCCTTG------GTTATCGGACA----G----ATGAGGGA----------CTGCATG
+i taeGut2.chr1                 C 0 C 0
+s pseHum1.KB221188              27008766 48 -  77483305 AAAGCCAC-CAGGATAGCCTTG------GTCACCGGAGA----G----ATGAGGGA----------CTGCATG
+i pseHum1.KB221188             C 0 C 0
+s melUnd1.JH556609               9036165 48 +  24160058 AAAGCCAC-CAGGATAGCCTTG------GTCACCGGAGA----G----ATGAGGGA----------CTGCATG
+i melUnd1.JH556609             C 0 C 0
+s amaVit1.AOCU01206665               188 48 -       330 AAAGCCAC-CAGGATAGCCTTG------GTCACCGGAGA----G----ATGAGGGA----------CTGCATG
+i amaVit1.AOCU01206665         C 0 C 0
+s araMac1.AOUJ01130327              4972 50 +     18342 AAG--CGG-CGGGGTGCCAGCG------CTCACCCAGGATCTTG----ACGAAGTC----------CTGCATG
+i araMac1.AOUJ01130327         C 0 C 0
+s anaPla1.KB743176                895076 48 -   2484420 GGTGCAAG-GAAAATGGCTTTG------GCTGCCGGGGA----C----ATGATGGG----------CTGCATG
+i anaPla1.KB743176             C 0 C 0
+s galGal4.chr26                  1762681 40 -   5329985 ---------------ggccctgcccggccccgccgcggg----g----atgggggg----------ctgaacg
+i galGal4.chr26                C 0 C 0
+s allMis1.JH733697                170155 48 +    361439 AAAGCCAC-CAGAATCGCCTTG------GTCACCGGGGA----G----ATGAGGGA----------CTGCATG
+i allMis1.JH733697             C 0 C 0
+s cheMyd1.KB539796               4900808 48 +   6717191 AAAGCTAC-CAGAATAGCCTTG------GTCACAGGAGA----A----ATGAGGGA----------CTGCATG
+i cheMyd1.KB539796             C 0 C 0
+s chrPic2.chrUn_KK082916v1       5936452 48 -  14685897 AAAGCTAC-CAGAATAGCCTTG------GTCACAGGAGA----A----ATGAGGGA----------CTGCATG
+i chrPic2.chrUn_KK082916v1     C 0 C 0
+s pelSin1.JH205574                647462 48 -   6633642 AAAGCTAC-CAGAATAGCCTTG------GTCACAGGAGA----A----ATGAGGGA----------CTGCATG
+i pelSin1.JH205574             C 0 C 0
+s apaSpi1.KB930255               1102886 48 -   5445708 AAAGCTAC-CAGAATAGCCTTG------GTCACAGGAGA----A----ATGAGGGA----------CTGCATG
+i apaSpi1.KB930255             C 0 C 0
+s anoCar2.chr3                 113767059 48 + 204416410 AGGGCCAC-CAGAATCGCCTTG------GTCACCGGCGA----G----ATGAGGGA----------CTGCATG
+i anoCar2.chr3                 C 0 C 0
+s latCha1.JH127116                685113 48 -   1186698 AAAGCTAC-CAAAATAGCCTTG------GTCACCGGAGA----G----ATGAGAGA----------CTGCATG
+i latCha1.JH127116             C 0 C 0
+s tetNig2.chrUn_random          84829743 58 - 107808587 AGCGCCAG-CAGGATGGGGACG------ATCACGCCGAC----G----ATGagccagatgctgctgctgtggg
+i tetNig2.chrUn_random         C 0 C 0
+s fr3.chr1                       5705727 48 -  23260604 AGCGCTAC-CAGGATGGCCTTG------GTCACCGGAGA----G----ATGAGCGA----------CTGCATG
+i fr3.chr1                     C 0 C 0
+s takFla1.KE121292                333559 48 -    876716 AGCGCTAC-CAGGATGGCCTTG------GTCACCGGAGA----G----ATGAGCGA----------CTGCATG
+i takFla1.KE121292             C 0 C 0
+s oreNil2.chrLG16-21            14894197 48 -  34890008 AGCGCTAC-TAGGATGGCCTTG------GTCACCGGAGA----G----ATGAACGA----------CTGCATG
+i oreNil2.chrLG16-21           C 0 C 0
+s neoBri1.JH422363               1516129 48 -   2560549 AGCGCTAC-TAGGATGGCCTTG------GTCACCGGAGA----G----ATGAGCGA----------CTGCATG
+i neoBri1.JH422363             C 0 C 0
+s hapBur1.JH425512                686702 48 +   1151867 AGCGCTAC-TAGGATGGCCTTG------GTCACCGGAGA----G----ATGAGCGA----------CTGCATG
+i hapBur1.JH425512             C 0 C 0
+s mayZeb1.JH720537               1630868 48 -   4491568 AGCGCTAC-TAGGATGGCCTTG------GTCACCGGAGA----G----ATGAACGA----------CTGCATG
+i mayZeb1.JH720537             C 0 C 0
+s punNye1.JH419214                451075 48 +   7065483 AGCGCTAC-TAGGATGGCCTTG------GTCACCGGAGA----G----ATGAACGA----------CTGCATG
+i punNye1.JH419214             C 0 C 0
+s oryLat2.chr21                 20326582 48 +  31883787 AGCGCTAC-TAGGATGGCCTTG------GTCACCGGAGA----T----ATGAGCGA----------CTGCATG
+i oryLat2.chr21                C 0 C 0
+s xipMac1.JH556713                346940 48 -   2427191 AGCGCAAC-TAGGATGGCTTTG------GTCACCGGAGA----A----ATGAGCGA----------CTGCATG
+i xipMac1.JH556713             C 0 C 0
+s gasAcu1.chrXVI                 5197168 48 -  18115788 AGCGCCAC-TAGGATGGCCTTG------GTCACCGGAGA----G----ATGAGCGA----------CTGCATG
+i gasAcu1.chrXVI               C 0 I 4
+s gadMor1.HE570407                329156 48 +   2482501 AGCGCCAC-GAGGATAGCCTTG------GTCACCGGAGA----G----ATGAACGA----------CTGCATC
+i gadMor1.HE570407             C 0 C 0
+s danRer10.chr9                   594012 48 -  56892771 AGCGCCAC-GAGCACGGCTTTG------GTGACCGGAGA----G----ATGAGCGA----------CTGCATG
+i danRer10.chr9                C 0 C 0
+s astMex1.KB882101               3375149 48 +   4055774 AGCGCGAC-CAGGACCGCCTTG------GTCACGGGGGA----G----ATCAGCGA----------CTGCATG
+i astMex1.KB882101             C 0 C 0
+s lepOcu1.chrLG7                46799655 37 +  50812227 AAGACCAC-CAGGACCACCACG------ATCAGCT--------------TGACCGA----------CT-----
+i lepOcu1.chrLG7               C 0 C 0
+e equCab2.chrX                    219809 1565 + 124114077 I
+e dasNov3.JH574807                 55070 983 -   1140149 M
+e tupChi1.KB364439               1284165 713 -   1380143 M
+e loxAfr3.scaffold_170            609737 848 -    805605 I
+e triMan1.JH594740               1818536 2373 -   7894848 I
+e felCat8.chrX                   1136202 630 + 127282370 I
+e camFer1.KB017303                227944 2402 +    385562 M
+e pteAle1.KB030851                640481 1078 -   1471442 M
+e musFur1.GL897031               1311902 1176 -   6327728 I
+e ailMel1.GL192789.1              706102 981 -   1415839 I
+e cerSim1.JH767819               1702785 820 -   7485276 M
+e vicPac2.KB632541               1256633 1126 +   6251970 M
+e saiBol1.JH378105              58356292 869 +  72162052 M
+e gorGor3.chrX                   2209944 835 + 154045127 M
+e lepWed1.KB717370                141010 1103 +    360878 I
+e rheMac3.chrX                    133011 887 + 155416530 M
+
+a score=-617422.000000
+s hg38.chrX                      2584155  5 + 156040895 GC----------CC---C---
+s panTro4.chrX                   2496449  5 + 156848144 GC----------CC---C---
+i panTro4.chrX                 C 0 C 0
+s ponAbe2.chrX                   2187857  5 + 156195299 GC----------CC---C---
+i ponAbe2.chrX                 C 0 C 0
+s nomLeu3.chrX                    823187  5 + 141252148 GC----------CC---C---
+i nomLeu3.chrX                 C 0 C 0
+s chlSab2.chrX                    708980  5 + 130038232 GC----------CC---C---
+i chlSab2.chrX                 C 0 C 0
+s otoGar3.GL873584               1713211  5 +  11138919 GC----------CC---C---
+i otoGar3.GL873584             C 0 C 0
+s hetGla2.JH602147               1118239  4 +   7591030 GC----------CC-------
+i hetGla2.JH602147             I 4 C 0
+s orcOrc1.KB316854              14351906  5 -  21612454 GC----------CC---C---
+i orcOrc1.KB316854             C 0 C 0
+s canFam3.chrX                   1358736  5 + 123869142 GC----------CC---C---
+i canFam3.chrX                 C 0

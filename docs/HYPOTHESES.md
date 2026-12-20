@@ -1,0 +1,35 @@
+# Hypotheses and tests
+
+The first question concerns RNA structure. The second concerns how ribosomes read that RNA. The third concerns what the product does. Several mechanisms can occur together. The order below gives priority to tests that can distinguish them.
+
+## 1. Neurons select an RNA version that contains A and B
+
+The [atlas](../research/longreads/report.md) supports this proposal in one donor. An increase in total RNA can also increase coverage of A. In [12 other donors](../research/neural/report.md), the median increase was 3.34 times over A and 2.52 times over the shared region. The median of the individual ratios was 1.11. The ratio of the two medians gives a different statistic.
+
+For a direct test, select matched human donors before inspecting the counts. Require evidence for the RNA start, the entire sequence and the downstream join. Record shorter versions that share the join. Compare the proportion within each donor at each stage. Report the numbers of ambiguous reads and reads assigned to other versions. Check sensitivity to missing starts, mapping to X and Y, and duplicate reads. A high starting proportion or no change across many donors with sufficient data would weaken the general claim. The exact percentages need not be identical.
+
+## 2. The increase is specific to neural development
+
+The [liver and fat comparisons](../research/neural/metabolic.csv) argue against a universal increase with development. The [tissue comparison](../research/tissue/junction_report.md) tests adult samples. The [age comparison](../research/context/README.md) tests different people. Neither can replace a developmental test. Compare other lineages from the same donors with the same method. A similar increase in another lineage would disprove strict neural specificity. Test conservation of the change only where comparable RNA versions exist. The [mouse reads](../research/othercells/mouse_consensus.md) establish no such denominator.
+
+## 3. The completed A peptide has a function
+
+A conserved amino acid sequence and ribosome footprints support translation as a possibility. They cannot show that a finished product survives. The [protein list](../research/peptide/report.md) and [spectrum search](../research/spectra/report.md) gave no convincing detection. A rare or rapidly degraded product can escape both tests. Look for independent spectra that distinguish A from other proteins. Require a controlled error rate and assess whether the method can detect a similar short hydrophobic peptide.
+
+The calcium pump proposal concerns SERCA, which transports calcium into cell storage compartments. No test here measured binding or calcium transport. A convincing functional test would need a specific change in transport attributable to A, with controls for the RNA and B. Conservation alone cannot identify a pump partner.
+
+## 4. The act of translation has a function
+
+A growing peptide may slow its own ribosome. The cell could then change RNA stability or other translation even if the completed peptide disappears. A cluster of fragments can also result from the way an enzyme cuts the RNA. The [offset tests](../research/pause/report.md) weaken the claim of a fixed pause at codon 35.
+
+Use the original study's definition of the ribosome site. Calibrate each fragment length on known genes. Compare independent libraries and species at aligned amino acids. Check other nearby codons, fragment ends and repeated sequences. A reproducible peak would support a local delay. A regulatory effect would still need a separate test.
+
+## 5. B produces a second peptide or affects translation of A
+
+The upstream start could divert ribosomes from A. It could also produce a second stable product. The [human frame counts](../research/frames/report.md) cannot distinguish these explanations. The [alignment](../research/evolution/report.md) shows that the upstream start occurs outside primates. The human B stop can disappear while A retains cysteine. This observation weakens the case for one identical B product across mammals.
+
+Seek data that distinguish initiation at each start and show the three-letter spacing of ribosomes in the overlap. Compare A translation per RNA molecule with and without the B start. A separate B product requires evidence specific to B. The conservation test must account for constraints on A and shared ancestry.
+
+## 6. The RNA itself or nearby DNA has a function
+
+An RNA structure or a local DNA control element could affect the nearby DHRSX gene. Proximity alone gives no direction of effect. Compare expression of both genes in the same samples and account for tissue, sex chromosome mapping and RNA quality. A correlation can arise from shared regulation. A causal claim requires evidence that separates local DNA effects, RNA abundance and peptide production. None of our tests separates all three.

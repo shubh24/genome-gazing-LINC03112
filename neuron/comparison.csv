@@ -1,0 +1,5 @@
+sample,subset,reads_scanned,hits,distinct_full_sequences,hits_per_100_million,distinct_per_100_million,distinct_exact_spans,codon35_spanning_reads,codon35_spanning_distinct
+stem,screen,219047528,6,3,2.739,1.37,3,0,0
+stem,internal21,219047528,5,2,2.283,0.913,2,0,0
+neuron,screen,380608536,123,23,32.317,6.043,22,24,5
+neuron,internal21,380608536,108,21,28.376,5.517,20,24,5

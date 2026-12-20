@@ -1,0 +1,55 @@
+tissue,donors,detected,median_per100M,same_donors,cortex_higher,equal,cortex_lower,paired_median_difference
+Brain - Hypothalamus,211,203,9.273,154,70,2,82,-1.235
+Brain - Frontal Cortex (BA9),218,201,8.141,159,72,1,86,-0.961
+Brain - Cortex,275,251,7.411,275,0,275,0,0.0
+Brain - Anterior cingulate cortex (BA24),191,178,7.183,139,68,0,71,-0.831
+Brain - Cerebellum,273,258,6.341,207,126,0,81,1.969
+Brain - Amygdala,159,128,4.477,114,75,1,38,2.183
+Skin - Not Sun Exposed (Suprapubic),632,551,3.913,198,123,2,73,1.951
+Brain - Substantia nigra,150,126,3.437,109,66,2,41,2.799
+Skin - Sun Exposed (Lower leg),743,617,2.943,231,163,1,67,3.679
+Cervix - Ectocervix,9,5,2.928,3,1,0,2,-2.816
+Cervix - Endocervix,10,9,2.617,2,1,0,1,-1.015
+Ovary,190,144,2.435,43,25,2,16,1.624
+Uterus,151,110,2.396,33,16,1,16,0.0
+Brain - Hippocampus,204,162,2.323,148,114,2,32,4.184
+Brain - Cerebellar Hemisphere,241,174,1.944,175,142,4,29,4.0
+Vagina,167,116,1.858,40,19,0,21,-0.139
+Brain - Spinal cord (cervical c-1),165,110,1.819,109,82,5,22,4.347
+Nerve - Tibial,649,445,1.408,193,159,1,33,5.819
+Prostate,251,159,1.339,63,48,2,13,4.907
+Cells - EBV-transformed lymphocytes,181,122,1.328,29,28,1,0,6.415
+Testis,400,266,1.208,124,108,3,13,7.359
+Brain - Nucleus accumbens (basal ganglia),254,161,1.179,190,160,11,19,5.181
+Adipose - Subcutaneous,693,386,1.042,199,162,2,35,5.777
+Brain - Putamen (basal ganglia),217,124,0.981,163,141,7,15,7.677
+Muscle - Skeletal,842,110,0.0,249,229,18,2,7.096
+Artery - Tibial,683,202,0.0,186,169,7,10,7.33
+Artery - Coronary,248,92,0.0,56,48,2,6,5.872
+Heart - Atrial Appendage,441,114,0.0,160,146,8,6,7.601
+Adipose - Visceral (Omentum),558,217,0.0,158,135,8,15,6.179
+Breast - Mammary Tissue,471,226,0.0,132,112,7,13,6.388
+Minor Salivary Gland,176,44,0.0,39,31,3,5,5.526
+Adrenal Gland,268,43,0.0,44,41,1,2,7.59
+Thyroid,683,306,0.0,202,173,10,19,6.407
+Lung,598,226,0.0,174,152,5,17,6.146
+Spleen,253,105,0.0,18,11,0,7,3.483
+Pancreas,349,39,0.0,30,27,1,2,4.89
+Esophagus - Muscularis,534,213,0.0,106,87,4,15,6.08
+Esophagus - Mucosa,603,184,0.0,137,118,9,10,5.902
+Esophagus - Gastroesophageal Junction,394,189,0.0,83,72,1,10,6.052
+Stomach,372,64,0.0,46,41,2,3,8.105
+Colon - Sigmoid,386,170,0.0,92,79,2,11,5.595
+Small Intestine - Terminal Ileum,193,55,0.0,10,8,0,2,4.971
+Colon - Transverse,423,164,0.0,61,51,1,9,5.665
+Heart - Left Ventricle,449,89,0.0,123,111,6,6,7.769
+Pituitary,295,137,0.0,213,191,11,11,6.651
+Cells - Cultured fibroblasts,517,61,0.0,131,122,7,2,8.352
+Whole Blood,803,134,0.0,219,199,17,3,7.525
+Artery - Aorta,439,166,0.0,112,95,4,13,6.508
+Brain - Caudate (basal ganglia),265,129,0.0,193,175,8,10,6.334
+Liver,242,29,0.0,94,87,5,2,7.766
+Kidney - Cortex,93,45,0.0,45,38,1,6,6.0
+Fallopian Tube,9,4,0.0,1,1,0,0,2.576
+Bladder,21,10,0.0,2,2,0,0,7.382
+Kidney - Medulla,4,1,0.0,2,2,0,0,7.116

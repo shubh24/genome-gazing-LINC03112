@@ -1,0 +1,7 @@
+sample,distinct_21,shared_window_with_tag,control_n100,strong_A,strong_B,strong_other,loose_A,loose_B,loose_other
+SRR5680913,2,2,2,0,0,0,1,0,0
+SRR5680914,5,2,2,0,0,0,0,0,0
+SRR5680917,32,24,24,0,0,0,3,2,1
+SRR5680918,31,21,21,3,1,1,9,2,2
+SRR5680921,21,20,20,0,0,0,1,0,0
+SRR5680922,44,26,21,0,0,0,2,0,2

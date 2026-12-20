@@ -1,0 +1,7 @@
+template,length,consensus_length,majority_reference_matches,gaps_in_consensus,insertions_in_consensus,unresolved
+210946,132,130,129,0,1,1
+334235,128,129,128,0,0,1
+1388104,129,129,129,0,0,0
+1775494,129,129,129,0,0,0
+394368,130,129,127,0,0,2
+1998341,133,129,129,0,0,0

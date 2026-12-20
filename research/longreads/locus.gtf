@@ -1,0 +1,16 @@
+chrX	PacBio	transcript	2566030	2584611	.	-	.	gene_id "PB.107472"; transcript_id "PB.107472.768";
+chrX	PacBio	exon	2566030	2567292	.	-	.	gene_id "PB.107472"; transcript_id "PB.107472.768";
+chrX	PacBio	exon	2583844	2584611	.	-	.	gene_id "PB.107472"; transcript_id "PB.107472.768";
+chrX	PacBio	transcript	2566028	2609183	.	-	.	gene_id "PB.107472"; transcript_id "PB.107472.770";
+chrX	PacBio	exon	2566028	2567292	.	-	.	gene_id "PB.107472"; transcript_id "PB.107472.770";
+chrX	PacBio	exon	2609106	2609183	.	-	.	gene_id "PB.107472"; transcript_id "PB.107472.770";
+chrX	PacBio	transcript	2609116	2741286	.	+	.	gene_id "PB.107476"; transcript_id "PB.107476.2";
+chrX	PacBio	exon	2609116	2609481	.	+	.	gene_id "PB.107476"; transcript_id "PB.107476.2";
+chrX	PacBio	transcript	2609120	2741307	.	+	.	gene_id "PB.107476"; transcript_id "PB.107476.3";
+chrX	PacBio	exon	2609120	2609481	.	+	.	gene_id "PB.107476"; transcript_id "PB.107476.3";
+chrX	PacBio	transcript	2609215	2638322	.	+	.	gene_id "PB.107476"; transcript_id "PB.107476.8";
+chrX	PacBio	exon	2609215	2609481	.	+	.	gene_id "PB.107476"; transcript_id "PB.107476.8";
+chrX	PacBio	transcript	2609221	2658887	.	+	.	gene_id "PB.107476"; transcript_id "PB.107476.10";
+chrX	PacBio	exon	2609221	2609481	.	+	.	gene_id "PB.107476"; transcript_id "PB.107476.10";
+chrX	PacBio	transcript	2609241	2741307	.	+	.	gene_id "PB.107476"; transcript_id "PB.107476.12";
+chrX	PacBio	exon	2609241	2609481	.	+	.	gene_id "PB.107476"; transcript_id "PB.107476.12";

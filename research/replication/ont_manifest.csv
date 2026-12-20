@@ -1,0 +1,5 @@
+url,sha256
+https://ftp.ncbi.nlm.nih.gov/geo/series/GSE245nnn/GSE245324/suppl/GSE245324_ONT_annotation.gff.gz,1aa04cdadfff5cf8491fa7f50c29f500c9675b26979f01efdb7d5f44a90576e8
+https://ftp.ncbi.nlm.nih.gov/geo/series/GSE245nnn/GSE245324/suppl/GSE245324_ONT_raw_counts.csv.gz,f564c84394fa2673a8dcc2048060b2edc9be9d6dbbe9834082d899c850febdf8
+https://ftp.ncbi.nlm.nih.gov/geo/series/GSE245nnn/GSE245324/suppl/GSE245324_ONT_isoform_classification.txt.gz,36a4deb3a1c8702d2fb6f76f0b0c16f621b5253f600a6003f77ff3b04a6bd183
+https://ftp.ncbi.nlm.nih.gov/geo/series/GSE245nnn/GSE245324/suppl/GSE245324_ONT_differential_transcript_usage.csv.gz,2050658d3daff8d75df099761282ed27b86473ca085407b84c74280ceb587c57

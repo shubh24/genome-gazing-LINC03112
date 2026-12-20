@@ -1,0 +1,69 @@
+Human MQSLISPVTKAILVALFIFAILLILYVILWYICRDVDCDHGI*
+UCSC represented 52 all five blocks 49
+UCSC allMis1 intact 1 0 9 9 0
+UCSC amaVit1 intact 1 0 13 13 0
+UCSC anoCar2 intact 0 0 7 7 0
+UCSC apaSpi1 intact 1 0 18 18 0
+UCSC astMex1 intact 3 0 13 13 1
+UCSC canFam3 intact 1 1 6 5 2
+UCSC cheMyd1 intact 1 0 18 18 0
+UCSC chlSab2 intact 0 0 4 4 0
+UCSC chrAsi1 intact 0 0 10 10 0
+UCSC chrPic2 intact 1 0 19 19 0
+UCSC danRer10 intact 2 0 19 18 1
+UCSC fr3 intact 1 0 12 12 0
+UCSC gadMor1 intact 2 0 15 15 1
+UCSC gasAcu1 intact 1 0 13 13 0
+UCSC hapBur1 intact 1 0 15 15 0
+UCSC hetGla2 intact 1 0 5 4 1
+UCSC hg38 intact 0 0 0 0 0
+UCSC latCha1 intact 3 0 18 19 0
+UCSC macEug2 intact 1 0 13 13 0
+UCSC macFas5 intact 0 0 4 4 0
+UCSC mayZeb1 intact 2 0 15 15 1
+UCSC melUnd1 intact 1 0 13 13 0
+UCSC monDom5 intact 1 0 15 15 0
+UCSC neoBri1 intact 1 0 15 15 0
+UCSC nomLeu3 intact 0 0 1 1 0
+UCSC odoRosDiv1 intact 1 0 6 7 0
+UCSC orcOrc1 intact 0 0 4 4 0
+UCSC oreNil2 intact 2 0 15 15 1
+UCSC ornAna1 intact 0 0 9 9 0
+UCSC oryLat2 intact 1 0 17 17 0
+UCSC otoGar3 intact 0 0 4 4 0
+UCSC panTro4 intact 0 0 0 0 0
+UCSC pelSin1 intact 1 0 19 19 0
+UCSC ponAbe2 intact 0 0 0 0 0
+UCSC pseHum1 intact 1 0 13 13 0
+UCSC punNye1 intact 2 0 15 15 1
+UCSC sarHar1 intact 1 0 13 13 0
+UCSC takFla1 intact 1 0 12 12 0
+UCSC xipMac1 intact 1 0 16 16 0
+alignment.json homo_sapiens_X intact 0 0 0 0 0
+alignment.json homo_sapiens_Y intact 0 0 0 0 0
+alignment.json microcebus_murinus_X intact 0 0 4 4 0
+extended.json homo_sapiens_X intact 0 0 0 0 0
+extended.json homo_sapiens_Y intact 0 0 0 0 0
+extended.json cercocebus_atys_KQ012330.1 intact 0 0 4 4 0
+extended.json macaca_nemestrina_KQ009171.1 intact 0 0 4 4 0
+extended.json rhinopithecus_roxellana_KN295735.1 intact 0 0 5 5 0
+extended.json aotus_nancymaae_KZ196947.1 intact 0 0 1 1 0
+extended.json cebus_imitator_KV390134.1 intact 0 0 1 1 0
+extended.json jaculus_jaculus_JH725707.1 intact 1 0 10 9 1
+extended.json microcebus_murinus_X intact 0 0 4 4 0
+extended.json prolemur_simus_Composite intact 0 0 4 4 0
+extended.json propithecus_coquereli_KQ025589.1 intact 0 0 3 3 0
+extended.json otolemur_garnettii_GL873584.1 intact 0 0 4 4 0
+extended.json urocitellus_parryii_QVIC01000930.1 intact 0 0 2 2 0
+extended.json dipodomys_ordii_KN672556.1 intact 3 1 11 9 4
+upstream [0.228, 0.303, -0.145]
+recipe [2.364, 2.685, 1.083]
+downstream [-0.148, 0.06, -0.146]
+Human two-frame one-sided tail 0.7266432582005935
+Zebrafish mismatches [(12, 'I', 'V')]
+Distinct site, base and codon contexts 69 of 76
+Offset 0 changes in codons preserving amino acid 450 of 460
+Distinct site, base and codon contexts 4 of 76
+Offset 1 changes in codons preserving amino acid 16 of 460
+Distinct site, base and codon contexts 6 of 76
+Offset 2 changes in codons preserving amino acid 48 of 460

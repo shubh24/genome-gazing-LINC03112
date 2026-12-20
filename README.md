@@ -1,0 +1,50 @@
+# LINC03112 research record
+
+**20 December 2026 · The RNA change has partial support. The function of the proposed peptide is unknown.**
+
+[Genome Gazing conjecture 25](https://conjectures.claude.com/genome-gazing/25) asks whether a conserved sequence in LINC03112 encodes a functional small protein. This repository records independent calculations on public data. Some tests reuse the original studies. We did no laboratory experiments.
+
+## What changed from 3% to 79%?
+
+One human study assigned RNA reads to two versions of LINC03112. One version contains the full 129-letter sequence. The other lacks it.
+
+| Development stage | Assigned to the version with the sequence | Assigned to both versions in total | Share |
+|---|---:|---:|---:|
+| Stem cells, day 0 | 9 | 277 | 3.25% |
+| Intermediate cells, day 4 | 28 | 259 | 10.81% |
+| Cortical neurons, day 30 | 403 | 508 | 79.33% |
+
+The three cell stocks came from **one donor**. All three showed a large increase by day 30. The percentages measure assignments to RNA models. They do not measure the percentage of cells that make a peptide. The total for both versions per million counts increased by about 23%. See the [original calculation](research/longreads/report.md) and [individual samples](research/longreads/samples.csv).
+
+**We have no independent replication of these percentages in humans or mice.** In 12 other human donors, neurons had more RNA over the 129 letters. A region common to both RNA versions also increased in all 12. A short read can show a local increase without identifying the complete RNA version.
+
+[Read the replication report](research/replication_summary.md) · [Check the calculations](docs/REPRODUCE.md) · [Review the hypotheses](docs/HYPOTHESES.md) · [Follow the research history](docs/LOG.md)
+
+![RNA changes in 12 matched donors](research/neural/donors.svg)
+
+## Current tests
+
+A is a proposed sequence of 42 amino acids. Its 129 DNA letters include the stop signal. B starts 106 letters earlier. It uses a different grouping of the same letters into sets of three. In humans, B could encode 73 amino acids. The longer RNA model contains both sequences. RNA counts alone cannot tell us which one a ribosome reads.
+
+| Question | Result | Evidence and limit |
+|---|---|---|
+| Does evolution preserve A and B? | Stronger support for A | [Sequence comparison](research/evolution/report.md). Some animals retain A and lack the human B stop at the same position. |
+| Do other human samples contain the longer RNA? | Yes | [Long reads](research/replication/report.md). Two organoid models contain the sequence. The matched ENCODE samples had too few informative reads. |
+| Do short RNA joins show the same increase? | Mixed | [Donor tests](research/neural/report.md). Only 2 of 9 donors increased from stem cells to neurons. From precursors to neurons, 8 of 12 and 15 of 18 groups increased. A shorter RNA can use the same join. |
+| Is the change specific to neural cells? | Open | [Other cells](research/othercells/report.md) and [tissues](research/tissue/junction_report.md). RNA coverage decreased in all 34 donor groups for both liver-like cells and fat cells. |
+| Do mice have the RNA? | Supported | [373,306,028 short read pairs](research/mouse/report.md) and [12,388,039 long reads](research/othercells/mouse_long.md). Six long reads span both joins and all 129 positions. [No single read matches every letter](research/othercells/mouse_consensus.md). We lack counts for a second comparable version. |
+| Do ribosomes change from B to A? | Unresolved | [Pooled human results](human71/report.md) lack individual counts. Only 5 of 135 distinct sequence observations passed the [frame test](research/frames/report.md). All five came from one sample. |
+| Do ribosomes pause at codon 35? | Position uncertain | [Rat calibration](research/pause/report.md). The peak moved when we changed the estimated ribosome position. |
+| Can we detect a finished peptide? | No convincing match | [Published peptides](research/peptide/report.md) and [12 mass spectrometry files](research/spectra/report.md). Known protein fragments scored higher for all ten initial candidates. The tests could miss a rare peptide. |
+| Does age or RNA location matter? | Exploratory | [Side analyses](research/context/README.md). The age groups contain different donors. Some cell fractions have one sample. |
+| Does A control calcium transport or DHRSX? | Untested | [Initial review](LINC03112.md). Sequence similarity and gene position cannot establish a function. |
+
+## Next test
+
+Find independent donors with long reads from matched stem cells, neural precursors and neurons. Count molecules that distinguish both RNA versions. Check the positions where the reads start. Report incomplete reads separately. Apply the same rules to mice only after identification of comparable RNA versions.
+
+## Use this record
+
+Run `python3 scripts/check.py` from the repository root for an offline check. The [methods guide](docs/REPRODUCE.md) separates these checks from large downloads. The [research log](docs/LOG.md) explains changes to earlier interpretations. Use the latest report if an early note differs.
+
+This repository contains code, selected reference data, results and source links. Raw study archives and participant metadata stay outside Git. Check each source's terms before reuse. Cite the original studies and the Git commit for this analysis. These exploratory results have no independent peer review.

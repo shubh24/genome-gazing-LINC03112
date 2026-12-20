@@ -1,0 +1,5 @@
+target,region,pairs,up,same,down,median_before,median_after
+Hepatocyte-Like Cell,recipe,34,0,0,34,0.417,0.0
+Hepatocyte-Like Cell,shared,34,0,0,34,1.801,0.304
+White Adipocyte,recipe,34,0,0,34,0.417,0.0
+White Adipocyte,shared,34,0,0,34,1.801,0.13

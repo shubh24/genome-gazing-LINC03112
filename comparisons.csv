@@ -1,0 +1,79 @@
+source,assembly_or_species,status,base1_changes,base2_changes,base3_changes,silent_codons,aa_differences
+UCSC,allMis1,intact,1,0,9,9,0
+UCSC,amaVit1,intact,1,0,13,13,0
+UCSC,anaPla1,gap or ambiguous,,,,,
+UCSC,anoCar2,intact,0,0,7,7,0
+UCSC,apaSpi1,intact,1,0,18,18,0
+UCSC,araMac1,gap or ambiguous,,,,,
+UCSC,astMex1,intact,3,0,13,13,1
+UCSC,canFam3,intact,1,1,6,5,2
+UCSC,cheMyd1,intact,1,0,18,18,0
+UCSC,chlSab2,intact,0,0,4,4,0
+UCSC,chrAsi1,intact,0,0,10,10,0
+UCSC,chrPic2,intact,1,0,19,19,0
+UCSC,colLiv1,gap or ambiguous,,,,,
+UCSC,danRer10,intact,2,0,19,18,1
+UCSC,dasNov3,missing block,,,,,
+UCSC,falChe1,discontinuous,,,,,
+UCSC,falPer1,discontinuous,,,,,
+UCSC,ficAlb2,gap or ambiguous,,,,,
+UCSC,fr3,intact,1,0,12,12,0
+UCSC,gadMor1,intact,2,0,15,15,1
+UCSC,galGal4,gap or ambiguous,,,,,
+UCSC,gasAcu1,intact,1,0,13,13,0
+UCSC,geoFor1,missing block,,,,,
+UCSC,hapBur1,intact,1,0,15,15,0
+UCSC,hetGla2,intact,1,0,5,4,1
+UCSC,hg38,intact,0,0,0,0,0
+UCSC,latCha1,intact,3,0,18,19,0
+UCSC,lepOcu1,gap or ambiguous,,,,,
+UCSC,loxAfr3,missing block,,,,,
+UCSC,macEug2,intact,1,0,13,13,0
+UCSC,macFas5,intact,0,0,4,4,0
+UCSC,mayZeb1,intact,2,0,15,15,1
+UCSC,melUnd1,intact,1,0,13,13,0
+UCSC,monDom5,intact,1,0,15,15,0
+UCSC,neoBri1,intact,1,0,15,15,0
+UCSC,nomLeu3,intact,0,0,1,1,0
+UCSC,odoRosDiv1,intact,1,0,6,7,0
+UCSC,orcOrc1,intact,0,0,4,4,0
+UCSC,oreNil2,intact,2,0,15,15,1
+UCSC,ornAna1,intact,0,0,9,9,0
+UCSC,oryLat2,intact,1,0,17,17,0
+UCSC,otoGar3,intact,0,0,4,4,0
+UCSC,panTro4,intact,0,0,0,0,0
+UCSC,pelSin1,intact,1,0,19,19,0
+UCSC,ponAbe2,intact,0,0,0,0,0
+UCSC,pseHum1,intact,1,0,13,13,0
+UCSC,punNye1,intact,2,0,15,15,1
+UCSC,sarHar1,intact,1,0,13,13,0
+UCSC,taeGut2,gap or ambiguous,,,,,
+UCSC,takFla1,intact,1,0,12,12,0
+UCSC,tetNig2,gap or ambiguous,,,,,
+UCSC,xipMac1,intact,1,0,16,16,0
+alignment.json,homo_sapiens_X,intact,0,0,0,0,0
+alignment.json,homo_sapiens_Y,intact,0,0,0,0,0
+alignment.json,pan_paniscus_X,gap or ambiguous,,,,,
+alignment.json,gorilla_gorilla_X,gap or ambiguous,,,,,
+alignment.json,microcebus_murinus_X,intact,0,0,4,4,0
+extended.json,homo_sapiens_X,intact,0,0,0,0,0
+extended.json,homo_sapiens_Y,intact,0,0,0,0,0
+extended.json,pan_paniscus_X,gap or ambiguous,,,,,
+extended.json,gorilla_gorilla_X,gap or ambiguous,,,,,
+extended.json,cercocebus_atys_KQ012330.1,intact,0,0,4,4,0
+extended.json,mandrillus_leucophaeus_KN973285.1,gap or ambiguous,,,,,
+extended.json,macaca_nemestrina_KQ009171.1,intact,0,0,4,4,0
+extended.json,rhinopithecus_bieti_MCGX01013174.1,gap or ambiguous,,,,,
+extended.json,rhinopithecus_roxellana_KN295735.1,intact,0,0,5,5,0
+extended.json,aotus_nancymaae_KZ196947.1,intact,0,0,1,1,0
+extended.json,cebus_imitator_KV390134.1,intact,0,0,1,1,0
+extended.json,saimiri_boliviensis_boliviensis_JH378105.1,gap or ambiguous,,,,,
+extended.json,jaculus_jaculus_JH725707.1,intact,1,0,10,9,1
+extended.json,microcebus_murinus_X,intact,0,0,4,4,0
+extended.json,prolemur_simus_Composite,intact,0,0,4,4,0
+extended.json,propithecus_coquereli_KQ025589.1,intact,0,0,3,3,0
+extended.json,otolemur_garnettii_GL873584.1,intact,0,0,4,4,0
+extended.json,urocitellus_parryii_QVIC01000930.1,intact,0,0,2,2,0
+extended.json,dasypus_novemcinctus_JH574807.1,gap or ambiguous,,,,,
+extended.json,dipodomys_ordii_KN672556.1,intact,3,1,11,9,4
+extended.json,echinops_telfairi_Composite,gap or ambiguous,,,,,

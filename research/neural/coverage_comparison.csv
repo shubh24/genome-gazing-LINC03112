@@ -1,0 +1,73 @@
+study,start,end,metric,groups,increased,ties,median_start,median_end
+SRP056822,iPSC,Neuron,recipe,12,12,0,0.7206,2.1711
+SRP056822,iPSC,Neuron,shared,12,12,0,2.54,6.4064
+SRP056822,iPSC,Neuron,shared600,12,12,0,2.6817,7.3187
+SRP056822,iPSC,Neuron,adjacent,12,12,0,0.9488,2.8116
+SRP056822,iPSC,Neuron,alternate,12,10,0,0.2981,0.5732
+SRP056822,iPSC,Neuron,intron,12,8,1,0.0544,0.1218
+SRP056822,iPSC,Neuron,upstream,12,11,0,0.1498,0.482
+SRP056822,iPSC,Neuron,ratio,12,9,0,0.282,0.3227
+SRP056822,iPSC,Neuron,ratio_600,12,10,0,0.2523,0.298
+SRP056822,NPC,Neuron,recipe,12,8,0,0.9564,2.1711
+SRP056822,NPC,Neuron,shared,12,10,0,3.7995,6.4064
+SRP056822,NPC,Neuron,shared600,12,10,0,4.1386,7.3187
+SRP056822,NPC,Neuron,adjacent,12,9,0,1.4227,2.8116
+SRP056822,NPC,Neuron,alternate,12,6,0,0.5541,0.5732
+SRP056822,NPC,Neuron,intron,12,7,1,0.0577,0.1218
+SRP056822,NPC,Neuron,upstream,12,9,0,0.2945,0.482
+SRP056822,NPC,Neuron,ratio,12,9,0,0.3072,0.3227
+SRP056822,NPC,Neuron,ratio_600,12,9,0,0.2701,0.298
+SRP124299,NPC,Neuron,recipe,18,14,0,0.4905,1.0364
+SRP124299,NPC,Neuron,shared,18,14,0,2.6064,4.4671
+SRP124299,NPC,Neuron,shared600,18,15,0,2.6616,4.5624
+SRP124299,NPC,Neuron,adjacent,18,14,0,0.659,1.3631
+SRP124299,NPC,Neuron,alternate,18,6,0,0.5541,0.4124
+SRP124299,NPC,Neuron,intron,18,15,0,0.1459,0.2249
+SRP124299,NPC,Neuron,upstream,18,12,0,0.1988,0.2634
+SRP124299,NPC,Neuron,ratio,18,13,0,0.2075,0.2443
+SRP124299,NPC,Neuron,ratio_600,18,13,0,0.1987,0.2452
+SRP047194,0,31,recipe,5,5,0,0.8142,4.5255
+SRP047194,0,31,shared,5,5,0,1.7027,5.6669
+SRP047194,0,31,shared600,5,5,0,1.6436,6.3462
+SRP047194,0,31,adjacent,5,5,0,1.2923,4.5542
+SRP047194,0,31,alternate,5,4,0,0.2964,0.6367
+SRP047194,0,31,intron,5,0,1,0.1478,0.0881
+SRP047194,0,31,upstream,5,4,0,0.2655,0.769
+SRP047194,0,31,ratio,5,4,0,0.6044,0.7986
+SRP047194,0,31,ratio_600,5,4,0,0.5343,0.7131
+SRP126560,iPSC,Neuron,recipe,1,1,0,0.2223,0.4662
+SRP126560,iPSC,Neuron,shared,1,1,0,2.252,3.1987
+SRP126560,iPSC,Neuron,shared600,1,1,0,2.6123,3.6313
+SRP126560,iPSC,Neuron,adjacent,1,1,0,0.5321,0.8503
+SRP126560,iPSC,Neuron,alternate,1,0,0,0.1983,0.0409
+SRP126560,iPSC,Neuron,intron,1,0,0,0.0282,0.0
+SRP126560,iPSC,Neuron,upstream,1,0,0,0.0154,0.013
+SRP126560,iPSC,Neuron,ratio,1,1,0,0.0987,0.1458
+SRP126560,iPSC,Neuron,ratio_600,1,1,0,0.0851,0.1284
+SRP041159,Day 0,Day 18,recipe,1,1,0,0.1612,2.3548
+SRP041159,Day 0,Day 18,shared,1,1,0,2.0024,8.5916
+SRP041159,Day 0,Day 18,shared600,1,1,0,2.5429,9.4234
+SRP041159,Day 0,Day 18,adjacent,1,1,0,0.6925,2.9332
+SRP041159,Day 0,Day 18,alternate,1,1,0,0.2265,0.4517
+SRP041159,Day 0,Day 18,intron,1,1,0,0.0462,0.0582
+SRP041159,Day 0,Day 18,upstream,1,1,0,0.0,0.5178
+SRP041159,Day 0,Day 18,ratio,1,1,0,0.0805,0.2741
+SRP041159,Day 0,Day 18,ratio_600,1,1,0,0.0634,0.2499
+SRP094424,iPSC,Hepatocyte-Like Cell,recipe,68,3,7,0.3917,0.0
+SRP094424,iPSC,Hepatocyte-Like Cell,shared,68,0,0,1.7456,0.263
+SRP094424,iPSC,Hepatocyte-Like Cell,shared600,68,0,0,1.748,0.2982
+SRP094424,iPSC,Hepatocyte-Like Cell,adjacent,68,1,1,0.3357,0.0
+SRP094424,iPSC,Hepatocyte-Like Cell,alternate,68,13,6,0.2069,0.0615
+SRP094424,iPSC,Hepatocyte-Like Cell,intron,68,7,50,0.0,0.0
+SRP094424,iPSC,Hepatocyte-Like Cell,upstream,68,17,29,0.0,0.0
+SRP094424,iPSC,Hepatocyte-Like Cell,ratio,66,10,7,0.212,0.0
+SRP094424,iPSC,Hepatocyte-Like Cell,ratio_600,63,8,7,0.203,0.0
+SRP094424,iPSC,White Adipocyte,recipe,68,1,8,0.3917,0.0
+SRP094424,iPSC,White Adipocyte,shared,68,0,0,1.7456,0.1191
+SRP094424,iPSC,White Adipocyte,shared600,68,0,0,1.748,0.11
+SRP094424,iPSC,White Adipocyte,adjacent,68,3,0,0.3357,0.0
+SRP094424,iPSC,White Adipocyte,alternate,68,10,6,0.2069,0.0
+SRP094424,iPSC,White Adipocyte,intron,68,2,54,0.0,0.0
+SRP094424,iPSC,White Adipocyte,upstream,68,2,44,0.0,0.0
+SRP094424,iPSC,White Adipocyte,ratio,61,2,7,0.2166,0.0
+SRP094424,iPSC,White Adipocyte,ratio_600,55,2,6,0.2223,0.0

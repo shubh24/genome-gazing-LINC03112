@@ -1,0 +1,23 @@
+reviewed human sequences 42545
+A MQSLISPVTK 10 0
+A AILVALFIFAILLILYVILWYICR 24 0
+A DVDCDHGI 8 0
+B MR 2 16469
+B R 1 42443
+B GAGAGLR 7 0
+B AR 2 30387
+B SGVVSAAPR 9 0
+B APARPPPSR 9 0
+B APR 3 5235
+B WGHAVSHLAGDQGDPGGPLHLR 22 0
+B HPPHPLR 7 0
+B DPLVHLPR 8 0
+B CGL 3 3914
+S4 154258 rows 0 matches. shortest 9
+S5 138831 rows 0 matches. shortest 28
+multi 22734 combined 176924 hits []
+other 4279
+multiple.EachLoc 11992
+total 170529 hits []
+extra residues 18 precursor digest ['PRPAPPR', 'APRPPARPAGAMQSLISPVTK', 'AILVALFIFAILLILYVILWYICR', 'DVDCDHGI']
+extended molecule hits []

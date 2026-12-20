@@ -1,0 +1,15 @@
+run,filter,raw_offset,codon35,codons27_41,most_frequent_codons_in_window,maximum_count
+SRR9596299,all,13,13,87,30,14
+SRR9596299,all,14,14,91,35,14
+SRR9596299,all,15,13,92,30,17
+SRR9596299,all,16,9,93,31,14
+SRR9596299,all,17,7,93,36,14
+SRR9596299,all,18,4,94,31,17
+SRR9596299,all,19,6,91,32,14
+SRR9596299,distinct,13,11,61,30,13
+SRR9596299,distinct,14,12,63,35,12
+SRR9596299,distinct,15,11,64,30,14
+SRR9596299,distinct,16,8,65,31,13
+SRR9596299,distinct,17,6,65,36,12
+SRR9596299,distinct,18,3,66,31,14
+SRR9596299,distinct,19,3,64,32,13

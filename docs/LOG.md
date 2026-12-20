@@ -1,0 +1,28 @@
+# Research log
+
+This record combines the main discussion, the neural and animal side discussions, and the agent reports. It preserves scientific decisions and failed tests. It omits private conversation. Dates refer to the research review. Earlier reports describe the information available at each step.
+
+## 19 December 2026 — Initial question
+
+- [Review of the conjecture](../LINC03112.md). We started with a known site in GRCh38, chrX 2,584,026–2,584,154 on the reverse strand. Coordinates here include both ends. The pseudoautosomal region also occurs on Y. The 129 bases cover a small part of the gene. The sequence comparison supports a constraint on A. It cannot establish a stable product or a calcium pump effect.
+- [Early pause review](../pause.md). The rat cluster was already in the original report. We asked whether translation itself could have a role. We made no claim to discovery of a new pause. Further reading included the [community analysis](https://github.com/yuj1r0/claude-conjecture-01) and [Genomefolio](https://genomefolio.com/research/linc03112/). We do not count web commentary as independent data.
+
+## 19–20 December 2026 — Raw data and controls
+
+1. [Rat and primate screens](../research/history/early.md). We compared limited parts of files with a complete rat run. The complete run includes its initial part. We cannot count the two as independent observations. In the [later calibration](../research/pause/report.md) the peak moved from codon 35 to 30 or 31. Different choices of offset caused the change.
+2. [Human studies](../human71/report.md). The published total across 71 studies gives 47, 52 and 25 footprints in three frames. The totals cannot recover the distribution by person or cell type. The six neural libraries are a separate test. The [control threshold](../research/frames/report.md) removed nearly all informative observations.
+3. [Stage comparison](../stage-comparison.csv), [paired RNA](../rna-pairs/report.md) and [development](../development/report.md). We asked whether a signal in neural precursors reflected RNA amount or translation. The RNA signal rose from stem cells. The two replicates at each stage do not support a precise time for a peak. The [fraction analysis](../research/context/README.md) explains why the later stages remain uncertain.
+4. [Animal comparison](../research/evolution/report.md). The aligned upstream start in dog, walrus and Arctic ground squirrel contradicted our early primate-only idea. A shared start does not establish a shared RNA start or a shared B stop.
+
+## 20 December 2026 — Replication and detection
+
+- [Human long reads](../research/longreads/report.md). We found the 3.25%, 10.81% and 79.33% pattern. The three stocks came from one donor. The atlas protein database lacked both complete predictions. A search restricted to that database would miss these entries.
+- [Independent long reads](../research/replication/report.md). An organoid study supported the RNA structure. The stem cell and neuron comparison lacked enough reads. A separate processed Nanopore annotation omitted the target region. We did not interpret this as absent expression.
+- [Human donor analysis](../research/replication_summary.md). We separated local RNA coverage from the share of reads across a join. The conclusions differed. We checked corrected donor labels, clone overlap, two denominators, minimum counts, other cell types and [adult tissues](../research/tissue/junction_report.md).
+- [Mouse short reads](../research/mouse/report.md) and [long reads](../research/othercells/mouse_long.md). We found the expected connections. Sparse reads and reference selection limit the [sequence agreement test](../research/othercells/mouse_consensus.md). No comparable percentage is available.
+- [Peptide lists](../research/peptide/report.md) and [raw spectrum analysis](../research/spectra/methods.md). We tested ten initial matches against known human fragments. All ten lost that comparison. We retained the [competing sequences and scores](../research/spectra/competition.csv).
+- [Next questions](HYPOTHESES.md). The first priority is a matched long-read study with independent donors. A larger collection of short joins alone cannot settle the question.
+
+## Record maintenance
+
+For each later entry give the date, the question, the data and method, the result, the limit and the next decision. Link calculations and any superseded result. Update the main table in the same change.

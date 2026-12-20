@@ -1,0 +1,90 @@
+{
+  "hashes": {
+    "alt": "ef1182c5d56950e71b51514190cc98b723f3f97e6c02fa405a2d5c9d7de882f1",
+    "book": "7b607f1b37fd06cbd9fd165116c925144895fd90481e3e6eef34c7053d8a833e",
+    "gt_joins": "185ad5675294e3a30aef4560955f7dc99866b277ee31fda1671137255904d365",
+    "gt_metadata": "145d6335e306b1c4fe5d83944657e1753cdf3b9c497b963f177091dba5391fce",
+    "rat_genes": "d2a97b3c900fcb55483b8bcc8f4befd120d3fda6fef39de69a9078852673307c",
+    "rat_head": "ff2827fac234de611ebaaaa659966ecc423e5063277de20730a4ff9bc972018d",
+    "rat_seq": "ce65ba25d734bb5cfd5e94fd3b69e34b7225ede86c779494b48699901da6ad41",
+    "sra_joins": "ef35ba6971a526064b5d391477912858be03f220aab54d075e095c11fd5f999f",
+    "window": "138eed323a8a746317735c26820ce36656d3198fbeda4bdc436a8cb3e51224a4"
+  },
+  "mouse": {
+    "SRR14630756": {
+      "bases": 2046391418,
+      "bytes": 1848747627,
+      "md5": "b70c779c2645af97b28fe776cbf3cafa",
+      "reads": 2388809,
+      "stage": "TGS_Adult",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR14630756/SRR14630756"
+    },
+    "SRR14630757": {
+      "bases": 2122049562,
+      "bytes": 1922592862,
+      "md5": "5eb33a9b4d75909fcf50d21da822a044",
+      "reads": 2711619,
+      "stage": "TGS_P8",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR14630757/SRR14630757"
+    },
+    "SRR14630758": {
+      "bases": 1615784890,
+      "bytes": 1462947295,
+      "md5": "f2c2656e9107857033d469b91dfe9c65",
+      "reads": 2162986,
+      "stage": "TGS_P1.5",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR14630758/SRR14630758"
+    },
+    "SRR14630759": {
+      "bases": 2368500521,
+      "bytes": 2142836224,
+      "md5": "b0109d2e062f9d093660821dd1548bfe",
+      "reads": 2800319,
+      "stage": "TGS_E17.5",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR14630759/SRR14630759"
+    },
+    "SRR14630760": {
+      "bases": 1752519604,
+      "bytes": 1585036380,
+      "md5": "48f78b1e1d63a3dc7a70f6b66ffcbd1c",
+      "reads": 2324306,
+      "stage": "TGS_E15.5",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR14630760/SRR14630760"
+    }
+  },
+  "rat": {
+    "SRR11853162": {
+      "bytes": "63601860",
+      "matches": "4",
+      "prefix_md5": "1de09f0a33b8338d86b74ee089bd189f",
+      "reads": "2969722",
+      "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR118/062/SRR11853162/SRR11853162.fastq.gz"
+    },
+    "SRR11853163": {
+      "bytes": "14631059",
+      "matches": "0",
+      "prefix_md5": "b27a375e8a401263066a9ff5906ea882",
+      "reads": "679126",
+      "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR118/063/SRR11853163/SRR11853163.fastq.gz"
+    },
+    "SRR9596297": {
+      "bytes": "67371915",
+      "matches": "14",
+      "prefix_md5": "f0136ed97dac0a6256ec0e3338a83bdc",
+      "reads": "3269435",
+      "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR959/007/SRR9596297/SRR9596297.fastq.gz"
+    },
+    "SRR9596299": {
+      "bytes": "394909060",
+      "matches": "73",
+      "prefix_md5": "a4a2165a223568264ba0fb9264f0b277",
+      "reads": "19666465",
+      "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR959/009/SRR9596299/SRR9596299.fastq.gz"
+    }
+  },
+  "sra": {
+    "bytes": 1123798771,
+    "sha256": "837bb48bd994f3345a00b3e6bd7575ad1f29b24633c1934d1e273d0606458c32",
+    "url": "https://snaptron.cs.jhu.edu/data/srav3h/samples.tsv"
+  }
+}

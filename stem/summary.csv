@@ -1,0 +1,7 @@
+record,reference_start_raw_zero_based,longest_exact_in_ORF,longest_exact_anywhere,near_match_in_ORF_25nt,dedup_group
+33101103,-14,18,31,False,1
+44162155,37,29,29,True,2
+49282557,37,29,29,True,2
+67871192,37,29,29,True,2
+75780053,50,32,32,True,3
+131856065,37,29,29,True,2

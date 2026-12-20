@@ -1,0 +1,13 @@
+path,bytes,verified_md5,download,saved_results
+development/SRR5339940,4231414235,e9b137b358a28061bb25c5d5692e5da1,https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR5339940/SRR5339940,development/SRR5339940.confirmed development/SRR5339940.mouse development/mouse129.csv
+development/SRR5339941,1632470680,b135198562dcfe448509642c2a7771c2,https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR5339941/SRR5339941,development/SRR5339941.confirmed development/SRR5339941.mouse development/mouse129.csv
+development/SRR5339942,4155041395,2a7bc61df31c438efa3f4f05c165c508,https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR5339942/SRR5339942,development/SRR5339942.confirmed development/SRR5339942.mouse development/mouse129.csv
+development/SRR5339943,1621757415,7abcacde9e12898ee9418870af350112,https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR5339943/SRR5339943,development/SRR5339943.confirmed development/SRR5339943.mouse development/mouse129.csv
+development/SRR5339944,2637839485,94045b7dc340fed5757450fa470f3a89,https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR5339944/SRR5339944,development/SRR5339944.confirmed development/SRR5339944.mouse development/mouse129.csv
+development/SRR5339945,1615374797,fc2329a03ea2d6fe54f377ec4fa2a6db,https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR5339945/SRR5339945,development/SRR5339945.confirmed development/SRR5339945.mouse development/mouse129.csv
+rna-pairs/SRR5680915,2152468386,41c2f7429ccb1d107a14f862791f48aa,https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR5680915/SRR5680915,rna-pairs/SRR5680915.measured.json development/SRR5680915.hits development/human_counts.csv
+rna-pairs/SRR5680916,1799010470,a3ef7c9f4ea01b236468522fca659c77,https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR5680916/SRR5680916,rna-pairs/SRR5680916.measured.json development/SRR5680916.hits development/human_counts.csv
+rna-pairs/SRR5680919,4627929184,a182928e1b4001a4eab97e706b0145e4,https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR5680919/SRR5680919,rna-pairs/SRR5680919.measured.json development/SRR5680919.hits development/human_counts.csv
+rna-pairs/SRR5680920,13643175053,525dcb4fffc28c1596837f3e696c2c51,https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR5680920/SRR5680920,rna-pairs/SRR5680920.measured.json development/SRR5680920.hits development/human_counts.csv
+rna-pairs/SRR5680923,7023873583,f8753a1dee0eb71120618d0cb1b17e28,https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR5680923/SRR5680923,rna-pairs/SRR5680923.measured.json development/SRR5680923.hits development/human_counts.csv
+rna-pairs/SRR5680924,6162101049,b89b37d9f6c9565e988d87d890c90f22,https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR5680924/SRR5680924,rna-pairs/SRR5680924.measured.json development/SRR5680924.hits development/human_counts.csv

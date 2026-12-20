@@ -1,0 +1,7 @@
+run_accession	experiment_title	sample_title	read_count	base_count	library_layout	library_strategy
+SRR5339944	Illumina HiSeq 2000 sequencing: GSM2533847: RNAseq_CN_1 Mus musculus RNA-Seq	RNAseq_CN_1	61350785	6012376930	PAIRED	RNA-Seq
+SRR5339943	Illumina HiSeq 2000 sequencing: GSM2533846: RNAseq_NPC_2 Mus musculus RNA-Seq	RNAseq_NPC_2	44485699	4359598502	PAIRED	RNA-Seq
+SRR5339940	Illumina HiSeq 2000 sequencing: GSM2533843: RNAseq_ES_1 Mus musculus RNA-Seq	RNAseq_ES_1	90089426	9008942600	PAIRED	RNA-Seq
+SRR5339942	Illumina HiSeq 2000 sequencing: GSM2533845: RNAseq_NPC_1 Mus musculus RNA-Seq	RNAseq_NPC_1	88462047	8846204700	PAIRED	RNA-Seq
+SRR5339945	Illumina HiSeq 2000 sequencing: GSM2533848: RNAseq_CN_2 Mus musculus RNA-Seq	RNAseq_CN_2	44502679	4361262542	PAIRED	RNA-Seq
+SRR5339941	Illumina HiSeq 2000 sequencing: GSM2533844: RNAseq_ES_2 Mus musculus RNA-Seq	RNAseq_ES_2	44415392	4352708416	PAIRED	RNA-Seq

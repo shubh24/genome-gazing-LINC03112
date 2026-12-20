@@ -1,0 +1,96 @@
+# Reproduce the results
+
+Use a clean working copy. The programs use relative paths. Some programs replace their output files. Use Python 3.11 or later with assertions enabled. Run commands from the repository root unless a command changes the directory.
+
+## Local checks
+
+These commands require no network access. The first command checks the figures against saved tables and tests local links. It does not verify the raw downloads. The other commands repeat selected calculations.
+
+```sh
+python3 scripts/check.py
+python3 check.py
+(cd rawcheck && python3 verify.py)
+(cd fullrat && python3 verify.py)
+(cd development && python3 summarize.py)
+(cd research/frames && python3 recount.py)
+(cd research/evolution && python3 audit.py)
+```
+
+## Original human RNA percentages
+
+Install DuckDB in a separate Python environment. We used version 2.0.1. Use curl with byte range support. The [source record](https://zenodo.org/records/16897791) has a large ZIP file. The commands retrieve selected files. The server must support range requests. Compare the files with the [saved checksums](../research/longreads/verified_files.csv). The ZIP reader also checks each entry.
+
+```sh
+cd research/longreads
+curl -fsSL https://zenodo.org/api/records/16897791 -o record.json
+curl -fsSL --max-filesize 131072 -r -131072 https://zenodo.org/records/16897791/files/V47.zip -o index.tail
+python3 parts.py final_expression.parquet final_classification.parquet
+python3 counts.py
+python3 parts.py final_transcripts.fasta final_transcripts.gtf hybrid.fasta
+python3 verify.py
+```
+
+The count script checks the two LINC03112 model IDs against the classification table. The sequence check uses the reverse strand of the reference for the two predicted products. Compare the transcript positions with [the exon records](../research/longreads/locus.gtf). The atlas groups reads into models before our analysis. Those assignments are an input.
+
+## Independent tests
+
+- For earlier RNA and ribosome data, use the [historical methods](../research/history/early.md). The [archive inventory](../research/archives.csv) lists source URLs and original intermediate file names. Raw intermediates are not part of this checkout.
+- For GTEx tissues, human donor joins, mouse long reads and rat calibration, use the [public runners](../research/public_methods/README.md). Start in research. These programs use temporary storage. Check the size of each download first.
+- For human long reads, see the [replication report](../research/replication/report.md). Run `sh restore.sh` in research/replication in an isolated environment. It downloads data and installs pysam locally. For the annotation check run `sh fetch_ont.sh` and `python3 ont.py`.
+- For frame calibration, see [the thresholds](../research/frames/report.md). The full analysis requires original candidate tables, ENA prefixes from download.py, and UCSC hg38 [chromosome 19](https://hgdownload.soe.ucsc.edu/goldenPath/hg38/chromosomes/chr19.fa.gz) and [refGene](https://hgdownload.soe.ucsc.edu/goldenPath/hg38/database/refGene.txt.gz) in /tmp/linc-chr19.gz and /tmp/linc-refGene.gz. Prefix lengths can vary. Use recount.py for the exact saved controls.
+
+## Human coverage and side analyses
+
+Use pyBigWig with remote support. This separate procedure keeps sample metadata locally. Do not commit the metadata. Check the [source size and hash](../research/othercells/source.json). The first file exceeds 1 GB. The analysis stops if expected coverage files are missing.
+
+```sh
+cd research/othercells
+curl -fsSL https://snaptron.cs.jhu.edu/data/srav3h/samples.tsv -o samples.tsv
+curl -fsSL 'https://snaptron.cs.jhu.edu/srav3h/snaptron?regions=chrX:2567293-2567294' -o nearby.tsv
+curl -fsSL https://pmc-oa-opendata.s3.amazonaws.com/PMC5738408.1/41467_2017_2330_MOESM5_ESM.xlsx -o labels.xlsx
+cd ../neural
+mkdir -p coverage
+python3 screen.py
+python3 parallel.py SRP056822 SRP124299 SRP126560 SRP041179 SRP047194 SRP094424 SRP041159
+python3 coverage.py
+python3 changes.py
+python3 metabolic.py
+python3 draw.py
+cd ../context
+curl -fsSL https://snaptron.cs.jhu.edu/data/gtexv2/samples.tsv -o ../tissue/samples.tsv
+curl -fsSL 'https://snaptron.cs.jhu.edu/gtexv2/snaptron?regions=chrX:2567293-2583843&exact=1' -o ../tissue/junction.tsv
+curl -fsSL https://ftp.ncbi.nlm.nih.gov/geo/rnaseq_counts/GSE100nnn/GSE100007_norm_counts_TPM_GRCh38.p13_NCBI.tsv.gz -o tpm.gz
+python3 recheck.py
+```
+
+## Mouse short reads
+
+Use cc and NCBI SRA Toolkit vdb-dump on PATH. The six archives require about 17 GB. Allow at least 45 GB free for files and working space. Use an isolated system with an unused /tmp/linc-mouse-isoforms directory. The program keeps downloads there for verification.
+
+```sh
+(cd development && cc -O3 pairscan.c -o pairscan)
+cd research/mouse
+python3 keys.py > window.keys
+python3 rescan.py 1 3 5 0 2 4
+python3 quantify.py
+python3 verify.py
+python3 depth.py
+python3 splice.py
+```
+
+## Peptides and spectra
+
+Use the [Cao study guide](../research/peptide/report.md) for the published peptide lists. For spectra, read the [search settings](../research/spectra/methods.md). Keep the saved findings.txt for the candidate sequences. The indexed download uses multiple requests per file. A new run can have a different prefix count. The total number of scans should agree. A later UniProt release can change the competitors.
+
+```sh
+(cd research/peptide && python3 restore.py --reference-only)
+cd research/spectra
+python3 ranges.py index
+python3 ranges.py
+python3 audit.py
+python3 score.py
+python3 compete.py
+python3 nulltest.py
+```
+
+These instructions describe the original analysis and later checks. We have not repeated every remote download from a fresh checkout. Retain the source version and error message if an external service changes.

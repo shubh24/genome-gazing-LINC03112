@@ -1,0 +1,605 @@
+min_rin,tissue,donors,marker,cortex_median,tissue_median,cortex_higher,ties,tissue_higher
+0,Adipose - Subcutaneous,199,2583843,7.6526,1.4738,162,2,35
+0,Adipose - Subcutaneous,199,2609105,0.0,4.0589,23,19,157
+0,Adipose - Subcutaneous,199,2570010,0.0,1.437,9,58,132
+0,Adipose - Subcutaneous,199,2604999,0.0,0.0,5,175,19
+0,Adipose - Subcutaneous,199,all,8.8092,8.0908,112,1,86
+0,Adipose - Subcutaneous,106,fraction_5plus,0.9464,0.2,103,0,3
+0,Adipose - Visceral (Omentum),158,2583843,7.8629,1.1857,135,8,15
+0,Adipose - Visceral (Omentum),158,2609105,0.0,2.3617,27,17,114
+0,Adipose - Visceral (Omentum),158,2570010,0.0,1.9808,4,35,119
+0,Adipose - Visceral (Omentum),158,2604999,0.0,0.0,5,136,17
+0,Adipose - Visceral (Omentum),158,all,9.2687,6.9814,100,0,58
+0,Adipose - Visceral (Omentum),67,fraction_5plus,0.963,0.2,66,1,0
+0,Adrenal Gland,44,2583843,7.59,0.0,41,1,2
+0,Adrenal Gland,44,2609105,0.0,0.0,14,20,10
+0,Adrenal Gland,44,2570010,0.0,0.0,2,29,13
+0,Adrenal Gland,44,2604999,0.0,0.0,0,44,0
+0,Adrenal Gland,44,all,8.4939,1.0205,40,1,3
+0,Adrenal Gland,2,fraction_5plus,0.8667,0.2,2,0,0
+0,Artery - Aorta,112,2583843,7.7107,1.1249,95,4,13
+0,Artery - Aorta,112,2609105,0.0,2.7663,20,6,86
+0,Artery - Aorta,112,2570010,0.0,0.0,7,61,44
+0,Artery - Aorta,112,2604999,0.0,0.0,3,94,15
+0,Artery - Aorta,112,all,8.2176,4.8303,78,1,33
+0,Artery - Aorta,32,fraction_5plus,0.9433,0.2857,31,0,1
+0,Artery - Coronary,56,2583843,7.8294,1.1863,48,2,6
+0,Artery - Coronary,56,2609105,0.0,1.3872,9,11,36
+0,Artery - Coronary,56,2570010,0.0,0.0,3,34,19
+0,Artery - Coronary,56,2604999,0.0,0.0,0,49,7
+0,Artery - Coronary,56,all,8.4998,3.5504,40,0,16
+0,Artery - Coronary,14,fraction_5plus,0.9615,0.3542,13,0,1
+0,Artery - Tibial,186,2583843,7.9459,0.0,169,7,10
+0,Artery - Tibial,186,2609105,0.0,2.588,34,14,138
+0,Artery - Tibial,186,2570010,0.0,0.0,14,107,65
+0,Artery - Tibial,186,2604999,0.0,0.0,3,158,25
+0,Artery - Tibial,186,all,9.0053,3.9594,143,0,43
+0,Artery - Tibial,47,fraction_5plus,0.9167,0.2,47,0,0
+0,Bladder,2,2583843,9.8222,2.44,2,0,0
+0,Bladder,2,2609105,0.9816,0.61,1,1,0
+0,Bladder,2,2570010,0.0,0.0,0,2,0
+0,Bladder,2,2604999,0.0,0.0,0,2,0
+0,Bladder,2,all,10.8038,3.05,2,0,0
+0,Bladder,1,fraction_5plus,0.875,0.8,1,0,0
+0,Brain - Amygdala,114,2583843,6.8799,4.2825,75,1,38
+0,Brain - Amygdala,114,2609105,0.0,0.8141,30,38,46
+0,Brain - Amygdala,114,2570010,0.0,0.0,9,94,11
+0,Brain - Amygdala,114,2604999,0.0,0.0,4,110,0
+0,Brain - Amygdala,114,all,8.3446,5.3177,71,0,43
+0,Brain - Amygdala,44,fraction_5plus,0.9045,0.8889,22,7,15
+0,Brain - Anterior cingulate cortex (BA24),139,2583843,7.525,7.1063,68,0,71
+0,Brain - Anterior cingulate cortex (BA24),139,2609105,0.0,0.0,40,47,52
+0,Brain - Anterior cingulate cortex (BA24),139,2570010,0.0,0.0,10,110,19
+0,Brain - Anterior cingulate cortex (BA24),139,2604999,0.0,0.0,1,133,5
+0,Brain - Anterior cingulate cortex (BA24),139,all,8.4945,8.5529,68,0,71
+0,Brain - Anterior cingulate cortex (BA24),72,fraction_5plus,0.9808,0.9258,37,17,18
+0,Brain - Caudate (basal ganglia),193,2583843,7.7858,0.8048,175,8,10
+0,Brain - Caudate (basal ganglia),193,2609105,0.0,1.0212,48,56,89
+0,Brain - Caudate (basal ganglia),193,2570010,0.0,0.0,14,151,28
+0,Brain - Caudate (basal ganglia),193,2604999,0.0,0.0,3,186,4
+0,Brain - Caudate (basal ganglia),193,all,9.3543,2.0776,165,4,24
+0,Brain - Caudate (basal ganglia),21,fraction_5plus,0.9213,0.6,19,2,0
+0,Brain - Cerebellar Hemisphere,175,2583843,7.8304,2.2995,142,4,29
+0,Brain - Cerebellar Hemisphere,175,2609105,0.0,0.0,62,86,27
+0,Brain - Cerebellar Hemisphere,175,2570010,0.0,0.0,10,158,7
+0,Brain - Cerebellar Hemisphere,175,2604999,0.0,0.0,4,170,1
+0,Brain - Cerebellar Hemisphere,175,all,9.109,2.8118,148,2,25
+0,Brain - Cerebellar Hemisphere,38,fraction_5plus,0.919,0.9406,12,12,14
+0,Brain - Cerebellum,207,2583843,8.3304,6.513,126,0,81
+0,Brain - Cerebellum,207,2609105,0.0,0.0,76,87,44
+0,Brain - Cerebellum,207,2570010,0.0,0.0,22,169,16
+0,Brain - Cerebellum,207,2604999,0.0,0.0,4,202,1
+0,Brain - Cerebellum,207,all,9.7887,7.314,135,0,72
+0,Brain - Cerebellum,99,fraction_5plus,0.9333,1.0,35,25,39
+0,Brain - Cortex,275,2583843,7.4106,7.4106,0,275,0
+0,Brain - Cortex,275,2609105,0.0,0.0,0,275,0
+0,Brain - Cortex,275,2570010,0.0,0.0,0,275,0
+0,Brain - Cortex,275,2604999,0.0,0.0,0,275,0
+0,Brain - Cortex,275,all,8.6473,8.6473,0,275,0
+0,Brain - Cortex,191,fraction_5plus,0.9333,0.9333,0,191,0
+0,Brain - Frontal Cortex (BA9),159,2583843,7.1753,8.3179,72,1,86
+0,Brain - Frontal Cortex (BA9),159,2609105,0.0,0.0,57,60,42
+0,Brain - Frontal Cortex (BA9),159,2570010,0.0,0.0,8,139,12
+0,Brain - Frontal Cortex (BA9),159,2604999,0.0,0.0,4,147,8
+0,Brain - Frontal Cortex (BA9),159,all,8.8092,8.9281,75,0,84
+0,Brain - Frontal Cortex (BA9),87,fraction_5plus,0.95,0.9615,32,22,33
+0,Brain - Hippocampus,148,2583843,7.8081,2.5945,114,2,32
+0,Brain - Hippocampus,148,2609105,0.0,0.0,54,46,48
+0,Brain - Hippocampus,148,2570010,0.0,0.0,11,119,18
+0,Brain - Hippocampus,148,2604999,0.0,0.0,2,146,0
+0,Brain - Hippocampus,148,all,9.3994,3.7778,114,1,33
+0,Brain - Hippocampus,42,fraction_5plus,0.9523,0.875,27,7,8
+0,Brain - Hypothalamus,154,2583843,7.2717,9.6017,70,2,82
+0,Brain - Hypothalamus,154,2609105,0.0,0.0,53,67,34
+0,Brain - Hypothalamus,154,2570010,0.0,0.0,9,116,29
+0,Brain - Hypothalamus,154,2604999,0.0,0.0,4,146,4
+0,Brain - Hypothalamus,154,all,8.73,10.5054,70,1,83
+0,Brain - Hypothalamus,83,fraction_5plus,0.95,0.9655,28,21,34
+0,Brain - Nucleus accumbens (basal ganglia),190,2583843,7.9251,1.1857,160,11,19
+0,Brain - Nucleus accumbens (basal ganglia),190,2609105,0.0,0.8551,54,54,82
+0,Brain - Nucleus accumbens (basal ganglia),190,2570010,0.0,0.0,14,153,23
+0,Brain - Nucleus accumbens (basal ganglia),190,2604999,0.0,0.0,4,176,10
+0,Brain - Nucleus accumbens (basal ganglia),190,all,9.3955,3.4713,156,3,31
+0,Brain - Nucleus accumbens (basal ganglia),55,fraction_5plus,0.9286,0.7143,41,6,8
+0,Brain - Putamen (basal ganglia),163,2583843,8.3524,0.933,141,7,15
+0,Brain - Putamen (basal ganglia),163,2609105,0.0,0.8487,48,45,70
+0,Brain - Putamen (basal ganglia),163,2570010,0.0,0.0,12,142,9
+0,Brain - Putamen (basal ganglia),163,2604999,0.0,0.0,6,148,9
+0,Brain - Putamen (basal ganglia),163,all,9.9409,2.2743,140,2,21
+0,Brain - Putamen (basal ganglia),24,fraction_5plus,0.9167,0.4643,19,3,2
+0,Brain - Spinal cord (cervical c-1),109,2583843,7.0903,2.0437,82,5,22
+0,Brain - Spinal cord (cervical c-1),109,2609105,0.0,0.0,41,42,26
+0,Brain - Spinal cord (cervical c-1),109,2570010,0.0,0.0,7,80,22
+0,Brain - Spinal cord (cervical c-1),109,2604999,0.0,0.0,1,105,3
+0,Brain - Spinal cord (cervical c-1),109,all,8.3524,3.4119,84,3,22
+0,Brain - Spinal cord (cervical c-1),27,fraction_5plus,0.9091,0.9412,14,6,7
+0,Brain - Substantia nigra,109,2583843,6.7956,3.4323,66,2,41
+0,Brain - Substantia nigra,109,2609105,0.0,0.0,35,41,33
+0,Brain - Substantia nigra,109,2570010,0.0,0.0,8,79,22
+0,Brain - Substantia nigra,109,2604999,0.0,0.0,5,101,3
+0,Brain - Substantia nigra,109,all,8.8092,5.4264,65,0,44
+0,Brain - Substantia nigra,42,fraction_5plus,0.9394,0.9165,23,6,13
+0,Breast - Mammary Tissue,132,2583843,7.8133,1.073,112,7,13
+0,Breast - Mammary Tissue,132,2609105,0.0,3.2709,18,8,106
+0,Breast - Mammary Tissue,132,2570010,0.0,1.2958,7,41,84
+0,Breast - Mammary Tissue,132,2604999,0.0,0.0,4,116,12
+0,Breast - Mammary Tissue,132,all,9.2767,7.0406,84,0,48
+0,Breast - Mammary Tissue,64,fraction_5plus,0.9464,0.1429,63,0,1
+0,Cells - Cultured fibroblasts,131,2583843,8.3524,0.0,122,7,2
+0,Cells - Cultured fibroblasts,131,2609105,0.0,1.1938,34,20,77
+0,Cells - Cultured fibroblasts,131,2570010,0.0,0.0,13,74,44
+0,Cells - Cultured fibroblasts,131,2604999,0.0,0.0,3,126,2
+0,Cells - Cultured fibroblasts,131,all,9.7887,1.9912,107,0,24
+0,Cells - Cultured fibroblasts,15,fraction_5plus,0.875,0.0,15,0,0
+0,Cells - EBV-transformed lymphocytes,29,2583843,8.3304,0.8401,28,1,0
+0,Cells - EBV-transformed lymphocytes,29,2609105,0.0,1.4535,4,5,20
+0,Cells - EBV-transformed lymphocytes,29,2570010,0.0,0.0,2,15,12
+0,Cells - EBV-transformed lymphocytes,29,2604999,0.0,0.0,0,29,0
+0,Cells - EBV-transformed lymphocytes,29,all,9.1832,2.5202,24,1,4
+0,Cells - EBV-transformed lymphocytes,11,fraction_5plus,0.9091,0.3636,11,0,0
+0,Cervix - Ectocervix,3,2583843,4.9005,7.7164,1,0,2
+0,Cervix - Ectocervix,3,2609105,0.0,4.0601,0,0,3
+0,Cervix - Ectocervix,3,2570010,0.0,11.9666,0,0,3
+0,Cervix - Ectocervix,3,2604999,0.0,0.0,0,3,0
+0,Cervix - Ectocervix,3,all,4.9005,24.2514,0,0,3
+0,Cervix - Ectocervix,2,fraction_5plus,1.0,0.3496,2,0,0
+0,Cervix - Endocervix,2,2583843,5.6721,6.6867,1,0,1
+0,Cervix - Endocervix,2,2609105,0.0,12.6119,0,0,2
+0,Cervix - Endocervix,2,2570010,0.4254,10.6299,0,0,2
+0,Cervix - Endocervix,2,2604999,0.0,0.0,0,2,0
+0,Cervix - Endocervix,2,all,6.0975,29.9286,0,0,2
+0,Cervix - Endocervix,2,fraction_5plus,0.9167,0.2616,2,0,0
+0,Colon - Sigmoid,92,2583843,6.871,1.2681,79,2,11
+0,Colon - Sigmoid,92,2609105,0.0,2.5119,17,9,66
+0,Colon - Sigmoid,92,2570010,0.0,1.1886,4,35,53
+0,Colon - Sigmoid,92,2604999,0.0,0.0,5,74,13
+0,Colon - Sigmoid,92,all,8.0473,5.4356,60,0,32
+0,Colon - Sigmoid,30,fraction_5plus,0.8397,0.2,28,0,2
+0,Colon - Transverse,61,2583843,6.5005,1.2908,51,1,9
+0,Colon - Transverse,61,2609105,0.9584,2.8293,11,3,47
+0,Colon - Transverse,61,2570010,0.0,1.7494,0,20,41
+0,Colon - Transverse,61,2604999,0.0,0.0,1,54,6
+0,Colon - Transverse,61,all,9.109,7.4983,31,0,30
+0,Colon - Transverse,30,fraction_5plus,0.8452,0.1667,29,0,1
+0,Esophagus - Gastroesophageal Junction,83,2583843,7.1572,1.4816,72,1,10
+0,Esophagus - Gastroesophageal Junction,83,2609105,0.0,1.677,17,13,53
+0,Esophagus - Gastroesophageal Junction,83,2570010,0.0,1.0962,3,33,47
+0,Esophagus - Gastroesophageal Junction,83,2604999,0.0,0.0,0,76,7
+0,Esophagus - Gastroesophageal Junction,83,all,8.2818,5.4812,58,1,24
+0,Esophagus - Gastroesophageal Junction,28,fraction_5plus,0.8974,0.2679,27,1,0
+0,Esophagus - Mucosa,137,2583843,6.6456,0.0,118,9,10
+0,Esophagus - Mucosa,137,2609105,0.0,1.2493,34,38,65
+0,Esophagus - Mucosa,137,2570010,0.0,1.181,6,57,74
+0,Esophagus - Mucosa,137,2604999,0.0,0.0,4,127,6
+0,Esophagus - Mucosa,137,all,7.9503,3.5872,99,2,36
+0,Esophagus - Mucosa,28,fraction_5plus,0.9045,0.2,27,0,1
+0,Esophagus - Muscularis,106,2583843,7.4076,1.3198,87,4,15
+0,Esophagus - Muscularis,106,2609105,0.0,1.6142,17,22,67
+0,Esophagus - Muscularis,106,2570010,0.0,1.2213,4,35,67
+0,Esophagus - Muscularis,106,2604999,0.0,0.0,2,96,8
+0,Esophagus - Muscularis,106,all,8.3881,4.8216,71,1,34
+0,Esophagus - Muscularis,31,fraction_5plus,0.875,0.2857,29,1,1
+0,Fallopian Tube,1,2583843,7.0903,4.5141,1,0,0
+0,Fallopian Tube,1,2609105,0.0,3.6112,0,0,1
+0,Fallopian Tube,1,2570010,0.0,11.7366,0,0,1
+0,Fallopian Tube,1,2604999,0.0,1.8056,0,0,1
+0,Fallopian Tube,1,all,7.0903,21.6675,0,0,1
+0,Fallopian Tube,1,fraction_5plus,1.0,0.2083,1,0,0
+0,Heart - Atrial Appendage,160,2583843,8.0731,0.0,146,8,6
+0,Heart - Atrial Appendage,160,2609105,0.0,0.0,54,48,58
+0,Heart - Atrial Appendage,160,2570010,0.0,0.0,13,102,45
+0,Heart - Atrial Appendage,160,2604999,0.0,0.0,4,151,5
+0,Heart - Atrial Appendage,160,all,9.04,1.5065,138,3,19
+0,Heart - Atrial Appendage,12,fraction_5plus,0.9561,0.3,12,0,0
+0,Heart - Left Ventricle,123,2583843,8.2818,0.0,111,6,6
+0,Heart - Left Ventricle,123,2609105,0.0,0.0,47,56,20
+0,Heart - Left Ventricle,123,2570010,0.0,0.0,9,77,37
+0,Heart - Left Ventricle,123,2604999,0.0,0.0,3,118,2
+0,Heart - Left Ventricle,123,all,9.6701,1.1344,113,1,9
+0,Heart - Left Ventricle,6,fraction_5plus,0.9375,0.2262,5,1,0
+0,Kidney - Cortex,45,2583843,6.6456,1.175,38,1,6
+0,Kidney - Cortex,45,2609105,0.7384,1.6461,13,3,29
+0,Kidney - Cortex,45,2570010,0.0,1.0349,1,18,26
+0,Kidney - Cortex,45,2604999,0.0,0.0,2,40,3
+0,Kidney - Cortex,45,all,8.156,4.9134,27,1,17
+0,Kidney - Cortex,17,fraction_5plus,0.8333,0.1818,15,0,2
+0,Kidney - Medulla,2,2583843,7.1162,0.0,2,0,0
+0,Kidney - Medulla,2,2609105,2.6033,0.0,1,1,0
+0,Kidney - Medulla,2,2570010,0.0,0.4941,0,1,1
+0,Kidney - Medulla,2,2604999,0.0,0.0,0,2,0
+0,Kidney - Medulla,2,all,9.7195,0.4941,2,0,0
+0,Liver,94,2583843,7.9239,0.0,87,5,2
+0,Liver,94,2609105,0.0,0.0,31,40,23
+0,Liver,94,2570010,0.0,0.0,11,56,27
+0,Liver,94,2604999,0.0,0.0,2,91,1
+0,Liver,94,all,9.2078,1.1075,85,1,8
+0,Liver,1,fraction_5plus,0.7143,0.0,1,0,0
+0,Lung,174,2583843,7.7189,1.1031,152,5,17
+0,Lung,174,2609105,0.0,1.4041,42,34,98
+0,Lung,174,2570010,0.0,0.6316,8,80,86
+0,Lung,174,2604999,0.0,0.0,4,156,14
+0,Lung,174,all,8.7787,4.2028,128,0,46
+0,Lung,53,fraction_5plus,0.9455,0.3,52,1,0
+0,Minor Salivary Gland,39,2583843,5.6811,0.0,31,3,5
+0,Minor Salivary Gland,39,2609105,0.0,1.7441,11,5,23
+0,Minor Salivary Gland,39,2570010,0.0,0.9054,1,16,22
+0,Minor Salivary Gland,39,2604999,0.0,0.0,2,35,2
+0,Minor Salivary Gland,39,all,7.9503,3.3351,24,0,15
+0,Minor Salivary Gland,6,fraction_5plus,0.8167,0.1944,5,1,0
+0,Muscle - Skeletal,249,2583843,7.4106,0.0,229,18,2
+0,Muscle - Skeletal,249,2609105,0.0,0.0,93,103,53
+0,Muscle - Skeletal,249,2570010,0.0,0.0,22,187,40
+0,Muscle - Skeletal,249,2604999,0.0,0.0,5,237,7
+0,Muscle - Skeletal,249,all,8.4945,0.0,226,6,17
+0,Muscle - Skeletal,4,fraction_5plus,0.774,0.1667,4,0,0
+0,Nerve - Tibial,193,2583843,8.0069,1.9492,159,1,33
+0,Nerve - Tibial,193,2609105,0.0,2.1502,35,33,125
+0,Nerve - Tibial,193,2570010,0.0,1.4752,5,59,129
+0,Nerve - Tibial,193,2604999,0.0,0.0,4,168,21
+0,Nerve - Tibial,193,all,9.1832,6.8926,122,0,71
+0,Nerve - Tibial,95,fraction_5plus,0.9231,0.3333,89,2,4
+0,Ovary,43,2583843,4.7069,3.0,25,2,16
+0,Ovary,43,2609105,0.0,1.5407,6,6,31
+0,Ovary,43,2570010,0.0,1.6065,1,6,36
+0,Ovary,43,2604999,0.0,0.0,1,39,3
+0,Ovary,43,all,5.3458,7.9205,17,0,26
+0,Ovary,17,fraction_5plus,1.0,0.2857,16,0,1
+0,Pancreas,30,2583843,4.8902,0.0,27,1,2
+0,Pancreas,30,2609105,0.0,0.4742,8,10,12
+0,Pancreas,30,2570010,0.0,0.0,3,13,14
+0,Pancreas,30,2604999,0.0,0.0,0,28,2
+0,Pancreas,30,all,6.5844,2.5318,25,0,5
+0,Pancreas,3,fraction_5plus,0.8333,0.0,3,0,0
+0,Pituitary,213,2583843,7.7694,0.0,191,11,11
+0,Pituitary,213,2609105,0.0,1.0358,67,52,94
+0,Pituitary,213,2570010,0.0,1.0521,8,94,111
+0,Pituitary,213,2604999,0.0,0.0,5,199,9
+0,Pituitary,213,all,9.1832,3.2625,169,2,42
+0,Pituitary,42,fraction_5plus,0.9258,0.2429,41,0,1
+0,Prostate,63,2583843,7.7858,2.4918,48,2,13
+0,Prostate,63,2609105,0.0,3.3604,7,7,49
+0,Prostate,63,2570010,0.0,2.9624,4,9,50
+0,Prostate,63,2604999,0.0,0.0,1,56,6
+0,Prostate,63,all,9.3543,10.6799,26,0,37
+0,Prostate,40,fraction_5plus,0.9,0.2744,40,0,0
+0,Skin - Not Sun Exposed (Suprapubic),198,2583843,7.3504,4.2249,123,2,73
+0,Skin - Not Sun Exposed (Suprapubic),198,2609105,0.0,5.072,14,8,176
+0,Skin - Not Sun Exposed (Suprapubic),198,2570010,0.0,2.5021,5,34,159
+0,Skin - Not Sun Exposed (Suprapubic),198,2604999,0.0,0.0,6,156,36
+0,Skin - Not Sun Exposed (Suprapubic),198,all,8.3803,13.5806,61,0,137
+0,Skin - Not Sun Exposed (Suprapubic),123,fraction_5plus,0.9375,0.375,119,1,3
+0,Skin - Sun Exposed (Lower leg),231,2583843,7.6519,3.2143,163,1,67
+0,Skin - Sun Exposed (Lower leg),231,2609105,0.0,4.8931,13,5,213
+0,Skin - Sun Exposed (Lower leg),231,2570010,0.0,1.4575,8,58,165
+0,Skin - Sun Exposed (Lower leg),231,2604999,0.0,0.0,5,192,34
+0,Skin - Sun Exposed (Lower leg),231,all,8.4641,11.7389,83,0,148
+0,Skin - Sun Exposed (Lower leg),143,fraction_5plus,0.9455,0.2727,140,0,3
+0,Small Intestine - Terminal Ileum,10,2583843,7.199,1.6092,8,0,2
+0,Small Intestine - Terminal Ileum,10,2609105,1.3328,1.3408,5,2,3
+0,Small Intestine - Terminal Ileum,10,2570010,0.0,3.1359,0,1,9
+0,Small Intestine - Terminal Ileum,10,2604999,0.0,0.0,1,9,0
+0,Small Intestine - Terminal Ileum,10,all,10.9154,6.2775,8,0,2
+0,Small Intestine - Terminal Ileum,7,fraction_5plus,0.7778,0.2,6,1,0
+0,Spleen,18,2583843,5.3108,2.0752,11,0,7
+0,Spleen,18,2609105,0.0,0.5453,5,6,7
+0,Spleen,18,2570010,0.0,4.3751,0,3,15
+0,Spleen,18,2604999,0.0,0.0,1,15,2
+0,Spleen,18,all,7.7541,8.0296,9,0,9
+0,Spleen,8,fraction_5plus,0.8056,0.2265,7,0,1
+0,Stomach,46,2583843,8.5036,0.0,41,2,3
+0,Stomach,46,2609105,0.0,1.4096,10,10,26
+0,Stomach,46,2570010,0.0,0.0,2,28,16
+0,Stomach,46,2604999,0.0,0.0,0,41,5
+0,Stomach,46,all,9.7634,2.8013,37,1,8
+0,Stomach,6,fraction_5plus,0.9102,0.1111,6,0,0
+0,Testis,124,2583843,9.2171,1.5703,108,3,13
+0,Testis,124,2609105,0.0,0.0,36,47,41
+0,Testis,124,2570010,0.0,0.0,8,64,52
+0,Testis,124,2604999,0.0,0.0,3,115,6
+0,Testis,124,all,10.3811,2.848,101,1,22
+0,Testis,24,fraction_5plus,0.8731,0.4643,20,2,2
+0,Thyroid,202,2583843,7.7192,1.181,173,10,19
+0,Thyroid,202,2609105,0.0,1.3618,48,42,112
+0,Thyroid,202,2570010,0.0,1.156,9,72,121
+0,Thyroid,202,2604999,0.0,0.0,5,184,13
+0,Thyroid,202,all,8.7153,4.3722,143,1,58
+0,Thyroid,55,fraction_5plus,0.9286,0.2857,53,0,2
+0,Uterus,33,2583843,4.3527,5.1362,16,1,16
+0,Uterus,33,2609105,0.0,3.0914,2,3,28
+0,Uterus,33,2570010,0.0,3.039,1,5,27
+0,Uterus,33,2604999,0.0,0.0,0,30,3
+0,Uterus,33,all,5.1047,12.0791,11,0,22
+0,Uterus,14,fraction_5plus,0.9706,0.3289,13,0,1
+0,Vagina,40,2583843,4.3732,4.8837,19,0,21
+0,Vagina,40,2609105,0.0,3.7731,4,3,33
+0,Vagina,40,2570010,0.0,2.9176,0,7,33
+0,Vagina,40,2604999,0.0,0.0,0,36,4
+0,Vagina,40,all,5.3277,14.2511,6,0,34
+0,Vagina,20,fraction_5plus,0.9321,0.3258,16,1,3
+0,Whole Blood,219,2583843,7.7858,0.0,199,17,3
+0,Whole Blood,219,2609105,0.0,0.9143,65,46,108
+0,Whole Blood,219,2570010,0.0,0.0,15,133,71
+0,Whole Blood,219,2604999,0.0,0.0,6,202,11
+0,Whole Blood,219,all,9.109,1.4264,191,2,26
+0,Whole Blood,16,fraction_5plus,0.8542,0.0,16,0,0
+7,Adipose - Subcutaneous,16,2583843,10.7601,1.8515,16,0,0
+7,Adipose - Subcutaneous,16,2609105,0.0,3.9398,0,1,15
+7,Adipose - Subcutaneous,16,2570010,0.0,2.1398,2,1,13
+7,Adipose - Subcutaneous,16,2604999,0.0,0.0,0,13,3
+7,Adipose - Subcutaneous,16,all,10.9481,9.6412,11,0,5
+7,Adipose - Subcutaneous,14,fraction_5plus,0.9476,0.1779,14,0,0
+7,Adipose - Visceral (Omentum),8,2583843,11.1396,0.0,8,0,0
+7,Adipose - Visceral (Omentum),8,2609105,1.1547,2.9309,1,0,7
+7,Adipose - Visceral (Omentum),8,2570010,0.0,2.8574,0,1,7
+7,Adipose - Visceral (Omentum),8,2604999,0.0,0.0,0,6,2
+7,Adipose - Visceral (Omentum),8,all,12.8654,6.8167,7,0,1
+7,Adipose - Visceral (Omentum),4,fraction_5plus,0.9018,0.1716,4,0,0
+7,Adrenal Gland,2,2583843,12.3983,0.0,2,0,0
+7,Adrenal Gland,2,2609105,0.0,0.0,0,2,0
+7,Adrenal Gland,2,2570010,0.6297,0.0,1,1,0
+7,Adrenal Gland,2,2604999,0.0,0.0,0,2,0
+7,Adrenal Gland,2,all,13.028,0.0,2,0,0
+7,Artery - Aorta,15,2583843,9.0476,1.3614,12,0,3
+7,Artery - Aorta,15,2609105,0.0,3.3735,2,0,13
+7,Artery - Aorta,15,2570010,0.0,0.0,2,9,4
+7,Artery - Aorta,15,2604999,0.0,0.0,0,11,4
+7,Artery - Aorta,15,all,10.6408,6.5385,10,0,5
+7,Artery - Aorta,8,fraction_5plus,0.9352,0.3,8,0,0
+7,Artery - Coronary,4,2583843,5.3362,1.4244,4,0,0
+7,Artery - Coronary,4,2609105,0.0,2.8488,0,1,3
+7,Artery - Coronary,4,2570010,0.0,0.0,1,3,0
+7,Artery - Coronary,4,2604999,0.0,0.0,0,4,0
+7,Artery - Coronary,4,all,6.0231,4.2733,2,0,2
+7,Artery - Coronary,1,fraction_5plus,1.0,0.2857,1,0,0
+7,Artery - Tibial,16,2583843,9.8348,0.0,16,0,0
+7,Artery - Tibial,16,2609105,0.4994,1.8969,3,2,11
+7,Artery - Tibial,16,2570010,0.0,0.0,1,12,3
+7,Artery - Tibial,16,2604999,0.0,0.0,0,14,2
+7,Artery - Tibial,16,all,10.8956,2.45,15,0,1
+7,Artery - Tibial,5,fraction_5plus,0.9231,0.1429,5,0,0
+7,Brain - Amygdala,12,2583843,12.188,6.6203,10,0,2
+7,Brain - Amygdala,12,2609105,1.1657,1.3909,5,2,5
+7,Brain - Amygdala,12,2570010,0.0,0.0,0,11,1
+7,Brain - Amygdala,12,2604999,0.0,0.0,0,12,0
+7,Brain - Amygdala,12,all,13.7388,8.0668,9,0,3
+7,Brain - Amygdala,8,fraction_5plus,0.8875,0.8333,4,0,4
+7,Brain - Anterior cingulate cortex (BA24),13,2583843,11.7367,13.7014,7,0,6
+7,Brain - Anterior cingulate cortex (BA24),13,2609105,0.0,0.0,3,7,3
+7,Brain - Anterior cingulate cortex (BA24),13,2570010,0.0,0.0,0,13,0
+7,Brain - Anterior cingulate cortex (BA24),13,2604999,0.0,0.0,0,13,0
+7,Brain - Anterior cingulate cortex (BA24),13,all,11.7712,13.7014,7,0,6
+7,Brain - Anterior cingulate cortex (BA24),10,fraction_5plus,1.0,1.0,3,5,2
+7,Brain - Caudate (basal ganglia),32,2583843,10.3746,0.3933,31,0,1
+7,Brain - Caudate (basal ganglia),32,2609105,0.0,1.0219,5,10,17
+7,Brain - Caudate (basal ganglia),32,2570010,0.0,0.0,4,25,3
+7,Brain - Caudate (basal ganglia),32,2604999,0.0,0.0,0,31,1
+7,Brain - Caudate (basal ganglia),32,all,11.4949,2.0863,30,0,2
+7,Brain - Caudate (basal ganglia),6,fraction_5plus,0.9545,0.7889,6,0,0
+7,Brain - Cerebellar Hemisphere,26,2583843,10.5503,2.8267,21,0,5
+7,Brain - Cerebellar Hemisphere,26,2609105,0.4994,0.0,13,11,2
+7,Brain - Cerebellar Hemisphere,26,2570010,0.0,0.0,1,25,0
+7,Brain - Cerebellar Hemisphere,26,2604999,0.0,0.0,0,26,0
+7,Brain - Cerebellar Hemisphere,26,all,12.1904,3.1698,22,0,4
+7,Brain - Cerebellar Hemisphere,9,fraction_5plus,0.9,0.9412,2,1,6
+7,Brain - Cerebellum,27,2583843,10.5425,7.498,18,0,9
+7,Brain - Cerebellum,27,2609105,0.0,0.0,9,11,7
+7,Brain - Cerebellum,27,2570010,0.0,0.0,4,19,4
+7,Brain - Cerebellum,27,2604999,0.0,0.0,0,26,1
+7,Brain - Cerebellum,27,all,10.9044,8.5636,17,0,10
+7,Brain - Cerebellum,19,fraction_5plus,0.9091,0.9167,8,4,7
+7,Brain - Cortex,50,2583843,10.1499,10.1499,0,50,0
+7,Brain - Cortex,50,2609105,0.0,0.0,0,50,0
+7,Brain - Cortex,50,2570010,0.0,0.0,0,50,0
+7,Brain - Cortex,50,2604999,0.0,0.0,0,50,0
+7,Brain - Cortex,50,all,10.9192,10.9192,0,50,0
+7,Brain - Cortex,41,fraction_5plus,0.9474,0.9474,0,41,0
+7,Brain - Frontal Cortex (BA9),23,2583843,10.5581,8.9745,11,0,12
+7,Brain - Frontal Cortex (BA9),23,2609105,1.2453,0.0,12,6,5
+7,Brain - Frontal Cortex (BA9),23,2570010,0.0,0.0,0,22,1
+7,Brain - Frontal Cortex (BA9),23,2604999,0.0,0.0,0,18,5
+7,Brain - Frontal Cortex (BA9),23,all,12.1327,10.9262,12,0,11
+7,Brain - Frontal Cortex (BA9),19,fraction_5plus,0.95,0.9811,6,4,9
+7,Brain - Hippocampus,15,2583843,10.6854,4.2867,15,0,0
+7,Brain - Hippocampus,15,2609105,0.9988,0.8318,6,3,6
+7,Brain - Hippocampus,15,2570010,0.0,0.0,1,12,2
+7,Brain - Hippocampus,15,2604999,0.0,0.0,0,15,0
+7,Brain - Hippocampus,15,all,12.6393,5.3098,13,0,2
+7,Brain - Hippocampus,7,fraction_5plus,0.9615,0.875,5,1,1
+7,Brain - Hypothalamus,13,2583843,10.5581,18.2935,4,0,9
+7,Brain - Hypothalamus,13,2609105,1.6767,0.0,6,3,4
+7,Brain - Hypothalamus,13,2570010,0.0,0.0,0,12,1
+7,Brain - Hypothalamus,13,2604999,0.0,0.0,0,13,0
+7,Brain - Hypothalamus,13,all,13.5369,18.2935,4,0,9
+7,Brain - Hypothalamus,12,fraction_5plus,0.875,0.9706,3,2,7
+7,Brain - Nucleus accumbens (basal ganglia),25,2583843,10.5581,1.137,21,0,4
+7,Brain - Nucleus accumbens (basal ganglia),25,2609105,0.9037,0.775,8,8,9
+7,Brain - Nucleus accumbens (basal ganglia),25,2570010,0.0,0.0,2,20,3
+7,Brain - Nucleus accumbens (basal ganglia),25,2604999,0.0,0.0,0,22,3
+7,Brain - Nucleus accumbens (basal ganglia),25,all,12.2482,3.7151,21,0,4
+7,Brain - Nucleus accumbens (basal ganglia),9,fraction_5plus,0.95,0.8095,7,2,0
+7,Brain - Putamen (basal ganglia),24,2583843,11.5909,1.1554,22,0,2
+7,Brain - Putamen (basal ganglia),24,2609105,0.8416,0.0,9,7,8
+7,Brain - Putamen (basal ganglia),24,2570010,0.0,0.0,0,23,1
+7,Brain - Putamen (basal ganglia),24,2604999,0.0,0.0,0,24,0
+7,Brain - Putamen (basal ganglia),24,all,13.0881,2.5653,21,0,3
+7,Brain - Putamen (basal ganglia),5,fraction_5plus,0.8333,0.4,3,1,1
+7,Brain - Spinal cord (cervical c-1),14,2583843,10.5503,2.6765,13,0,1
+7,Brain - Spinal cord (cervical c-1),14,2609105,0.6337,0.0,6,5,3
+7,Brain - Spinal cord (cervical c-1),14,2570010,0.0,0.0,1,10,3
+7,Brain - Spinal cord (cervical c-1),14,2604999,0.0,0.0,0,12,2
+7,Brain - Spinal cord (cervical c-1),14,all,12.8348,4.5727,13,0,1
+7,Brain - Spinal cord (cervical c-1),8,fraction_5plus,0.892,0.8,4,1,3
+7,Brain - Substantia nigra,7,2583843,8.3304,3.4323,5,0,2
+7,Brain - Substantia nigra,7,2609105,1.2673,0.9343,2,2,3
+7,Brain - Substantia nigra,7,2570010,0.0,0.0,1,5,1
+7,Brain - Substantia nigra,7,2604999,0.0,0.0,0,5,2
+7,Brain - Substantia nigra,7,all,10.9044,6.2029,5,0,2
+7,Brain - Substantia nigra,4,fraction_5plus,0.9129,0.8611,3,0,1
+7,Breast - Mammary Tissue,10,2583843,9.5651,1.2133,9,0,1
+7,Breast - Mammary Tissue,10,2609105,0.0,4.1978,1,0,9
+7,Breast - Mammary Tissue,10,2570010,0.0,1.0021,0,4,6
+7,Breast - Mammary Tissue,10,2604999,0.0,0.0,0,10,0
+7,Breast - Mammary Tissue,10,all,10.4375,8.4141,7,0,3
+7,Breast - Mammary Tissue,7,fraction_5plus,0.8889,0.125,7,0,0
+7,Cells - Cultured fibroblasts,27,2583843,9.4366,0.0,26,1,0
+7,Cells - Cultured fibroblasts,27,2609105,0.0,1.5029,7,4,16
+7,Cells - Cultured fibroblasts,27,2570010,0.0,0.0,4,12,11
+7,Cells - Cultured fibroblasts,27,2604999,0.0,0.0,0,27,0
+7,Cells - Cultured fibroblasts,27,all,10.9622,3.0439,25,0,2
+7,Cells - Cultured fibroblasts,4,fraction_5plus,0.9545,0.0,4,0,0
+7,Cells - EBV-transformed lymphocytes,11,2583843,10.0929,1.3419,11,0,0
+7,Cells - EBV-transformed lymphocytes,11,2609105,0.9988,2.5771,2,2,7
+7,Cells - EBV-transformed lymphocytes,11,2570010,0.0,0.8761,2,4,5
+7,Cells - EBV-transformed lymphocytes,11,2604999,0.0,0.0,0,11,0
+7,Cells - EBV-transformed lymphocytes,11,all,12.2482,5.2565,11,0,0
+7,Cells - EBV-transformed lymphocytes,7,fraction_5plus,0.875,0.3636,7,0,0
+7,Colon - Sigmoid,2,2583843,8.0755,2.8009,2,0,0
+7,Colon - Sigmoid,2,2609105,0.9985,3.0778,0,0,2
+7,Colon - Sigmoid,2,2570010,0.0,2.4429,0,1,1
+7,Colon - Sigmoid,2,2604999,0.0,0.0,0,2,0
+7,Colon - Sigmoid,2,all,9.5731,8.8101,1,0,1
+7,Colon - Sigmoid,1,fraction_5plus,0.8235,0.5714,1,0,0
+7,Esophagus - Gastroesophageal Junction,4,2583843,2.6904,2.1278,2,0,2
+7,Esophagus - Gastroesophageal Junction,4,2609105,0.0,0.0,0,3,1
+7,Esophagus - Gastroesophageal Junction,4,2570010,0.6297,2.5995,0,0,4
+7,Esophagus - Gastroesophageal Junction,4,2604999,0.0,0.0,0,4,0
+7,Esophagus - Gastroesophageal Junction,4,all,4.0069,5.4938,2,0,2
+7,Esophagus - Gastroesophageal Junction,1,fraction_5plus,1.0,0.6,1,0,0
+7,Esophagus - Mucosa,20,2583843,7.7103,0.9422,18,0,2
+7,Esophagus - Mucosa,20,2609105,0.0,1.3387,2,7,11
+7,Esophagus - Mucosa,20,2570010,0.0,1.4311,2,6,12
+7,Esophagus - Mucosa,20,2604999,0.0,0.0,0,19,1
+7,Esophagus - Mucosa,20,all,8.8242,3.2826,13,0,7
+7,Esophagus - Mucosa,2,fraction_5plus,0.944,0.6083,2,0,0
+7,Esophagus - Muscularis,9,2583843,8.3304,0.8653,8,0,1
+7,Esophagus - Muscularis,9,2609105,0.6845,1.6973,1,1,7
+7,Esophagus - Muscularis,9,2570010,0.0,2.2184,1,2,6
+7,Esophagus - Muscularis,9,2604999,0.0,0.0,0,8,1
+7,Esophagus - Muscularis,9,all,10.5581,7.7732,6,0,3
+7,Esophagus - Muscularis,3,fraction_5plus,0.8333,0.2,3,0,0
+7,Heart - Atrial Appendage,13,2583843,7.1572,0.0,13,0,0
+7,Heart - Atrial Appendage,13,2609105,0.0,0.8564,2,4,7
+7,Heart - Atrial Appendage,13,2570010,0.0,0.0,3,9,1
+7,Heart - Atrial Appendage,13,2604999,0.0,0.0,0,13,0
+7,Heart - Atrial Appendage,13,all,9.9409,1.7621,11,0,2
+7,Heart - Left Ventricle,9,2583843,9.5767,1.0573,8,0,1
+7,Heart - Left Ventricle,9,2609105,0.9988,0.0,5,2,2
+7,Heart - Left Ventricle,9,2570010,0.0,0.0,1,4,4
+7,Heart - Left Ventricle,9,2604999,0.0,0.0,0,9,0
+7,Heart - Left Ventricle,9,all,10.6408,1.4605,9,0,0
+7,Heart - Left Ventricle,1,fraction_5plus,0.875,0.2857,1,0,0
+7,Kidney - Cortex,2,2583843,5.9087,1.4636,2,0,0
+7,Kidney - Cortex,2,2609105,0.0,1.8949,0,0,2
+7,Kidney - Cortex,2,2570010,0.6297,0.7035,0,1,1
+7,Kidney - Cortex,2,2604999,0.0,0.0,0,2,0
+7,Kidney - Cortex,2,all,6.5384,4.062,1,0,1
+7,Liver,5,2583843,6.3339,0.0,5,0,0
+7,Liver,5,2609105,0.0,0.0,1,3,1
+7,Liver,5,2570010,1.2594,0.0,3,2,0
+7,Liver,5,2604999,0.0,0.0,0,5,0
+7,Liver,5,all,6.4622,0.0,5,0,0
+7,Lung,12,2583843,8.8771,0.0,10,0,2
+7,Lung,12,2609105,0.7941,1.9614,3,2,7
+7,Lung,12,2570010,0.0,0.9294,1,4,7
+7,Lung,12,2604999,0.0,0.0,0,10,2
+7,Lung,12,all,10.2602,6.8642,7,0,5
+7,Lung,4,fraction_5plus,0.9583,0.0556,4,0,0
+7,Minor Salivary Gland,3,2583843,25.0192,0.0,3,0,0
+7,Minor Salivary Gland,3,2609105,0.0,1.2275,1,0,2
+7,Minor Salivary Gland,3,2570010,0.0,0.8783,0,1,2
+7,Minor Salivary Gland,3,2604999,0.0,0.0,0,3,0
+7,Minor Salivary Gland,3,all,25.0192,1.7566,3,0,0
+7,Muscle - Skeletal,45,2583843,10.0929,0.0,44,1,0
+7,Muscle - Skeletal,45,2609105,0.0,0.0,20,18,7
+7,Muscle - Skeletal,45,2570010,0.0,0.0,5,31,9
+7,Muscle - Skeletal,45,2604999,0.0,0.0,0,44,1
+7,Muscle - Skeletal,45,all,10.8572,0.0,43,1,1
+7,Muscle - Skeletal,1,fraction_5plus,0.9231,0.3333,1,0,0
+7,Nerve - Tibial,20,2583843,9.8348,1.7732,20,0,0
+7,Nerve - Tibial,20,2609105,1.0314,2.3538,4,2,14
+7,Nerve - Tibial,20,2570010,0.0,2.0733,0,6,14
+7,Nerve - Tibial,20,2604999,0.0,0.0,0,17,3
+7,Nerve - Tibial,20,all,10.749,6.5941,17,0,3
+7,Nerve - Tibial,14,fraction_5plus,0.9091,0.2361,14,0,0
+7,Ovary,3,2583843,7.0903,2.3542,2,0,1
+7,Ovary,3,2609105,0.0,2.3542,0,0,3
+7,Ovary,3,2570010,0.0,1.2833,0,0,3
+7,Ovary,3,2604999,0.0,0.0,0,3,0
+7,Ovary,3,all,7.0903,6.8788,2,0,1
+7,Ovary,3,fraction_5plus,1.0,0.4,3,0,0
+7,Pancreas,1,2583843,10.5581,0.0,1,0,0
+7,Pancreas,1,2609105,0.0,2.8637,0,0,1
+7,Pancreas,1,2570010,0.0,1.9091,0,0,1
+7,Pancreas,1,2604999,0.0,0.0,0,1,0
+7,Pancreas,1,all,10.5581,4.7728,1,0,0
+7,Pancreas,1,fraction_5plus,1.0,0.0,1,0,0
+7,Pituitary,26,2583843,9.5066,0.3846,24,1,1
+7,Pituitary,26,2609105,0.0,1.216,8,2,16
+7,Pituitary,26,2570010,0.0,1.4399,2,10,14
+7,Pituitary,26,2604999,0.0,0.0,0,26,0
+7,Pituitary,26,all,10.9192,3.5686,24,0,2
+7,Pituitary,9,fraction_5plus,0.95,0.375,9,0,0
+7,Prostate,2,2583843,7.6908,1.292,2,0,0
+7,Prostate,2,2609105,0.9048,0.0,1,1,0
+7,Prostate,2,2570010,1.7274,6.3104,0,0,2
+7,Prostate,2,2604999,0.0,0.0,0,2,0
+7,Prostate,2,all,10.323,7.6024,1,0,1
+7,Prostate,1,fraction_5plus,0.6471,0.2222,1,0,0
+7,Skin - Not Sun Exposed (Suprapubic),16,2583843,9.8348,5.0531,13,0,3
+7,Skin - Not Sun Exposed (Suprapubic),16,2609105,0.0,5.8797,0,0,16
+7,Skin - Not Sun Exposed (Suprapubic),16,2570010,0.0,2.2793,1,1,14
+7,Skin - Not Sun Exposed (Suprapubic),16,2604999,0.0,0.0,0,15,1
+7,Skin - Not Sun Exposed (Suprapubic),16,all,10.7874,15.4343,6,0,10
+7,Skin - Not Sun Exposed (Suprapubic),13,fraction_5plus,0.9231,0.3889,13,0,0
+7,Skin - Sun Exposed (Lower leg),32,2583843,10.3824,2.9776,27,0,5
+7,Skin - Sun Exposed (Lower leg),32,2609105,0.0,4.3035,2,0,30
+7,Skin - Sun Exposed (Lower leg),32,2570010,0.0,1.2345,1,7,24
+7,Skin - Sun Exposed (Lower leg),32,2604999,0.0,0.0,0,27,5
+7,Skin - Sun Exposed (Lower leg),32,all,11.6052,9.9909,19,0,13
+7,Skin - Sun Exposed (Lower leg),21,fraction_5plus,0.95,0.2857,21,0,0
+7,Small Intestine - Terminal Ileum,1,2583843,9.4366,5.1761,1,0,0
+7,Small Intestine - Terminal Ileum,1,2609105,2.6962,2.5881,1,0,0
+7,Small Intestine - Terminal Ileum,1,2570010,0.0,2.5881,0,0,1
+7,Small Intestine - Terminal Ileum,1,2604999,0.0,0.0,0,1,0
+7,Small Intestine - Terminal Ileum,1,all,12.1327,10.3523,1,0,0
+7,Small Intestine - Terminal Ileum,1,fraction_5plus,0.7778,0.5,1,0,0
+7,Spleen,1,2583843,10.5581,0.0,1,0,0
+7,Spleen,1,2609105,0.0,0.0,0,1,0
+7,Spleen,1,2570010,0.0,7.3339,0,0,1
+7,Spleen,1,2604999,0.0,0.0,0,1,0
+7,Spleen,1,all,10.5581,7.3339,1,0,0
+7,Spleen,1,fraction_5plus,1.0,0.0,1,0,0
+7,Stomach,1,2583843,2.1726,0.0,1,0,0
+7,Stomach,1,2609105,0.0,0.0,0,1,0
+7,Stomach,1,2570010,0.0,0.0,0,1,0
+7,Stomach,1,2604999,0.0,0.0,0,1,0
+7,Stomach,1,all,2.1726,0.0,1,0,0
+7,Testis,4,2583843,8.1024,1.8784,3,0,1
+7,Testis,4,2609105,0.9048,0.0,2,1,1
+7,Testis,4,2570010,0.0,2.5371,0,2,2
+7,Testis,4,2604999,0.0,0.0,0,4,0
+7,Testis,4,all,10.2891,6.4642,2,0,2
+7,Testis,1,fraction_5plus,1.0,0.1667,1,0,0
+7,Thyroid,14,2583843,8.8771,0.9752,13,1,0
+7,Thyroid,14,2609105,0.0,1.6707,3,3,8
+7,Thyroid,14,2570010,0.0,0.4651,2,6,6
+7,Thyroid,14,2604999,0.0,0.0,0,14,0
+7,Thyroid,14,all,10.2813,4.0176,11,1,2
+7,Thyroid,6,fraction_5plus,0.9129,0.3375,6,0,0
+7,Uterus,2,2583843,5.1268,1.3989,2,0,0
+7,Uterus,2,2609105,0.0,5.049,0,0,2
+7,Uterus,2,2570010,0.0,3.9559,0,0,2
+7,Uterus,2,2604999,0.0,0.0,0,2,0
+7,Uterus,2,all,5.1268,11.2561,1,0,1
+7,Uterus,1,fraction_5plus,1.0,0.2,1,0,0
+7,Vagina,2,2583843,2.7452,3.6176,0,0,2
+7,Vagina,2,2609105,0.3423,2.3607,0,0,2
+7,Vagina,2,2570010,0.6869,5.8179,0,0,2
+7,Vagina,2,2604999,0.0,0.0,0,2,0
+7,Vagina,2,all,3.7743,11.7962,0,0,2
+7,Whole Blood,37,2583843,10.0929,0.0,36,1,0
+7,Whole Blood,37,2609105,0.0,0.5458,15,8,14
+7,Whole Blood,37,2570010,0.0,0.0,3,21,13
+7,Whole Blood,37,2604999,0.0,0.0,0,36,1
+7,Whole Blood,37,all,10.934,1.0963,34,0,3
+7,Whole Blood,1,fraction_5plus,1.0,0.0,1,0,0

@@ -1,0 +1,17 @@
+region,age,donors,detected,median_per100M
+Brain - Cerebellum,20-49,41,41,6.92
+Brain - Cerebellum,50-59,84,78,6.65
+Brain - Cerebellum,60-69,133,124,5.94
+Brain - Cerebellum,70-79,15,15,4.73
+Brain - Cortex,20-49,42,40,8.53
+Brain - Cortex,50-59,85,78,8.14
+Brain - Cortex,60-69,133,119,6.23
+Brain - Cortex,70-79,15,14,5.21
+Brain - Frontal Cortex (BA9),20-49,28,27,9.57
+Brain - Frontal Cortex (BA9),50-59,67,63,8.57
+Brain - Frontal Cortex (BA9),60-69,110,101,6.78
+Brain - Frontal Cortex (BA9),70-79,13,11,7.19
+Brain - Hippocampus,20-49,31,25,3.88
+Brain - Hippocampus,50-59,56,45,2.59
+Brain - Hippocampus,60-69,103,82,2.17
+Brain - Hippocampus,70-79,14,10,1.8

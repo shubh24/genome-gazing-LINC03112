@@ -1,0 +1,3 @@
+id,chrom,FL,first_start,first_end,complete_A_span,complete_B_span
+PB.145791.1,chrX,7,2583844,2584379,True,True
+PB.152461.1,chrY,3,2583844,2584187,True,False

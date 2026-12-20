@@ -1,0 +1,79 @@
+{
+  "files": [
+    {
+      "key": "GTEx_StringTie_proteins_dedup.fa.gz",
+      "size": 225290960,
+      "checksum": "md5:b51d1b4d8c4d2f038c5ee737d7e4c8b0"
+    },
+    {
+      "key": "20220127peptides_moreThan1ChrLocs.ExpandLocs.AddGENOCDEloc.tsv.gz",
+      "size": 5400321,
+      "checksum": "md5:2ee68a6884fa6bf7dfef5d59f7fe72ee"
+    },
+    {
+      "key": "GTEx_StringTie_proteins_dedup.protein_in_genome.gff3.gz",
+      "size": 281939085,
+      "checksum": "md5:4cfaf49b9d40a6c52565218884fd0bef"
+    },
+    {
+      "key": "GTEx_StringTie_proteins_dedup.1MSrelaxedPep.fa.gz",
+      "size": 33776902,
+      "checksum": "md5:b6cf054ddf82bd8e2ee78585f6a30e35"
+    },
+    {
+      "key": "CircAtlas2.0.human_sequence_v2.0.translation.30AA.protein.fa.gz",
+      "size": 50858796,
+      "checksum": "md5:2b646ef7669bd1f462d57eeeebc0bd60"
+    },
+    {
+      "key": "PepQuery.MGF.tar.gz",
+      "size": 16306487697,
+      "checksum": "md5:3660eb8494e810cec641ad3e6428b9bc"
+    },
+    {
+      "key": "20220127Proteins_FromPepLoc2_info.AddBlastAndTaxon.AddGENOCDEloc.tsv.gz",
+      "size": 5503528,
+      "checksum": "md5:b8c998e032db1a1c2d9087b12020b009"
+    },
+    {
+      "key": "ALL.info.gz",
+      "size": 1476068392,
+      "checksum": "md5:bf2c1b90f4a691398a68d9d11fd038a1"
+    },
+    {
+      "key": "ALL.combined.gtf.gz",
+      "size": 1416587450,
+      "checksum": "md5:843865c3e7ea2322c1f9753c9b4b6aa9"
+    },
+    {
+      "key": "Protein.interpro.domain.tsv.gz",
+      "size": 6452248,
+      "checksum": "md5:c96a3b58229fa482c699c86bfe926af7"
+    },
+    {
+      "key": "Table_S4_peptides.info.tsv.gz",
+      "size": 45701365,
+      "checksum": "md5:5ce200fc1e54fe1f6065f8bd50c03cd5"
+    },
+    {
+      "key": "Table_S5_proteins.info.tsv.gz",
+      "size": 19758848,
+      "checksum": "md5:ccf6010334b58a85291c4fcb0e9bbabc"
+    },
+    {
+      "key": "20231210NW_pep.pepquery.other.tsv.gz",
+      "size": 865437,
+      "checksum": "md5:4564c7450c09d3141f2c7f3fae7f548f"
+    },
+    {
+      "key": "20231218Proteins_FromPepLocMultiple_info.AddBlastAndTaxon.AddGENOCDEloc.tsv.gz",
+      "size": 3242908,
+      "checksum": "md5:8a6af0ebdba5005595faad5321865046"
+    },
+    {
+      "key": "20231210NW_pep.pepquery.multiple.EachLoc.tsv.gz",
+      "size": 38442631,
+      "checksum": "md5:70db7112952157b7869d62835be3981e"
+    }
+  ]
+}

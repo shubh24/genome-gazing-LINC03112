@@ -1,0 +1,28 @@
+species,stage,test,sample1_rate,sample2_rate,mean_recipe_per100M,mean_shared_per100M,recipe_fold_vs_stem,shared_fold_vs_stem,recipe_shared_ratio_relative_to_stem
+Human,Stem cells,21 all,1.616,2.9197,2.2678,20.3279,1.0,1.0,1.0
+Human,Neural precursors,21 all,9.6104,11.0299,10.3201,106.0507,4.5507,5.217,0.8723
+Human,Neurons,21 all,17.0274,9.6735,13.3505,115.9967,5.8869,5.7063,1.0317
+Human,Stem cells,600 shared,1.616,2.9197,2.2678,6.6383,1.0,1.0,1.0
+Human,Neural precursors,600 shared,9.6104,11.0299,10.3201,54.9937,4.5507,8.2843,0.5493
+Human,Neurons,600 shared,17.0274,9.6735,13.3505,56.9728,5.8869,8.5825,0.6859
+Human,Stem cells,30 all,0.808,0.9732,0.8906,8.5112,1.0,1.0,1.0
+Human,Neural precursors,30 all,3.6963,3.9658,3.8311,41.2935,4.3016,4.8517,0.8866
+Human,Neurons,30 all,6.3245,4.4222,5.3733,40.8919,6.0333,4.8045,1.2558
+Human,Stem cells,21 distinct,1.616,2.9197,2.2678,17.9775,1.0,1.0,1.0
+Human,Neural precursors,21 distinct,8.5015,8.3034,8.4025,87.8729,3.705,4.8879,0.758
+Human,Neurons,21 distinct,14.3517,8.568,11.4599,90.8489,5.0532,5.0535,0.9999
+Human,Stem cells,trimmed,0.808,0.9732,0.8906,15.8749,1.0,1.0,1.0
+Human,Neural precursors,trimmed,6.6534,6.0726,6.363,70.7527,7.1445,4.4569,1.603
+Human,Neurons,trimmed,9.0002,6.3569,7.6786,79.0908,8.6217,4.9821,1.7305
+Mouse,Stem cells,total30,0.0,2.2515,1.1257,,1.0,,
+Mouse,Neural precursors,total30,9.0434,42.7104,25.8769,,22.9866,,
+Mouse,Neurons,total30,1.63,15.7294,8.6797,,7.7102,,
+Mouse,Stem cells,total40,0.0,2.2515,1.1257,,1.0,,
+Mouse,Neural precursors,total40,9.0434,40.4624,24.7529,,21.9882,,
+Mouse,Neurons,total40,1.63,13.4823,7.5562,,6.7122,,
+Mouse,Stem cells,distinct30,0.0,2.2515,1.1257,,1.0,,
+Mouse,Neural precursors,distinct30,9.0434,40.4624,24.7529,,21.9882,,
+Mouse,Neurons,distinct30,1.63,11.2353,6.4326,,5.7142,,
+Mouse,Stem cells,both ends,0.0,2.2515,1.1257,,1.0,,
+Mouse,Neural precursors,both ends,5.6521,29.2229,17.4375,,15.4899,,
+Mouse,Neurons,both ends,1.63,4.4941,3.062,,2.72,,
