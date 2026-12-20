@@ -1,0 +1,19 @@
+# Did anyone have both copies interrupted?
+
+**We found no confirmed example from small changes.** The [structural variant search](../copyloss/README.md) found two possible deletion calls. Two different types of evidence would answer this question. A person could have the same early stop on both copies. A person could also have two different changes, one on each copy. Two changes on the same copy would leave the other copy available.
+
+The 129 bases lie inside [pseudoautosomal region 1](https://www.ncbi.nlm.nih.gov/grc/human). A typical XX cell has two X copies here. A typical XY cell has an X copy and a Y copy. Calling a change on X alone cannot establish a complete loss in an XY cell. We used the X records and did not add Y counts.
+
+## Results
+
+- The [earlier genome screen](../natural/README.md) found two predicted early stops in gnomAD v4.1. We checked the [older releases](genotypes.csv) of gnomAD genomes. Version 2.1.1 has six records, including two copies of the stop at 30 among 31,024 called copies. Version 3.1.2 has 25 records, including eight copies of the stop at 30 and one of the stop at 26. All 31 records have zero reported alternate homozygotes. Version 3 and version 4 give identical stop counts. These releases overlap. We cannot determine whether different variants occur in the same person from these tables.
+- The [NCBI dbSNP record for position 30](https://www.ncbi.nlm.nih.gov/snp/rs1313712262) reports 18 alternate copies in TOPMed among 264,690 called copies. The [position 26 change](https://www.ncbi.nlm.nih.gov/snp/rs2046169077) occurs once in 264,690 copies. The [frequency table](frequency.csv) also includes dbGaP and gnomAD submissions. These counts do not tell us how the 18 copies are distributed among people. The databases can share participants. Do not sum the counts.
+- Two phased 1000 Genomes panels contained no small variant records within the interval. Both panels had variant records on both sides. The first following site had phased diploid fields for 3,202 samples in the high coverage panel and 2,504 in Phase 3. The [boundary checks](brackets.csv) use each panel's own reference. The panels overlap. We found no pair of changes to test. A missing record does not guarantee that all samples had high quality sequence at every base.
+
+These public files do not give health outcomes for people with two interrupted copies. At the TOPMed frequency of the stop at 30, even 132,345 people would give only about 0.00061 expected people with two identical copies under random pairing. The calculation is 132345 × (18 / 264690)². This illustrates why a zero count is unsurprising. It is not an estimate of disease risk. Population structure, relatedness and selection can affect the result.
+
+## Reproduction and limits
+
+Run `python3 scan.py` in this folder with Python 3.11 or later and curl. The script downloads public indices and limited byte ranges to a temporary folder. The [manifest](manifest.csv) records URLs, byte ranges and SHA-256 values. dbSNP content can change. The files contain aggregate results only. AC means alternate copies and AN means all called copies.
+
+We used GRCh38 X 2,584,026–2,584,154 for NYGC and gn3. We used [Ensembl mapping](https://rest.ensembl.org/map/human/GRCh38/X:2584026..2584154:1/GRCh37?content-type=application/json) to obtain GRCh37 X 2,502,067–2,502,195 for phase3 and gn2. We verified exact agreement of the reference bases. Both intervals are inclusive. We used the Tabix linear index for gnomAD. Long intervals in the phased panels led to unsuitable linear offsets. The script uses fixed byte ranges from the containing Tabix bins 4838 and 4833 instead. It checks the records on both sides. This is a small variant screen. It cannot exclude a larger deletion starting outside the interval, a second change affecting expression, a missed call or a mapping error. See the [separate deletion analysis](../disruption/README.md).

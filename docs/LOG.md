@@ -41,3 +41,11 @@ For each later entry give the date, the question, the data and method, the resul
 3. [Possible location](../research/location/README.md). The same region of A scores highest across 39 assemblies. The shuffle test does not prove membrane insertion.
 4. [Natural variation](../research/natural/README.md). Two early stops, a start change, a stop loss and a B-specific stop give testable predictions. No linked outcomes emerged. [Larger losses and animal checks](../research/disruption/README.md) illustrate confounding by neighboring genes and reference differences.
 5. [Cell types](../research/celltypes/README.md). Several cultures showed RNA signal. Eight runs per type in one comparison correspond to only one registered sample per type.
+
+## 20 December 2026 — Search for loss of both copies
+
+- [Small changes](../research/bothcopies/README.md). Two phased panels lacked records within the target. TOPMed reports 18 alternate copies for the stop at position 30. Frequency alone cannot establish the genotype of any person.
+- [Large changes](../research/copyloss/README.md). The population structural variant file changed our assessment. Two overlapping intervals each have one reported homozygous deletion call. The counts cannot establish two distinct people. Read depth, the X and Y similarity and the unusually high XY fraction require further checks. We retrieved seven clinical records with zero-copy labels through the NCBI API. They involve larger intervals.
+- [Health associations](../research/healthlinks/README.md). The searches did not establish a clinical outcome. The FinnGen nearby controls failed, so this source was inconclusive.
+- [RNA variants](../research/rnaalleles/README.md). The saved fragments showed no alternate letters. Synthetic substitutions exposed bias in the earlier selection method. The new search passed synthetic checks. A full scan remains open.
+- [Animals](../research/animalcheck/README.md). A check near DHRSX found the exact human peptide prediction in chicken. The old projection on chromosome 26 covered a different region.

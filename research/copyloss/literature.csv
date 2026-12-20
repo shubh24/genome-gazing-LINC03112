@@ -1,0 +1,8 @@
+query,hits,url
+DEL_CHRX_9329ACB2,0,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DEL_CHRX_9329ACB2&format=json&pageSize=1
+DEL_CHRX_35C819A3,0,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DEL_CHRX_35C819A3&format=json&pageSize=1
+gnomAD-SV_v3_DEL_chrX_9329acb2,0,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=gnomAD-SV_v3_DEL_chrX_9329acb2&format=json&pageSize=1
+gnomAD-SV_v3_DEL_chrX_35c819a3,0,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=gnomAD-SV_v3_DEL_chrX_35c819a3&format=json&pageSize=1
+"""2583000"" AND ""2590000"" AND (Xp22 OR LINC03112)",0,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%222583000%22+AND+%222590000%22+AND+%28Xp22+OR+LINC03112%29&format=json&pageSize=1
+"""2515442"" AND ""2641583"" AND (Xp22 OR LINC03112)",0,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%222515442%22+AND+%222641583%22+AND+%28Xp22+OR+LINC03112%29&format=json&pageSize=1
+rs429358,4704,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=rs429358&format=json&pageSize=1

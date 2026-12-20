@@ -112,3 +112,7 @@ Start in the linked directory for each test. The reports specify the public inpu
 - [DNA binding](../research/regulators/README.md) checks the two start regions.
 - [Membrane prediction](../research/location/README.md) uses a local shuffle test.
 - [Neural cell types](../research/celltypes/README.md) uses run metadata and local coverage intervals.
+
+## Search for loss of both copies
+
+The [large deletion analysis](../research/copyloss/README.md) reads aggregate structural variants and clinical intervals. The [small change analysis](../research/bothcopies/README.md) checks earlier releases and phased panels. The [health search](../research/healthlinks/README.md) uses identifier queries and controls. The [RNA analysis](../research/rnaalleles/README.md) includes a local synthetic test. The [animal check](../research/animalcheck/README.md) uses locus maps and local sequence searches.

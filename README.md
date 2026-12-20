@@ -4,11 +4,20 @@
 
 [Genome Gazing conjecture 25](https://conjectures.claude.com/genome-gazing/25) asks whether a conserved sequence in LINC03112 encodes a functional small protein. This repository records independent calculations on public data. Some tests reuse the original studies. We did no laboratory experiments.
 
+## Did anyone lose both copies?
+
+**Two candidate deletion records. No confirmed two-copy loss with a known outcome.** The [structural variant check](research/copyloss/README.md) found one sample with a predicted two-copy loss at each of two overlapping deletions. They may be the same sample. Both calls need independent validation. A cohort label cannot tell us how a person developed.
+
+- [Small changes on both copies](research/bothcopies/README.md). No confirmed pair of early stops emerged. Public frequency totals do not show which changes occur together.
+- [Health evidence](research/healthlinks/README.md). We found no published outcomes linked to the five single-letter candidates. Seven separate clinical records with large deletions do not isolate this gene.
+- [RNA check](research/rnaalleles/README.md). None of 240 saved candidate fragments showed the five alternate letters. The earlier selection procedure favored the reference.
+- [Animal check](research/animalcheck/README.md). Chicken has an exact match near DHRSX. Pigeon and flycatcher remain unresolved.
+
 ## Natural changes in humans and animals
 
 **Two rare human changes predict an early stop. We found no linked health outcomes.** The usual prediction is 42 amino acids. One variant predicts 29 amino acids and the other predicts 25. Both would stop before position 35. Both also change the overlapping B sequence. No reported person had two copies of either change. Read the [variant table and limits](research/natural/README.md).
 
-The smallest [human loss in the clinical interval search](research/disruption/README.md) includes many genes. A possible early stop in zebra finch disappeared in a newer reference. No confirmed animal loss explains the function.
+The smallest [human loss in the ClinVar interval search](research/disruption/README.md) includes many genes. A possible early stop in zebra finch disappeared in a newer reference. No confirmed animal loss explains the function.
 
 | Additional question | Result |
 |---|---|
@@ -61,7 +70,7 @@ A is a proposed sequence of 42 amino acids. Its 129 DNA letters include the stop
 
 ## Next tests
 
-Look for published comparisons of carriers and controls for the early stops and changes specific to each reading frame. Check the second copy and RNA expression.
+First check whether the two structural calls represent genuine loss on both chromosomes. Look for published comparisons of carriers and controls for the early stops and changes specific to each reading frame. Check the second copy and RNA expression.
 
 Find independent donors with long reads from matched stem cells, neural precursors and neurons. Count molecules that distinguish both RNA versions. Check the positions where the reads start. Report incomplete reads separately. Apply the same rules to mice only after identification of comparable RNA versions.
 

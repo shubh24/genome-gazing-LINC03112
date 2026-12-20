@@ -1,0 +1,15 @@
+url,bytes,sha256
+https://api.genome.ucsc.edu/getData/sequence?genome=hg19;chrom=chrX;start=2502066;end=2502195,,3d1333aec07e60ffd2839a3c469d06773c47ae7fc41ef5b2b7ce9c580b75306a
+https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/1388850902,,fa27619f7a2cd77a7430a4febef0d05957b5994775c9a8cb0b5fdf58e0866868
+https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/1313712262,,7240a99fd6a0e8239b366758deafc0d5bb8388e9359dc5c547dd7e12e1aa3a6d
+https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/2046169077,,e161868655b0ebb9849631b2a1fc9523a7a6b327af0abdb90050295516019a19
+https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/2046169388,,8440a2684df1d89c923ea42d998c9117829a2f1b102f90baf6f470b5cc5e964b
+https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/2046169514,,d112924b9fb2ff68037bacd17cb7ad1532d0bbea73cb8c52c268da738754c42b
+https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/data_collections/1000G_2504_high_coverage/working/20220422_3202_phased_SNV_INDEL_SV/1kGP_high_coverage_Illumina.chrX.filtered.SNV_INDEL_SV_phased_panel.v2.vcf.gz.tbi,,01e5b2dd5f9d56adf924e873b56a4927c3e413b03990696cf2d95aea90030e41
+https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/data_collections/1000G_2504_high_coverage/working/20220422_3202_phased_SNV_INDEL_SV/1kGP_high_coverage_Illumina.chrX.filtered.SNV_INDEL_SV_phased_panel.v2.vcf.gz,53386115-53758787,3097ab98d69c6724582eed9d7132e2ebac1e2d86696cdf955816b30fe4f8e482
+https://storage.googleapis.com/gcp-public-data--gnomad/release/3.1.2/vcf/genomes/gnomad.genomes.v3.1.2.sites.chrX.vcf.bgz.tbi,,f845bf5f0212adcee2414d721005ea02fc0927b0900a6118a8ece9f2b79c48bd
+https://storage.googleapis.com/gcp-public-data--gnomad/release/3.1.2/vcf/genomes/gnomad.genomes.v3.1.2.sites.chrX.vcf.bgz,3479366590-3493870332,42ec230654b5027cf167be5d0291d6df53f5911111334eb50ca13197ab1d94d2
+https://storage.googleapis.com/gcp-public-data--gnomad/release/2.1.1/vcf/genomes/gnomad.genomes.r2.1.1.sites.X.vcf.bgz.tbi,,ef2df13fd9f61e39b5b4baec83391c09b4f9d568f2a3a8632895f23588e15324
+https://storage.googleapis.com/gcp-public-data--gnomad/release/2.1.1/vcf/genomes/gnomad.genomes.r2.1.1.sites.X.vcf.bgz,720336449-723523710,e2133869fe2e57fe90f57b9ac3f9f81cb9b612680dc85a35b1ed0386f43bfc22
+https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/release/20130502/ALL.chrX.phase3_shapeit2_mvncall_integrated_v1c.20130502.genotypes.vcf.gz.tbi,,247e99983a0f5dbcd2b37019fa1e75260ccb5a0c5be40f5388769a1756bfd1b2
+https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/release/20130502/ALL.chrX.phase3_shapeit2_mvncall_integrated_v1c.20130502.genotypes.vcf.gz,22565902-22807353,68d97a39368527241c25ed2d401ac64f5694d70db57971ef5a828573f7b2e54e

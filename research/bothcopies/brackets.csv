@@ -1,0 +1,5 @@
+source,preceding,following,flanking_samples,phased_diploid
+NYGC,2583991,2584170,3202,3202
+gn3,2584024,2584155,,
+gn2,2502056,2502204,,
+phase3,2502015,2502213,2504,2504

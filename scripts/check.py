@@ -74,3 +74,21 @@ assert len(rows('celltypes/runs'))==47 and len(rows('regulators/peaks'))==41
 nuc={r['stage']:float(r['mean_tpm']) for r in rows('production/summary') if r['fraction']=='nuc'}
 assert round(nuc['npc']/nuc['hesc'],2)==6.52
 print('Natural variants and cell studies passed')
+small=rows('bothcopies/genotypes')
+assert len(small)==31 and all(r['homozygotes']=='0' for r in small)
+assert len(rows('bothcopies/brackets'))==4
+group_calls=rows('copyloss/groups')
+assert len(group_calls)==6
+for sample_set,n in [('all','1'),('non_neuro','1'),('controls_and_biobanks','0')]:
+    subset=[r for r in group_calls if r['subset']==sample_set]
+    assert len(subset)==2 and all(r['homozygous']==n for r in subset)
+dels=[r for r in rows('copyloss/overlap') if r['SVTYPE']=='DEL' and int(r['N_HOMALT'])]
+assert {int(r['end'])-int(r['pos']) for r in dels}=={7000,126141}
+assert all(int(r['pos'])<2584026 and int(r['end'])>=2584154 for r in dels)
+clinical=rows('copyloss/clinical')
+assert len(clinical)==7 and min(int(r['genes']) for r in clinical)==26
+assert all(int(r['end1'])>2781479 and r['reported_copy_number']=='0' for r in clinical)
+assert Counter(r['flank'] for r in rows('rnaalleles/counts'))=={'8':5,'10':5,'12':5} and sums(rows('rnaalleles/counts'),'alternate')==(0,)
+assert len([r for r in rows('healthlinks/results') if r['source']=='GWAS' and r['result']=='0'])==5
+assert rows('animalcheck/summary')[0]['exact_count']=='1'
+print('Two-copy and follow-up checks passed')

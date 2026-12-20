@@ -1,0 +1,36 @@
+id,source,http,result,url
+rs1388850902,GWAS,200,0,https://www.ebi.ac.uk/gwas/rest/api/v2/associations?rs_id=rs1388850902&size=1
+rs1388850902,EuropePMC,200,0,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=rs1388850902&format=json&pageSize=1
+rs1388850902,aliases,200,none,https://rest.ensembl.org/variation/human/rs1388850902?content-type=application/json
+rs1388850902,FinnGen R12,404,unavailable,https://r12.finngen.fi/api/variant/X-2584027-C-G
+rs1388850902,FinnGen R12,404,unavailable,https://r12.finngen.fi/api/variant/23-2584027-C-G
+rs1313712262,GWAS,200,0,https://www.ebi.ac.uk/gwas/rest/api/v2/associations?rs_id=rs1313712262&size=1
+rs1313712262,EuropePMC,200,0,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=rs1313712262&format=json&pageSize=1
+rs1313712262,aliases,200,none,https://rest.ensembl.org/variation/human/rs1313712262?content-type=application/json
+rs1313712262,FinnGen R12,404,unavailable,https://r12.finngen.fi/api/variant/X-2584065-C-T
+rs1313712262,FinnGen R12,404,unavailable,https://r12.finngen.fi/api/variant/23-2584065-C-T
+rs2046169077,GWAS,200,0,https://www.ebi.ac.uk/gwas/rest/api/v2/associations?rs_id=rs2046169077&size=1
+rs2046169077,EuropePMC,200,0,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=rs2046169077&format=json&pageSize=1
+rs2046169077,aliases,200,none,https://rest.ensembl.org/variation/human/rs2046169077?content-type=application/json
+rs2046169077,FinnGen R12,404,unavailable,https://r12.finngen.fi/api/variant/X-2584077-G-T
+rs2046169077,FinnGen R12,404,unavailable,https://r12.finngen.fi/api/variant/23-2584077-G-T
+rs2046169388,GWAS,200,0,https://www.ebi.ac.uk/gwas/rest/api/v2/associations?rs_id=rs2046169388&size=1
+rs2046169388,EuropePMC,200,0,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=rs2046169388&format=json&pageSize=1
+rs2046169388,aliases,200,none,https://rest.ensembl.org/variation/human/rs2046169388?content-type=application/json
+rs2046169388,FinnGen R12,404,unavailable,https://r12.finngen.fi/api/variant/X-2584128-G-A
+rs2046169388,FinnGen R12,404,unavailable,https://r12.finngen.fi/api/variant/23-2584128-G-A
+rs2046169514,GWAS,200,0,https://www.ebi.ac.uk/gwas/rest/api/v2/associations?rs_id=rs2046169514&size=1
+rs2046169514,EuropePMC,200,0,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=rs2046169514&format=json&pageSize=1
+rs2046169514,aliases,200,none,https://rest.ensembl.org/variation/human/rs2046169514?content-type=application/json
+rs2046169514,FinnGen R12,404,unavailable,https://r12.finngen.fi/api/variant/X-2584153-A-G
+rs2046169514,FinnGen R12,404,unavailable,https://r12.finngen.fi/api/variant/23-2584153-A-G
+rs429358,GWAS,200,1468,https://www.ebi.ac.uk/gwas/rest/api/v2/associations?rs_id=rs429358&size=1
+rs429358,EuropePMC,200,4704,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=rs429358&format=json&pageSize=1
+rs429358,aliases,200,VAR_000652 107741.0015 107741.0016 RCV000856604 RCV005434607 VCV000017863 VCV000441269 VCV000017864 RCV000826089 RCV000019438 RCV000019447 RCV000292119 VCV000441267 RCV001195807 RCV000019455 VCV000441268 RCV001175124 RCV000019458 RCV001262791 VCV000440870 RCV000019456 RCV000845581 RCV000991302 VCV000694585 RCV000019448 PA166155351 rs630496 rs61228756,https://rest.ensembl.org/variation/human/rs429358?content-type=application/json
+rs429358,FinnGen R12,200,record,https://r12.finngen.fi/api/variant/19-44908684-T-C
+rs7052922,FinnGen R12,404,unavailable,https://r12.finngen.fi/api/variant/X-2581320-C-A
+rs7052922,FinnGen R12,404,unavailable,https://r12.finngen.fi/api/variant/23-2581320-C-A
+rs6641969,FinnGen R12,404,unavailable,https://r12.finngen.fi/api/variant/X-2580981-T-C
+rs6641969,FinnGen R12,404,unavailable,https://r12.finngen.fi/api/variant/23-2580981-T-C
+rs7880967,FinnGen R12,404,unavailable,https://r12.finngen.fi/api/variant/X-2587353-A-C
+rs7880967,FinnGen R12,404,unavailable,https://r12.finngen.fi/api/variant/23-2587353-A-C

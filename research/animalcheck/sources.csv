@@ -1,0 +1,8 @@
+url,sha256
+https://hgdownload.soe.ucsc.edu/goldenPath/galGal6/database/ncbiRefSeq.txt.gz,d954519fb6e13b6368608f71ce495ef8051365d493ec7f9246d67948a43c2e45
+https://hgdownload.soe.ucsc.edu/goldenPath/galGal4/liftOver/galGal4ToGalGal6.over.chain.gz,0d02fdd5357ef103440a29d2ec4a32d9bd6bc988ed5b890fa70298723b7bd0cc
+https://api.genome.ucsc.edu/getData/sequence?genome=galGal4;chrom=chr1;start=127994913;end=127995042,e96ceb625ca43d1b93a6d75a67b272e18ef4e5593d51f7400c8ba6a1bd80ec8c
+https://api.genome.ucsc.edu/getData/sequence?genome=galGal6;chrom=chr1;start=129580979;end=130018568,1d82f33243934f0c060d639e3102d7e9a40159d00f691ef33181e7104f17a2f6
+https://api.genome.ucsc.edu/getData/sequence?genome=galGal6;chrom=chr26;start=3570000;end=3680000,50720433fee603077aa1089f0950565dd7d665d732842fe0ae811eab57f214c1
+https://api.genome.ucsc.edu/getData/sequence?genome=colLiv1;chrom=KB375380;start=4185473;end=4185900,698972ffb93892cb5f69ab341ec5658f08500978cab252a09057502c1c73a8d7
+https://api.genome.ucsc.edu/getData/sequence?genome=ficAlb2;chrom=chr1;start=37119364;end=37119897,d8a803b4c5ae193d5c0566ee5b41d69b5a15a2c5b863e36513979e6472a12237

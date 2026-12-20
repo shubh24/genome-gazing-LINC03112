@@ -1,0 +1,6 @@
+url,first,last,sha256
+https://storage.googleapis.com/gcp-public-data--gnomad/release/4.1/genome_sv/gnomad.v4.1.sv.sites.vcf.gz,1664612708,1685612707,21021e437cbf0fe3a5b421d520954f01827cae30a2b1bf678271f3d3880cdc6a
+https://storage.googleapis.com/gcp-public-data--gnomad/release/4.1/genome_sv/gnomad.v4.1.sv.sites.vcf.gz,1732969021,1735969020,b690272745137b286d9a94377b0eb9afbc85cf0f5502eef3bf5b7150f6e8ceb1
+https://storage.googleapis.com/gcp-public-data--gnomad/release/4.1/genome_sv/gnomad.v4.1.sv.non_neuro_controls.sites.vcf.gz,3294835133,3295535132,2dd19a0971e54c91276f6b46de41345ba3bdfc41f3b767948b2e2c1e0967b308
+https://api.genome.ucsc.edu/getData/track?genome=hg38;track=clinvarCnv;chrom=chrX;start=2584025;end=2584154,,,fd4bb55bfb25756961463696c45bd458b9a3adc0b26b2c68450bc647f3def5a2
+"https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=clinvar&id=150040,146330,59167,148818,147731,146003,155630&rettype=vcv&is_variationid=true&retmode=xml",,,08a0aa1f6f8000b1894d5dd8c70a8a1eced6c9d4a9ebf7d7a8d0496863959588

@@ -1,0 +1,7 @@
+name,subset,called,heterozygous,homozygous
+gnomAD-SV_v3_DEL_chrX_9329acb2,all,63028,33,1
+gnomAD-SV_v3_DEL_chrX_9329acb2,non_neuro,55397,33,1
+gnomAD-SV_v3_DEL_chrX_9329acb2,controls_and_biobanks,12315,2,0
+gnomAD-SV_v3_DEL_chrX_35c819a3,all,62688,19,1
+gnomAD-SV_v3_DEL_chrX_35c819a3,non_neuro,55081,19,1
+gnomAD-SV_v3_DEL_chrX_35c819a3,controls_and_biobanks,12258,4,0

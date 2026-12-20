@@ -4,7 +4,7 @@ We found no confirmed loss of both functional copies with an outcome attributabl
 
 ## Human deletions
 
-The [UCSC ClinVar copy number track](https://api.genome.ucsc.edu/getData/track?genome=hg38;track=clinvarCnv;chrom=chrX;start=2584025;end=2584154) returned 104 records. We retained 70 copy number loss records and one deletion. All 71 reported intervals span the full sequence. These records do not count unique people. The [smallest interval](https://www.ncbi.nlm.nih.gov/clinvar/variation/150040/) covers 1,982,244 bases. The UCSC entry lists 26 genes. This interval cannot isolate the effect of LINC03112. These reported boundaries can be uncertain. We used the UCSC data. We could not verify the individual case description on the NCBI page.
+The [UCSC ClinVar copy number track](https://api.genome.ucsc.edu/getData/track?genome=hg38;track=clinvarCnv;chrom=chrX;start=2584025;end=2584154) returned 104 records. We retained 70 copy number loss records and one deletion. All 71 reported intervals span the full sequence. These records do not count unique people. The [smallest interval](https://www.ncbi.nlm.nih.gov/clinvar/variation/150040/) covers 1,982,244 bases. The UCSC entry lists 26 genes. This interval cannot isolate the effect of LINC03112. These reported boundaries can be uncertain. We used the UCSC data. We later recovered the [original clinical submission through the NCBI API](../copyloss/README.md).
 
 The [saved table](losses.csv) gives the accession and reported GRCh38 positions, inclusive. No clinical records for individuals are included. The X and Y sequences are in a shared region. Loss on one chromosome does not establish loss of all copies.
 
