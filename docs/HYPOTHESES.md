@@ -33,3 +33,11 @@ Seek data that distinguish initiation at each start and show the three-letter sp
 ## 6. The RNA itself or nearby DNA has a function
 
 An RNA structure or a local DNA control element could affect the nearby DHRSX gene. Proximity alone gives no direction of effect. Compare expression of both genes in the same samples and account for tissue, sex chromosome mapping and RNA quality. A correlation can arise from shared regulation. A causal claim requires evidence that separates local DNA effects, RNA abundance and peptide production. None of our tests separates all three.
+
+## 7. More RNA copies can result from more starts or slower removal
+
+The [binding test](../research/switch/README.md) weakens the simplest local NGN2 model at 24 and 48 hours. It leaves indirect effects open. The [organoid result](../research/need/README.md) shows that an early increase can occur without reported forced NGN2. The signal can also fall later. Compare new RNA with existing RNA to separate production from [RNA lifetime](../research/decay/README.md). A difference in copy counts alone cannot establish need.
+
+## 8. The last part of A matters
+
+The [last seven amino acids](../research/product/report.md) stay similar even when their DNA changes. A growing peptide at codon 35 cannot use these later amino acids. Check for an effect at termination and for a released product. To separate the mechanisms, look for a change in neuron development when A is absent. Check if A from a separate RNA restores that function. Check the original RNA, B and DHRSX in the same comparison.

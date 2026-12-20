@@ -45,3 +45,18 @@ for line in (root/'research/history/files.txt').read_text().splitlines():
     if not (root/line).is_file():missing.append(('history',line))
 assert not missing,missing
 print('Local links and historical file list passed')
+binding=rows('switch/binding')
+assert len(binding)==16 and len({r['sample'] for r in binding})==4
+assert all(int(r['within5kb'])==0 for r in binding)
+assert min(int(r['nearest_distance']) for r in binding if r['model']=='with' and r['chrom']=='chrX')==30132
+org={(r['day_a'],r['day_b']):r for r in rows('need/organoids') if r['subset']=='paired' and r['metric']=='recipe'}
+assert org['0','11']['up']=='5' and org['11','31']['down']=='12'
+sensitivity=[r for r in rows('need/sensitivity') if r['day_a']=='11']
+assert sums(sensitivity,'exclusion_sets')==(17296,) and min(int(r['down']) for r in sensitivity)==9
+tails=rows('product/tails')
+assert len(tails)==38 and sum(r['residues36_42']=='VDCDHGI' for r in tails)==37
+assert [int(r['gap_to_join']) for r in rows('decay/position')]==[182,195]
+pairs=[r for r in rows('decay/pairs') if min(int(r['total'+k]) for k in ['0','4','30'])>=20]
+assert len(pairs)==1568 and sum(float(r['share30'])>float(r['share0']) for r in pairs)==1083
+assert max(int(r['marker']) for r in rows('decay/screen'))==2
+print('Mechanism checks passed')

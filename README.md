@@ -22,6 +22,13 @@ The three cell stocks came from **one donor**. All three showed a large increase
 
 ![RNA changes in 12 matched donors](research/neural/donors.svg)
 
+## What controls the change?
+
+- [RNA starts](research/switch/README.md). Four samples showed no NGN2 binding peak within 5,000 bases of either start. Both regions were already accessible in stem cells. The relative signal increased at the start with the 129 letters in three controls.
+- [Timing in brain organoids](research/need/README.md). All five groups with three time points had the highest signal on day 11. All 12 matched groups had less signal on day 31 than on day 11. The shared region also decreased.
+- [RNA lifetime](research/decay/README.md). Both proposed stops meet a distance rule for removal of RNA after translation. We lack direct evidence of removal.
+- [The end of A](research/product/report.md). The last seven amino acids matched in 37 of 38 animal comparisons. These amino acids do not exist yet at position 35. A pause there alone leaves their conservation unexplained.
+
 ## Current tests
 
 A is a proposed sequence of 42 amino acids. Its 129 DNA letters include the stop signal. B starts 106 letters earlier. It uses a different grouping of the same letters into sets of three. In humans, B could encode 73 amino acids. The longer RNA model contains both sequences. RNA counts alone cannot tell us which one a ribosome reads.

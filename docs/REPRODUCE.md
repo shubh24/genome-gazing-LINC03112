@@ -94,3 +94,10 @@ python3 nulltest.py
 ```
 
 These instructions describe the original analysis and later checks. We have not repeated every remote download from a fresh checkout. Retain the source version and error message if an external service changes.
+
+## Later mechanism tests
+
+- [NGN2 and accessibility](../research/switch/README.md) uses public peak files.
+- [Organoid time course](../research/need/README.md) uses the local neural coverage tables.
+- [End of A](../research/product/report.md) uses the stored reference alignment.
+- [RNA removal](../research/decay/README.md) uses GENCODE 47, both atlas tables and the human screen.

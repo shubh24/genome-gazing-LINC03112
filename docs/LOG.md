@@ -26,3 +26,10 @@ This record combines the main discussion, the neural and animal side discussions
 ## Record maintenance
 
 For each later entry give the date, the question, the data and method, the result, the limit and the next decision. Link calculations and any superseded result. Update the main table in the same change.
+
+## 20 December 2026 — RNA starts, lifetime and peptide function
+
+- [Binding and accessibility](../research/switch/README.md). We tested direct NGN2 binding near both starts. There was no nearby peak at either time. Both regions already showed accessible DNA in another stem cell study.
+- [Neural organoids](../research/need/README.md). Including day 11 changed the interpretation of the earlier endpoint comparison. Signal rose and then fell in all five complete groups. We checked all possible exclusions of three runs because the paper and index give different totals.
+- [Amino acids after the possible pause](../research/product/report.md). The last seven residues are as well preserved as many earlier regions. This weakens a model in which only the growing chain up to position 35 matters.
+- [RNA removal](../research/decay/README.md). Both stops pass a distance check. A comparison with 1,568 genes gives context only. Direct tests had too few marker reads. The need for the RNA and the function of A remain open.

@@ -1,0 +1,3 @@
+frame,translated_residues,start_zero_based,end_exclusive,first_exon_length,gap_to_join
+A,42,457,586,768,182
+B,73,351,573,768,195
