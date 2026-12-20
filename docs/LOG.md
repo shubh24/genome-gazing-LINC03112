@@ -49,3 +49,7 @@ For each later entry give the date, the question, the data and method, the resul
 - [Health associations](../research/healthlinks/README.md). The searches did not establish a clinical outcome. The FinnGen nearby controls failed, so this source was inconclusive.
 - [RNA variants](../research/rnaalleles/README.md). The saved fragments showed no alternate letters. Synthetic substitutions exposed bias in the earlier selection method. The new search passed synthetic checks. A full scan remains open.
 - [Animals](../research/animalcheck/README.md). A check near DHRSX found the exact human peptide prediction in chicken. The old projection on chromosome 26 covered a different region.
+
+## 20 December 2026 — Meaning of non_neuro
+
+We checked the [recruitment rules](../research/copyloss/README.md#what-does-non_neuro-mean) and the two separate count fields in the structural variant file. Neither gives a clinical outcome. The deletion counts remain unchanged.

@@ -21,6 +21,12 @@ The small deletion includes the entire first exon of [PB.107472.768](../longread
 - Among [other regional records and the two candidates](regional.csv), 463 PASS deletions wholly in PAR1 had 20–40 alternate copies. In 27 of these, at least 95% of the alternate copies were in XY samples. This occurred for 8 of 20 records with depth evidence alone. We chose these limits after we saw the candidates. These records can overlap. This comparison cannot estimate a false positive rate.
 - The [gnomAD team](https://discuss.gnomad.broadinstitute.org/t/skewed-sex-distribution-of-svs-in-par1/804) described problems with depth measurements at two **different** PAR1 deletions, A32E6267 and B990CE03. Neither includes our 129 letters. Their review did not validate our two candidates.
 
+## What does non_neuro mean?
+
+The [gnomAD genome definitions](https://gnomad.broadinstitute.org/news/2020-10-gnomad-v3-1-new-content-methods-annotations-and-data-availability) include samples from outside neurological and psychiatric case-control studies. They also include comparison participants from those studies. A person recruited for a different reason could have a neurological condition. A comparison participant need not have received a complete neurological examination.
+
+The [v4 structural variant release](https://gnomad.broadinstitute.org/news/2023-11-v4-structural-variants/) points to the v3 genome cohort. The [gnomAD team](https://discuss.gnomad.broadinstitute.org/t/how-were-participants-recruited-into-v3-1-2/166) confirms the same recruitment for v3.1.2 and v4 genomes. The [v4.1 file explanation](https://discuss.gnomad.broadinstitute.org/t/v4-1-structural-variants-bed-files/402) confirms separate frequency annotations in one file. The v4.1 header gives counts for each group. It does not repeat the recruitment rules. We use the published genome definition.
+
 ## What happened to the people?
 
 The [subset file](groups.csv) reports one homozygous call per site in non_neuro and zero in controls_and_biobanks. These counts reuse the same underlying studies. The labels give no developmental history, diagnosis or normal examination. A missing control label does not imply disease. The [Europe PMC searches](literature.csv) found no result by either ID, the full file IDs or the two pairs of coordinates with locus terms. A positive control returned results. Other names, reference versions and supplementary tables can evade this search.

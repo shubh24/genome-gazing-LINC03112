@@ -6,7 +6,7 @@
 
 ## Did anyone lose both copies?
 
-**Two candidate deletion records. No confirmed two-copy loss with a known outcome.** The [structural variant check](research/copyloss/README.md) found one sample with a predicted two-copy loss at each of two overlapping deletions. They may be the same sample. Both calls need independent validation. A cohort label cannot tell us how a person developed.
+**Two candidate deletion records. No confirmed two-copy loss with a known outcome.** The [structural variant check](research/copyloss/README.md) found one sample with a predicted two-copy loss at each of two overlapping deletions. They may be the same sample. Both calls need independent validation. The [non_neuro label](research/copyloss/README.md#what-does-non_neuro-mean) describes study recruitment. It cannot tell us how a person developed.
 
 - [Small changes on both copies](research/bothcopies/README.md). No confirmed pair of early stops emerged. Public frequency totals do not show which changes occur together.
 - [Health evidence](research/healthlinks/README.md). We found no published outcomes linked to the five single-letter candidates. Seven separate clinical records with large deletions do not isolate this gene.
