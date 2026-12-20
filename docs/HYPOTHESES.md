@@ -55,3 +55,9 @@ The [7,000-base call](../research/copyloss/README.md) spans the first exon of th
 ## 11. Reduced repression could permit the change
 
 RNF2 and KDM2B are candidates for a process that normally limits RNA production. A [stem cell experiment](../research/brake/README.md) supports further study of RNF2. The change could be indirect. Test new RNA at each start before the cells change state. Compare matched cultures with and without the regulator change. Seek a reversal when the regulator returns. Check the full gene and nearby genes. A general increase would not explain selective use of the longer version.
+
+### Mouse test of RNF2 and KDM2B
+
+If either protein limits this RNA across the newborn hippocampus, its disruption could cause a large increase. [GSE222464](../research/gse222464/README.md) weakens this prediction. The average signal was slightly lower in both hippocampus comparisons. The result changed direction with a stricter match. In cultured precursors, a nearby RNA section rose about as much as the target after loss of the DNA binding region of KDM2B. The experiment cannot exclude an effect in a particular cell type. It also does not reproduce the human experiment with both RING1 and RNF2 inactive.
+
+For a more specific test, compare complete RNA starts in the same type of precursor at the same stage. A selective effect predicts an increase in the fraction that contains the target. A general increase could raise counts for both RNA versions without changing this fraction. This test needs evidence for the different starts in that species.

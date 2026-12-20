@@ -21,7 +21,7 @@ We selected this time course after screening RNA joins for several proteins. We 
 - Two KDM2B knockout clones had whole-gene LINC03112 values of 5.43 and 6.72 versus 1.48 in the single control. Both had more signal over the 129 bases. Both had a lower ratio to the shared exon. This fits a broader RNA change. It weakens the specific version hypothesis for KDM2B.
 - In [H9 cells](https://www.ebi.ac.uk/ena/browser/view/SRP068192), the ranges for EZH2 loss, control and replacement overlapped for local coverage. In [H1 cells](https://www.ebi.ac.uk/ena/browser/view/SRP095403), two EZH2 knockout samples had local signal and both controls had zero. Only one marker join appeared in the two knockout samples combined. These results need more data.
 - In the [original atlas](atlas.csv) RNF2 RNA fell from day 0 to day 30 in two of three stocks. KDM2B rose early in all three. The [12-donor test](../neuralreg/README.md) shows why neither protein explains all the data.
-- [Four mouse tables](mouse.csv) from [GSE222464](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE222464) include Rnf2 and Kdm2b. None lists Linc03112 by name. This check cannot exclude an equivalent sequence under another name. The RNA reads would permit a separate comparison at the [mouse locus](../mouse/report.md).
+- [Four mouse tables](mouse.csv) from [GSE222464](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE222464) include Rnf2 and Kdm2b. None lists Linc03112 by name. This check cannot exclude an equivalent sequence under another name. We later [tested the raw reads](../gse222464/README.md) at the [mouse locus](../mouse/report.md).
 
 ## Binding evidence
 

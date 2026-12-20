@@ -107,3 +107,52 @@ donors={x['gene']:x for x in rows('neuralreg/donors') if x['start']=='iPSC' and 
 assert donors['KDM2B']['down']==donors['LINC03112']['up']=='12' and donors['RNF2']['down']=='4'
 assert len(rows('finished/summary'))==10 and all(r['exact']==r['end8_IL']=='0' for r in rows('finished/summary'))
 print('Regulation and peptide catalog checks passed')
+
+# Mouse GSE222464. Recompute rates and cross-check labels and intervention results.
+import hashlib,sys
+mouse_dir = root/'research/gse222464'
+sys.path.insert(0,str(mouse_dir))
+from summarize import contrasts
+from windows import summarize as summarize_windows
+from audit import test as check_boundaries
+check_boundaries()
+assert hashlib.sha256((root/'research/mouse/window.txt').read_bytes()).hexdigest()=='138eed323a8a746317735c26820ce36656d3198fbeda4bdc436a8cb3e51224a4'
+ET.parse(mouse_dir/'rates.svg')
+data=rows('gse222464/counts')
+lookup={r['run']:r for r in data}
+assert len(data)==len(lookup)==18 and sums(data,'pairs')==(423465715,)
+assert sums(data,'candidates','A30','A129','A129_first21')==(52486,2523,367,185)
+archives=rows('mouse_kdm2b/manifest')+rows('mouse_rnf2/manifest')
+assert len(archives)==18 and {r['run'] for r in archives}==set(lookup)
+assert sums(archives,'bytes')==(42052149132,)
+assert all(re.fullmatch('[a-f0-9]{32}',r['md5']) for r in archives)
+with (mouse_dir/'runs.tsv').open() as f:
+    runs={r['run_accession']:r for r in csv.DictReader(f,delimiter='\t')}
+assert set(runs)==set(lookup)
+for run,r in lookup.items():
+    assert r['pairs']==runs[run]['read_count'] and int(r['pairs'])*300==int(runs[run]['base_count'])
+    assert (r['condition']=='control')==('Ctrl' in runs[run]['sample_title'])
+    assert int(r['A30'])>=int(r['A40'])>=int(r['A60'])>=int(r['A90'])>=int(r['A129'])>0
+    assert int(r['A_join'])>=int(r['A_first21'])>=int(r['A129_first21'])>0
+    assert int(r['covered'])==129 and re.fullmatch('[a-f0-9]{64}',r['pairfile_sha256'])
+    assert float(r['per100M'])==round(1e8*int(r['A30'])/int(r['pairs']),4)
+assert [{k:str(v) for k,v in r.items()} for r in contrasts(data)]==rows('gse222464/summary')
+windows_data=[{**lookup[r['run']],**{i:int(r[str(i)]) for i in range(1,101)}} for r in rows('gse222464/window_counts')]
+assert len(windows_data)==18
+assert [list(map(str,r)) for r in summarize_windows(windows_data)]==[list(r.values()) for r in rows('gse222464/windows')]
+for r in rows('mouse_rnf2/verified'):
+    assert all(lookup[r['run']][k]==r[k] for k in ('pairs','candidates','pairfile_sha256'))
+assert sums(rows('mouse_rnf2/control'),'join2_5')==(250,)
+for name in ('mouse_kdm2b','mouse_rnf2'):
+    joins=rows(name+'/local_joins')
+    for run in {x['run'] for x in joins}:
+        common=[x for x in joins if x['run']==run and x['donor_last']=='492712' and x['acceptor_first'] in ('493313','493317')]
+        assert sums(common,'pairs','A30_same_pair')==tuple(int(lookup[run][k]) for k in ('first21','A_first21'))
+kdm=rows('mouse_kdm2b/junctions')
+assert len(kdm)==14
+for r in kdm:
+    assert lookup[r['run']]['pairs']==r['pairs']
+    assert (r['group']=='Ctrl')==(lookup[r['run']]['condition']=='control')
+for r in rows('mouse_kdm2b/support'):
+    assert lookup[r['run']]['A30']==r['A30']
+print('Mouse GSE222464 checks passed')

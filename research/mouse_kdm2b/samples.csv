@@ -1,0 +1,15 @@
+run,gsm,tissue,group,replicate,pairs,genotype,treatment,age,url
+SRR24219248,GSM7186908,Cortex,Ctrl,1,29513414,Kdm2bfl/+ or Kdm2bfl/fl,Ctrl,postnatal Day 0,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM7186908&targ=self&form=text&view=full
+SRR24219247,GSM7186909,Cortex,Ctrl,2,27953536,Kdm2bfl/+ or Kdm2bfl/fl,Ctrl,postnatal Day 0,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM7186909&targ=self&form=text&view=full
+SRR24219246,GSM7186910,Cortex,cKO,1,25989390,Kdm2bEmx1-delta-CxxC,cKO,postnatal Day 0,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM7186910&targ=self&form=text&view=full
+SRR24219245,GSM7186911,Cortex,cKO,2,24244637,Kdm2bEmx1-delta-CxxC,cKO,postnatal Day 0,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM7186911&targ=self&form=text&view=full
+SRR23025039,GSM6923752,Hippocampus,Ctrl,1,23033252,Kdm2bfl/+ or Kdm2bfl/fl,Ctrl,postnatal Day 0,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM6923752&targ=self&form=text&view=full
+SRR23025038,GSM6923753,Hippocampus,Ctrl,2,22748267,Kdm2bfl/+ or Kdm2bfl/fl,Ctrl,postnatal Day 0,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM6923753&targ=self&form=text&view=full
+SRR23025037,GSM6923754,Hippocampus,Ctrl,3,22481069,Kdm2bfl/+ or Kdm2bfl/fl,Ctrl,postnatal Day 0,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM6923754&targ=self&form=text&view=full
+SRR23025036,GSM6923755,Hippocampus,cKO,1,22844871,Kdm2bEmx1-delta-CxxC,cKO,postnatal Day 0,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM6923755&targ=self&form=text&view=full
+SRR23025035,GSM6923756,Hippocampus,cKO,2,23594760,Kdm2bEmx1-delta-CxxC,cKO,postnatal Day 0,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM6923756&targ=self&form=text&view=full
+SRR23025034,GSM6923757,Hippocampus,cKO,3,21821361,Kdm2bEmx1-delta-CxxC,cKO,postnatal Day 0,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM6923757&targ=self&form=text&view=full
+SRR23025033,GSM6923758,Neurosphere,Ctrl,1,31242205,Kdm2bfl/+ or Kdm2bfl/fl,Ctrl,postnatal Day 0,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM6923758&targ=self&form=text&view=full
+SRR23025032,GSM6923759,Neurosphere,Ctrl,2,22865253,Kdm2bfl/+ or Kdm2bfl/fl,Ctrl,postnatal Day 0,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM6923759&targ=self&form=text&view=full
+SRR23025031,GSM6923760,Neurosphere,cKO,1,20477226,Kdm2bEmx1-delta-CxxC,cKO,postnatal Day 0,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM6923760&targ=self&form=text&view=full
+SRR23025030,GSM6923761,Neurosphere,cKO,2,22126002,Kdm2bEmx1-delta-CxxC,cKO,postnatal Day 0,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM6923761&targ=self&form=text&view=full

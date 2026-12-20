@@ -6,6 +6,10 @@
 
 ## What might control the RNA change?
 
+**New mouse result.** We checked [all 18 RNA samples in GSE222464](research/gse222464/README.md). Every sample contained the complete 129-base sequence. The average signal in newborn hippocampus was 7% lower after loss of RNF2 in selected cells. It was 9% lower after removal of the part of KDM2B that binds DNA. The same KDM2B change gave a 3% higher average in cortex and a 14% higher average in cultured precursors. Each group had only two or three samples. Neither change gave a large, consistent increase. These measurements cannot give the percentage of complete RNA molecules with the sequence.
+
+[Sample plot](research/gse222464/rates.svg) · [RNF2 check](research/mouse_rnf2/README.md) · [KDM2B check](research/mouse_kdm2b/README.md) · [Methods](research/gse222464/METHODS.md)
+
 In [one stem cell time course](research/brake/README.md), the signal over the 129 letters increased after researchers stopped the supply of RNF2 in cells that also lacked functional RING1. By day 5 the local signal rose 10.63 times from a very low baseline. The shared exon increased 1.8 times. A [separate suppression test](research/rnfcheck/README.md) did not repeat the increase.
 
 In [12 matched donors](research/neuralreg/README.md), KDM2B RNA fell and LINC03112 RNA rose in all 12. The original one-donor atlas showed a different pattern. Neither protein is an established switch. A [new catalog search](research/finished/README.md) found no complete match for either peptide. The catalogs did not test every possible product.

@@ -57,3 +57,11 @@ We checked the [recruitment rules](../research/copyloss/README.md#what-does-non_
 ## 20 December 2026 — Regulation and the finished product
 
 We screened existing studies for changes to proteins near the two RNA starts. The [RNF2 time course](../research/brake/README.md) stood out. A [base-by-base check](../research/rnfcheck/README.md) confirmed the local response. A separate treatment gave a different result. [Neural development data](../research/neuralreg/README.md) argue against one universal fall in RNF2 or KDM2B RNA. [Catalog searches](../research/finished/README.md) did not identify either complete product. Absence from a search list limits the interpretation of earlier negative results.
+
+## 20 December 2026 — Raw mouse RNA after changes in RNF2 and KDM2B
+
+The original gene tables lacked a Linc03112 entry. We searched [all 423,465,715 pairs from 18 libraries](../research/gse222464/README.md) for the mouse sequence. All archives passed the checksum and read count checks. We tested the intended changes in [Rnf2](../research/mouse_rnf2/README.md) and [Kdm2b](../research/mouse_kdm2b/README.md) in separate searches. All samples had full target matches and evidence of a connection to a later RNA section.
+
+The primary rate in hippocampus changed by −7.3% for RNF2 and −8.9% for KDM2B. The KDM2B results were +3.1% in cortex and +13.8% in cultured precursors. The latter increase also occurred in a nearby RNA section. No comparison established a selective increase. Longer exact matches changed the direction of several small differences.
+
+A short match could not distinguish two join positions. We added a longer join test and compared each of 100 fixed 30-base sections. The [methods](../research/gse222464/METHODS.md) explain the repeated sequence and the limits of these checks. The two search methods used the same samples. This experiment does not repeat the human test of combined RING1 and RNF2 loss.

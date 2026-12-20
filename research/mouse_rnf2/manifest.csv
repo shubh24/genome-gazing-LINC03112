@@ -1,0 +1,5 @@
+sample,run,label,genotype,pairs,bytes,md5,url
+GSM7186912,SRR24219244,P0_HP_Rnf2_Ctrl_rep1,Rnf2fl/+ or Rnf2fl/fl,19596863,1973984228,f27eece39cd8fcd0ab2ff494c0260d25,https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR24219244/SRR24219244
+GSM7186913,SRR24219243,P0_HP_Rnf2_Ctrl_rep2,Rnf2fl/+ or Rnf2fl/fl,20665403,2037365403,0d82032a05fa0a60b9967b102fa0930d,https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR24219243/SRR24219243
+GSM7186914,SRR24219242,P0_HP_Rnf2_cKO_rep1,Rnf2Emx1-cKO,21179023,2132550268,ba2ed4675585e106d44a7306956a088f,https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR24219242/SRR24219242
+GSM7186915,SRR24219241,P0_HP_Rnf2_cKO_rep2,Rnf2Emx1-cKO,21089183,2111342266,7c6089b502c2fa90962510df647a2464,https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR24219241/SRR24219241

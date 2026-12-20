@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="596" viewBox="0 0 1000 596" role="img" aria-labelledby="title desc">
+<title id="title">Mouse RNA matches in four separate comparisons</title>
+<desc id="desc">Each dot is one RNA library. Values on the right give the group means and percent change from the control group.</desc>
+<rect width="1000" height="596" rx="12" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#172c40">
+<text x="29" y="42" font-size="28" fill="#172c40" font-weight="700" text-anchor="start">Mouse RNA with a match to the 129-letter region</text>
+<text x="30" y="73" font-size="18" fill="#485e70" font-weight="400" text-anchor="start">Each dot shows one sample. A match requires at least 30 consecutive letters in one read.</text>
+<text x="30" y="116" font-size="15" fill="#485e70" font-weight="700" text-anchor="start">Sample source</text>
+<text x="341" y="116" font-size="15" fill="#485e70" font-weight="700" text-anchor="start">Matching pairs per 100 million read pairs</text>
+<text x="873" y="116" font-size="15" fill="#485e70" font-weight="700" text-anchor="end">Mean</text>
+<text x="972" y="116" font-size="15" fill="#485e70" font-weight="700" text-anchor="end">Change</text>
+<path d="M29 130 L971 130" stroke="#d5dee6"/>
+<path d="M341.0 138 L341.0 502" stroke="#e2e9ee"/>
+<text x="341.0" y="525" font-size="14" fill="#485e70" font-weight="400" text-anchor="middle">0</text>
+<path d="M415.5 138 L415.5 502" stroke="#e2e9ee"/>
+<text x="415.5" y="525" font-size="14" fill="#485e70" font-weight="400" text-anchor="middle">200</text>
+<path d="M490.0 138 L490.0 502" stroke="#e2e9ee"/>
+<text x="490.0" y="525" font-size="14" fill="#485e70" font-weight="400" text-anchor="middle">400</text>
+<path d="M564.5 138 L564.5 502" stroke="#e2e9ee"/>
+<text x="564.5" y="525" font-size="14" fill="#485e70" font-weight="400" text-anchor="middle">600</text>
+<path d="M639.0 138 L639.0 502" stroke="#e2e9ee"/>
+<text x="639.0" y="525" font-size="14" fill="#485e70" font-weight="400" text-anchor="middle">800</text>
+<path d="M713.5 138 L713.5 502" stroke="#e2e9ee"/>
+<text x="713.5" y="525" font-size="14" fill="#485e70" font-weight="400" text-anchor="middle">1,000</text>
+<path d="M788.0 138 L788.0 502" stroke="#e2e9ee"/>
+<text x="788.0" y="525" font-size="14" fill="#485e70" font-weight="400" text-anchor="middle">1,200</text>
+<text x="30" y="173" font-size="20" fill="#172c40" font-weight="700" text-anchor="start">RNF2</text>
+<text x="30" y="196" font-size="16" fill="#485e70" font-weight="400" text-anchor="start">Hippocampus</text>
+<text x="315" y="166" font-size="16" fill="#166394" font-weight="700" text-anchor="end">Control</text>
+<text x="873" y="167" font-size="17" fill="#166394" font-weight="700" text-anchor="end">403.2</text>
+<circle cx="479.79" cy="156.0" r="5.4" fill="#166394" stroke="white" stroke-width="1"><title>372.6</title></circle>
+<circle cx="502.57" cy="166.0" r="5.4" fill="#166394" stroke="white" stroke-width="1"><title>433.7</title></circle>
+<text x="315" y="196" font-size="16" fill="#ab421c" font-weight="700" text-anchor="end">Mutant</text>
+<text x="873" y="197" font-size="17" fill="#ab421c" font-weight="700" text-anchor="end">373.8</text>
+<circle cx="476.43" cy="186.0" r="5.4" fill="#ab421c" stroke="white" stroke-width="1"><title>363.6</title></circle>
+<circle cx="484.07" cy="196.0" r="5.4" fill="#ab421c" stroke="white" stroke-width="1"><title>384.1</title></circle>
+<text x="972" y="182" font-size="18" fill="#172c40" font-weight="700" text-anchor="end">-7.3%</text>
+<text x="30" y="267" font-size="20" fill="#172c40" font-weight="700" text-anchor="start">KDM2B</text>
+<text x="30" y="290" font-size="16" fill="#485e70" font-weight="400" text-anchor="start">Hippocampus</text>
+<path d="M29 224 L971 224" stroke="#d5dee6"/>
+<text x="315" y="260" font-size="16" fill="#166394" font-weight="700" text-anchor="end">Control</text>
+<text x="873" y="261" font-size="17" fill="#166394" font-weight="700" text-anchor="end">541.8</text>
+<circle cx="536.52" cy="245.0" r="5.4" fill="#166394" stroke="white" stroke-width="1"><title>524.9</title></circle>
+<circle cx="537.5" cy="255.0" r="5.4" fill="#166394" stroke="white" stroke-width="1"><title>527.5</title></circle>
+<circle cx="554.47" cy="265.0" r="5.4" fill="#166394" stroke="white" stroke-width="1"><title>573.1</title></circle>
+<text x="315" y="290" font-size="16" fill="#ab421c" font-weight="700" text-anchor="end">Mutant</text>
+<text x="873" y="291" font-size="17" fill="#ab421c" font-weight="700" text-anchor="end">493.5</text>
+<circle cx="494.27" cy="275.0" r="5.4" fill="#ab421c" stroke="white" stroke-width="1"><title>411.5</title></circle>
+<circle cx="513.41" cy="285.0" r="5.4" fill="#ab421c" stroke="white" stroke-width="1"><title>462.8</title></circle>
+<circle cx="566.76" cy="295.0" r="5.4" fill="#ab421c" stroke="white" stroke-width="1"><title>606.1</title></circle>
+<text x="972" y="276" font-size="18" fill="#172c40" font-weight="700" text-anchor="end">-8.9%</text>
+<text x="30" y="361" font-size="20" fill="#172c40" font-weight="700" text-anchor="start">KDM2B</text>
+<text x="30" y="384" font-size="16" fill="#485e70" font-weight="400" text-anchor="start">Cortex</text>
+<path d="M29 318 L971 318" stroke="#d5dee6"/>
+<text x="315" y="354" font-size="16" fill="#166394" font-weight="700" text-anchor="end">Control</text>
+<text x="873" y="355" font-size="17" fill="#166394" font-weight="700" text-anchor="end">552.2</text>
+<circle cx="506.24" cy="344.0" r="5.4" fill="#166394" stroke="white" stroke-width="1"><title>443.6</title></circle>
+<circle cx="587.12" cy="354.0" r="5.4" fill="#166394" stroke="white" stroke-width="1"><title>660.7</title></circle>
+<text x="315" y="384" font-size="16" fill="#ab421c" font-weight="700" text-anchor="end">Mutant</text>
+<text x="873" y="385" font-size="17" fill="#ab421c" font-weight="700" text-anchor="end">569.3</text>
+<circle cx="531.52" cy="374.0" r="5.4" fill="#ab421c" stroke="white" stroke-width="1"><title>511.5</title></circle>
+<circle cx="574.62" cy="384.0" r="5.4" fill="#ab421c" stroke="white" stroke-width="1"><title>627.2</title></circle>
+<text x="972" y="370" font-size="18" fill="#172c40" font-weight="700" text-anchor="end">+3.1%</text>
+<text x="30" y="455" font-size="20" fill="#172c40" font-weight="700" text-anchor="start">KDM2B</text>
+<text x="30" y="478" font-size="16" fill="#485e70" font-weight="400" text-anchor="start">Cultured precursors</text>
+<path d="M29 412 L971 412" stroke="#d5dee6"/>
+<text x="315" y="448" font-size="16" fill="#166394" font-weight="700" text-anchor="end">Control</text>
+<text x="873" y="449" font-size="17" fill="#166394" font-weight="700" text-anchor="end">850.6</text>
+<circle cx="578.85" cy="438.0" r="5.4" fill="#166394" stroke="white" stroke-width="1"><title>638.5</title></circle>
+<circle cx="736.84" cy="448.0" r="5.4" fill="#166394" stroke="white" stroke-width="1"><title>1062.7</title></circle>
+<text x="315" y="478" font-size="16" fill="#ab421c" font-weight="700" text-anchor="end">Mutant</text>
+<text x="873" y="479" font-size="17" fill="#ab421c" font-weight="700" text-anchor="end">967.7</text>
+<circle cx="672.66" cy="468.0" r="5.4" fill="#ab421c" stroke="white" stroke-width="1"><title>890.4</title></circle>
+<circle cx="730.29" cy="478.0" r="5.4" fill="#ab421c" stroke="white" stroke-width="1"><title>1045.1</title></circle>
+<text x="972" y="464" font-size="18" fill="#172c40" font-weight="700" text-anchor="end">+13.8%</text>
+<path d="M29 544 L971 544" stroke="#d5dee6"/>
+<text x="29" y="575" font-size="16" fill="#485e70" font-weight="400" text-anchor="start">GSE222464    /    Mutants lack RNF2 in selected cells or the part of KDM2B that binds DNA.</text>
+</g></svg>

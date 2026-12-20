@@ -1,0 +1,4 @@
+tissue,source,sha256
+Hippocampus,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE222nnn/GSE222464/suppl/GSE222464_P0-Hippocampus_RNA-seq_FPKM.txt.gz,0f5736d8ae6969e6474f8f69109c21ac306c4d572e3a5a334d853328e8db5965
+Neurosphere,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE222nnn/GSE222464/suppl/GSE222464_P0-Neurosphere_RNA-seq_FPKM.txt.gz,dc67090ef56102062e6ed222b6b851e5468c630b019d7ecadf5d284abe8180f3
+Cortex,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE222nnn/GSE222464/suppl/GSE222464_P0_Ctx_Kdm2b_gene_fpkm.txt.gz,3cf9c03a9d9bb9b4128791073ff12d7c05b7a81c8c55e9b2c66cf156b456c831

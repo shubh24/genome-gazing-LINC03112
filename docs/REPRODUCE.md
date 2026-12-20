@@ -120,3 +120,13 @@ The [large deletion analysis](../research/copyloss/README.md) reads aggregate st
 ## Regulation and peptide catalogs
 
 Start with the [RNF2 coverage and binding checks](../research/brake/README.md). Use the same downloaded intervals for the [per-base check](../research/rnfcheck/README.md). The [matched neural series](../research/neuralreg/README.md) and [catalog comparison](../research/finished/README.md) give separate instructions and sources.
+
+## Mouse RNA in GSE222464
+
+See the [shared methods](../research/gse222464/METHODS.md) for the full download, sample checks and analysis. The two reports give the [Rnf2](../research/mouse_rnf2/README.md) and [Kdm2b](../research/mouse_kdm2b/README.md) checks. These commands use only the saved files. They verify the tables, repeat the comparisons and regenerate the plot. They do not require the 42 GB of raw archives.
+
+```sh
+python3 scripts/check.py
+(cd research/gse222464 && python3 audit.py && python3 summarize.py && python3 draw.py)
+(cd research/mouse_kdm2b && python3 test_joins.py && python3 verify_results.py)
+```
