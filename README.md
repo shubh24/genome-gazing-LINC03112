@@ -4,6 +4,12 @@
 
 [Genome Gazing conjecture 25](https://conjectures.claude.com/genome-gazing/25) asks whether a conserved sequence in LINC03112 encodes a functional small protein. This repository records independent calculations on public data. Some tests reuse the original studies. We did no laboratory experiments.
 
+## What might control the RNA change?
+
+In [one stem cell time course](research/brake/README.md), the signal over the 129 letters increased after researchers stopped the supply of RNF2 in cells that also lacked functional RING1. By day 5 the local signal rose 10.63 times from a very low baseline. The shared exon increased 1.8 times. A [separate suppression test](research/rnfcheck/README.md) did not repeat the increase.
+
+In [12 matched donors](research/neuralreg/README.md), KDM2B RNA fell and LINC03112 RNA rose in all 12. The original one-donor atlas showed a different pattern. Neither protein is an established switch. A [new catalog search](research/finished/README.md) found no complete match for either peptide. The catalogs did not test every possible product.
+
 ## Did anyone lose both copies?
 
 **Two candidate deletion records. No confirmed two-copy loss with a known outcome.** The [structural variant check](research/copyloss/README.md) found one sample with a predicted two-copy loss at each of two overlapping deletions. They may be the same sample. Both calls need independent validation. The [non_neuro label](research/copyloss/README.md#what-does-non_neuro-mean) describes study recruitment. It cannot tell us how a person developed.

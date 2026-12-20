@@ -51,3 +51,7 @@ A more selective comparison uses rs2046169388, which predicts a stop in B while 
 ## 10. A deletion could remove the longer RNA while leaving the shorter model intact
 
 The [7,000-base call](../research/copyloss/README.md) spans the first exon of the longer RNA. The 126,141-base call spans both models. Confirm both chromosome copies and determine whether the calls describe the same event before comparing outcomes. The differences between the intervals cannot separate the models if both calls come from the same sample. Even a verified loss of the first exon would affect DNA regulation, RNA structure and both reading frames. A normal outcome in one carrier would not rule out subtle effects.
+
+## 11. Reduced repression could permit the change
+
+RNF2 and KDM2B are candidates for a process that normally limits RNA production. A [stem cell experiment](../research/brake/README.md) supports further study of RNF2. The change could be indirect. Test new RNA at each start before the cells change state. Compare matched cultures with and without the regulator change. Seek a reversal when the regulator returns. Check the full gene and nearby genes. A general increase would not explain selective use of the longer version.

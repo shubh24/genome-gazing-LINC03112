@@ -116,3 +116,7 @@ Start in the linked directory for each test. The reports specify the public inpu
 ## Search for loss of both copies
 
 The [large deletion analysis](../research/copyloss/README.md) reads aggregate structural variants and clinical intervals. The [small change analysis](../research/bothcopies/README.md) checks earlier releases and phased panels. The [health search](../research/healthlinks/README.md) uses identifier queries and controls. The [RNA analysis](../research/rnaalleles/README.md) includes a local synthetic test. The [animal check](../research/animalcheck/README.md) uses locus maps and local sequence searches.
+
+## Regulation and peptide catalogs
+
+Start with the [RNF2 coverage and binding checks](../research/brake/README.md). Use the same downloaded intervals for the [per-base check](../research/rnfcheck/README.md). The [matched neural series](../research/neuralreg/README.md) and [catalog comparison](../research/finished/README.md) give separate instructions and sources.

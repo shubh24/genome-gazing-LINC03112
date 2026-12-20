@@ -1,0 +1,5 @@
+url,rows,Linc03112,Dhrsx,Rnf2,Kdm2b,sha256
+https://ftp.ncbi.nlm.nih.gov/geo/series/GSE222nnn/GSE222464/suppl/GSE222464_P0-Hippocampus_RNA-seq_FPKM.txt.gz,27180,0,1,1,1,0f5736d8ae6969e6474f8f69109c21ac306c4d572e3a5a334d853328e8db5965
+https://ftp.ncbi.nlm.nih.gov/geo/series/GSE222nnn/GSE222464/suppl/GSE222464_P0-Neurosphere_RNA-seq_FPKM.txt.gz,26293,0,1,1,1,dc67090ef56102062e6ed222b6b851e5468c630b019d7ecadf5d284abe8180f3
+https://ftp.ncbi.nlm.nih.gov/geo/series/GSE222nnn/GSE222464/suppl/GSE222464_P0_Ctx_Kdm2b_gene_fpkm.txt.gz,54672,0,0,1,1,3cf9c03a9d9bb9b4128791073ff12d7c05b7a81c8c55e9b2c66cf156b456c831
+https://ftp.ncbi.nlm.nih.gov/geo/series/GSE222nnn/GSE222464/suppl/GSE222464_P0_HP_Rnf2_gene_fpkm.txt.gz,54532,0,0,1,1,831fdb0a3289fc61a6335aeecadde7cd89f5ebad05cf864f1914fee3dbdf7721

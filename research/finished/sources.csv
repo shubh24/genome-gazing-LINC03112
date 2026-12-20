@@ -1,0 +1,7 @@
+name,url,sha256
+Ribo-seq_ORFs.all.faa,https://ftp.ebi.ac.uk/pub/databases/gencode/riboseq_orfs/phase1/Ribo-seq_ORFs.all.faa,0c03979a27cfb48716a5dc4d544c5a4034dd40aa51af03e848b0039324563625
+Ribo-seq_ORFs.peptideins.faa,https://ftp.ebi.ac.uk/pub/databases/gencode/riboseq_orfs/phase1/Ribo-seq_ORFs.peptideins.faa,45ac598b8d31074e42d09d418810bee8ccef033c0a7863994a6441d1cf9867b5
+Ribo-seq_ORFs.primary.faa,https://ftp.ebi.ac.uk/pub/databases/gencode/riboseq_orfs/phase2/Ribo-seq_ORFs.primary.faa,521d95a14c49fd625b33c704452430d6fdd89dca2a97a8c66a57897ee3dadbe9
+Ribo-seq_ORFs.comprehensive.faa,https://ftp.ebi.ac.uk/pub/databases/gencode/riboseq_orfs/phase2/Ribo-seq_ORFs.comprehensive.faa,ae1de6476fffa56feb33b1c4cc120e7dc3d586f16a8b8fd1d0d925fe8453f163
+nuORF.fa,https://proteomics.broadinstitute.org/nuORFdb/nuORFdb_v1.2/PA_nuORFdb_v1.2_protein.fasta,f954a120028bbf6fe782c25f59eaae9fa4fc09214ac5be74236f9d7377a0cb5b
+Ribo-seq_ORFs.comprehensive.bed,https://ftp.ebi.ac.uk/pub/databases/gencode/riboseq_orfs/phase2/Ribo-seq_ORFs.comprehensive.bed,0e2c9be4303c1ea7c32a0d1af958d8d02c7765891cf54fed23b2a3199d8d60c3

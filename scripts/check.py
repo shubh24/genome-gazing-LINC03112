@@ -92,3 +92,18 @@ assert Counter(r['flank'] for r in rows('rnaalleles/counts'))=={'8':5,'10':5,'12
 assert len([r for r in rows('healthlinks/results') if r['source']=='GWAS' and r['result']=='0'])==5
 assert rows('animalcheck/summary')[0]['exact_count']=='1'
 print('Two-copy and follow-up checks passed')
+import xml.etree.ElementTree as ET
+ET.parse(root/'research/brake/timecourse.svg')
+brake={r['run']:r for r in rows('brake/runs')}
+assert len(brake)==53 and len(rows('brake/binding'))==13
+series=[brake['SRR'+str(i)] for i in range(6144792,6144799)]
+for key,fold in [('recipe',10.63),('shared',1.80)]:
+    assert round(float(series[5][key])/float(series[0][key]),2)==fold
+audit=rows('rnfcheck/profiles')
+assert len(audit)==25
+for r in audit:
+    assert abs(float(r['A'])-float(brake[r['run']]['recipe']))<.001
+donors={x['gene']:x for x in rows('neuralreg/donors') if x['start']=='iPSC' and x['end']=='Neuron'}
+assert donors['KDM2B']['down']==donors['LINC03112']['up']=='12' and donors['RNF2']['down']=='4'
+assert len(rows('finished/summary'))==10 and all(r['exact']==r['end8_IL']=='0' for r in rows('finished/summary'))
+print('Regulation and peptide catalog checks passed')

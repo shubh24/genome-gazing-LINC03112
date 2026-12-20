@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="790" height="480" viewBox="0 0 790 480" font-family="Arial,sans-serif" fill="#142C41"><title>RNA during withdrawal of RNF2 support in human stem cells</title><rect width="790" height="480" fill="#f7fafc"/>
+<text x="32" y="35" fill="#142C41" font-size="23" font-weight="700" text-anchor="start">RNA after withdrawal of RNF2 support</text>
+<text x="32" y="59" fill="#142C41" font-size="14" font-weight="400" text-anchor="start">Human embryonic stem cells   /   GSE104690   /   One RNA sample per day</text>
+<text x="32" y="92" fill="#6752a7" font-size="16" font-weight="700" text-anchor="start">RNF2 RNA in transcripts per million</text>
+<path d="M82 104H742" stroke="#c9d6dd"/>
+<text x="64" y="109" fill="#142C41" font-size="13" font-weight="400" text-anchor="end">20</text>
+<path d="M82 160H742" stroke="#c9d6dd"/>
+<text x="64" y="165" fill="#142C41" font-size="13" font-weight="400" text-anchor="end">10</text>
+<path d="M82 216H742" stroke="#c9d6dd"/>
+<text x="64" y="221" fill="#142C41" font-size="13" font-weight="400" text-anchor="end">0</text>
+<rect x="91" y="127.184" width="50" height="88.816" fill="#6752a7"/>
+<text x="116" y="120.184" fill="#6752a7" font-size="14" font-weight="700" text-anchor="middle">15.86</text>
+<rect x="189" y="188.4536" width="50" height="27.5464" fill="#6752a7"/>
+<text x="214" y="181.4536" fill="#6752a7" font-size="14" font-weight="700" text-anchor="middle">4.92</text>
+<rect x="287" y="191.2816" width="50" height="24.718399999999995" fill="#6752a7"/>
+<text x="312" y="184.2816" fill="#6752a7" font-size="14" font-weight="700" text-anchor="middle">4.41</text>
+<rect x="385" y="194.776" width="50" height="21.224" fill="#6752a7"/>
+<text x="410" y="187.776" fill="#6752a7" font-size="14" font-weight="700" text-anchor="middle">3.79</text>
+<rect x="483" y="185.6704" width="50" height="30.329600000000006" fill="#6752a7"/>
+<text x="508" y="178.6704" fill="#6752a7" font-size="14" font-weight="700" text-anchor="middle">5.42</text>
+<rect x="581" y="187.7536" width="50" height="28.2464" fill="#6752a7"/>
+<text x="606" y="180.7536" fill="#6752a7" font-size="14" font-weight="700" text-anchor="middle">5.04</text>
+<rect x="679" y="181.11759999999998" width="50" height="34.882400000000004" fill="#6752a7"/>
+<text x="704" y="174.11759999999998" fill="#6752a7" font-size="14" font-weight="700" text-anchor="middle">6.23</text>
+<text x="32" y="271" fill="#00786c" font-size="16" font-weight="700" text-anchor="start">RNA over the 129 letters in normalized coverage units</text>
+<path d="M82 283H742" stroke="#c9d6dd"/>
+<text x="64" y="288" fill="#142C41" font-size="13" font-weight="400" text-anchor="end">5</text>
+<path d="M82 339H742" stroke="#c9d6dd"/>
+<text x="64" y="344" fill="#142C41" font-size="13" font-weight="400" text-anchor="end">2.5</text>
+<path d="M82 395H742" stroke="#c9d6dd"/>
+<text x="64" y="400" fill="#142C41" font-size="13" font-weight="400" text-anchor="end">0</text>
+<rect x="91" y="385.8240416" width="50" height="9.175958399999999" fill="#00786c"/>
+<text x="116" y="378.8240416" fill="#00786c" font-size="14" font-weight="700" text-anchor="middle">0.41</text>
+<text x="116" y="417" fill="#142C41" font-size="13" font-weight="400" text-anchor="middle">Day 0</text>
+<rect x="189" y="363.853584" width="50" height="31.146416" fill="#00786c"/>
+<text x="214" y="356.853584" fill="#00786c" font-size="14" font-weight="700" text-anchor="middle">1.39</text>
+<text x="214" y="417" fill="#142C41" font-size="13" font-weight="400" text-anchor="middle">Day 1</text>
+<rect x="287" y="355.823744" width="50" height="39.176256" fill="#00786c"/>
+<text x="312" y="348.823744" fill="#00786c" font-size="14" font-weight="700" text-anchor="middle">1.75</text>
+<text x="312" y="417" fill="#142C41" font-size="13" font-weight="400" text-anchor="middle">Day 2</text>
+<rect x="385" y="329.2238112" width="50" height="65.7761888" fill="#00786c"/>
+<text x="410" y="322.2238112" fill="#00786c" font-size="14" font-weight="700" text-anchor="middle">2.94</text>
+<text x="410" y="417" fill="#142C41" font-size="13" font-weight="400" text-anchor="middle">Day 3</text>
+<rect x="483" y="308.4664704" width="50" height="86.5335296" fill="#00786c"/>
+<text x="508" y="301.4664704" fill="#00786c" font-size="14" font-weight="700" text-anchor="middle">3.86</text>
+<text x="508" y="417" fill="#142C41" font-size="13" font-weight="400" text-anchor="middle">Day 4</text>
+<rect x="581" y="297.4752608" width="50" height="97.5247392" fill="#00786c"/>
+<text x="606" y="290.4752608" fill="#00786c" font-size="14" font-weight="700" text-anchor="middle">4.35</text>
+<text x="606" y="417" fill="#142C41" font-size="13" font-weight="400" text-anchor="middle">Day 5</text>
+<rect x="679" y="340.7002048" width="50" height="54.29979519999999" fill="#00786c"/>
+<text x="704" y="333.7002048" fill="#00786c" font-size="14" font-weight="700" text-anchor="middle">2.42</text>
+<text x="704" y="417" fill="#142C41" font-size="13" font-weight="400" text-anchor="middle">Day 6</text>
+<text x="32" y="458" fill="#142C41" font-size="14" font-weight="400" text-anchor="start">Day 0 had very few reads. The two panels use different units. The study did not measure peptide levels.</text>
+</svg>

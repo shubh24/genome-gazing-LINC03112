@@ -53,3 +53,7 @@ For each later entry give the date, the question, the data and method, the resul
 ## 20 December 2026 — Meaning of non_neuro
 
 We checked the [recruitment rules](../research/copyloss/README.md#what-does-non_neuro-mean) and the two separate count fields in the structural variant file. Neither gives a clinical outcome. The deletion counts remain unchanged.
+
+## 20 December 2026 — Regulation and the finished product
+
+We screened existing studies for changes to proteins near the two RNA starts. The [RNF2 time course](../research/brake/README.md) stood out. A [base-by-base check](../research/rnfcheck/README.md) confirmed the local response. A separate treatment gave a different result. [Neural development data](../research/neuralreg/README.md) argue against one universal fall in RNF2 or KDM2B RNA. [Catalog searches](../research/finished/README.md) did not identify either complete product. Absence from a search list limits the interpretation of earlier negative results.

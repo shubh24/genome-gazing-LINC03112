@@ -1,0 +1,14 @@
+sample,title,start_window,RNF2_peak,other_window,local20k,source
+GSM2805865,Input DNA from Wild Type cells,0.45654,0.78933,0.55045,0.52477,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2805nnn/GSM2805865/suppl/GSM2805865_H1_egs_input_P36_Index6_S10.fastq.bigWig
+GSM2805866,BCOR ChIP Sample from Wild Type cells,0.15981,0.03244,0.14702,0.03025,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2805nnn/GSM2805866/suppl/GSM2805866_H1_wt_BCOR_P36_Index15_S14_q4_scaled.bigWig
+GSM2805867,KDM2B ChIP Sample from Wild Type cells,12.45155,2.624,13.60839,1.47878,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2805nnn/GSM2805867/suppl/GSM2805867_H1_egs_KDM2B_P36_Index11_S6.fastq.bigWig
+GSM2805868,RNF2 ChIP Sample from Wild Type Cells,1.56144,1.29333,1.09291,0.60052,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2805nnn/GSM2805868/suppl/GSM2805868_H1_wt_RNF2_P36_Index16_S15.fastq.bigWig
+GSM2805869,PCGF1 ChIP Sample from Wild Type Cells,12.88212,3.076,11.81918,1.72601,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2805nnn/GSM2805869/suppl/GSM2805869_H1_egs_PCGF1_P36_Index12_S7.fastq.bigWig
+GSM2805870,RYBP ChIP Sample from Wild Type Cells,4.01099,2.792,4.12687,0.90435,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2805nnn/GSM2805870/suppl/GSM2805870_H1_egs_RYBP_P36_Index13_S8.fastq.bigWig
+GSM2805871,UbH2A ChIP Sample from Wild Type Cells,1.97502,2.11733,2.06593,0.69612,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2805nnn/GSM2805871/suppl/GSM2805871_ubH2A_H1_081816_GRCh38.bigWig
+GSM2805876,Input DNA from RNF2-R Cells (plus dox),0.00434,0.00885,0.02926,0.01694,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2805nnn/GSM2805876/suppl/GSM2805876_H1_INPUTplus_P038_Index8_S19_q4_scaled.bigWig
+GSM2805877,Input DNA from RNF2-R Cells (minus dox),0.01139,0.01132,0.01912,0.01705,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2805nnn/GSM2805877/suppl/GSM2805877_H1_INPUTminus_P038_Index6_S17_q4_scaled.bigWig
+GSM2805878,BCOR ChIP from RNF2-R Cells (plus dox),0.68415,0.2368,0.57107,0.08135,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2805nnn/GSM2805878/suppl/GSM2805878_H1_BCORplus_P038_Index4_S15_q4_scaled.bigWig
+GSM2805879,BCOR ChIP from RNF2-R Cells (minus dox),0.30347,0.09136,0.42091,0.04831,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2805nnn/GSM2805879/suppl/GSM2805879_H1_BCORminus_P038_Index2_S13_q4_scaled.bigWig
+GSM2805880,KDM2B ChIP from RNF2-R Cells (plus dox),1.04573,0.19312,0.77658,0.11872,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2805nnn/GSM2805880/suppl/GSM2805880_H1_KDM2Bplus_P038_Index5_S16_q4_scaled.bigWig
+GSM2805881,KDM2B ChIP from RNF2-R Cells (minus dox),0.83042,0.15996,0.90072,0.10174,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2805nnn/GSM2805881/suppl/GSM2805881_H1_KDM2Bminus_P038_Index3_S14_q4_scaled.bigWig
