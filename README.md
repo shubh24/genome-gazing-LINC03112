@@ -4,6 +4,19 @@
 
 [Genome Gazing conjecture 25](https://conjectures.claude.com/genome-gazing/25) asks whether a conserved sequence in LINC03112 encodes a functional small protein. This repository records independent calculations on public data. Some tests reuse the original studies. We did no laboratory experiments.
 
+## Natural changes in humans and animals
+
+**Two rare human changes predict an early stop. We found no linked health outcomes.** The usual prediction is 42 amino acids. One variant predicts 29 amino acids and the other predicts 25. Both would stop before position 35. Both also change the overlapping B sequence. No reported person had two copies of either change. Read the [variant table and limits](research/natural/README.md).
+
+The smallest [human loss in the clinical interval search](research/disruption/README.md) includes many genes. A possible early stop in zebra finch disappeared in a newer reference. No confirmed animal loss explains the function.
+
+| Additional question | Result |
+|---|---|
+| [Does RNA increase inside the nucleus?](research/production/README.md) | Whole-gene RNA rose 6.52 times from stem cells to precursors. We cannot separate production and lifetime for the 129 letters. |
+| [Which proteins bind nearby?](research/regulators/README.md) | SMC3, MXI1, RAD21 and EZH2 have nearby signals in neural samples. Direct control remains uncertain. |
+| [Where might the peptide go?](research/location/README.md) | A has a possible membrane anchor at positions 11–29. Its actual location is unknown. |
+| [Which cells have the RNA?](research/celltypes/README.md) | Several neuron cultures show signal. The comparison with astrocytes has one registered sample per type. |
+
 ## What changed from 3% to 79%?
 
 One human study assigned RNA reads to two versions of LINC03112. One version contains the full 129-letter sequence. The other lacks it.
@@ -46,7 +59,9 @@ A is a proposed sequence of 42 amino acids. Its 129 DNA letters include the stop
 | Does age or RNA location matter? | Exploratory | [Side analyses](research/context/README.md). The age groups contain different donors. Some cell fractions have one sample. |
 | Does A control calcium transport or DHRSX? | Untested | [Initial review](LINC03112.md). Sequence similarity and gene position cannot establish a function. |
 
-## Next test
+## Next tests
+
+Look for published comparisons of carriers and controls for the early stops and changes specific to each reading frame. Check the second copy and RNA expression.
 
 Find independent donors with long reads from matched stem cells, neural precursors and neurons. Count molecules that distinguish both RNA versions. Check the positions where the reads start. Report incomplete reads separately. Apply the same rules to mice only after identification of comparable RNA versions.
 

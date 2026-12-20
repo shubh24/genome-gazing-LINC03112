@@ -1,0 +1,11 @@
+url,byte_first,byte_last,sha256
+https://storage.googleapis.com/gcp-public-data--gnomad/release/4.1/vcf/genomes/gnomad.genomes.v4.1.sites.chrX.vcf.bgz,725505655,728995359,65eb6a7004abf4fb5a97dec3614dd6f5b0582e725e6e063f066517df7f39470c
+https://storage.googleapis.com/gcp-public-data--gnomad/release/4.1/vcf/exomes/gnomad.exomes.v4.1.sites.chrX.vcf.bgz,129337936,132344541,15552931d48fb84481be1e727ce2510203c5fe34841f9dccb4a15bbd5435fb63
+https://api.genome.ucsc.edu/getData/track?genome=hg38;track=dbSnp155;chrom=chrX;start=2584025;end=2584154,0,0,1d97bf1843da13ec2e5891b6a6489c70e7bb2b18b5e4ac95aed58a3ed3697933
+https://rest.ensembl.org/overlap/region/human/X:2584026-2584154?feature=variation;content-type=application/json,0,0,349bc2e7adfe7cafc93decfb4a74a8a31e695e1850f4e3907d9db6224d9cf390
+https://api.genome.ucsc.edu/getData/track?genome=hg38;track=clinvarMain;chrom=chrX;start=2584025;end=2584154,0,0,883a4400a4a4abb832423efc02d56682ce3c798b6c4293e04057c67fbe5aa22d
+https://rest.ensembl.org/variation/human/rs2046169514?content-type=application/json;pops=1;phenotypes=1,0,0,c2ed9ef8ad07ae5a2ad0b97551de51993fdd97339c82db25e0a3bafe99c1bb6a
+https://rest.ensembl.org/variation/human/rs1388850902?content-type=application/json;pops=1;phenotypes=1,0,0,9ab71d242771614886bb45f8705aed05159c2026fa6dd43674dbea1382299b0a
+https://rest.ensembl.org/variation/human/rs1313712262?content-type=application/json;pops=1;phenotypes=1,0,0,5f60b52dd80fa03d0f45da6f0618b1216340e926292728e2e3885ba941a36d8f
+https://rest.ensembl.org/variation/human/rs2046169077?content-type=application/json;pops=1;phenotypes=1,0,0,6465e4ea6c3d0bdad3398124bb028f96fc8ee452e5b8694fb2267dde1a4d8fd2
+https://rest.ensembl.org/variation/human/rs2046169388?content-type=application/json;pops=1;phenotypes=1,0,0,d8add530f7eb494517af1c6deb25c10e3543917bb8bffceb25b47b04d09d3b6a

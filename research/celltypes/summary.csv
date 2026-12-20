@@ -1,0 +1,15 @@
+study,label,runs,detected,median_recipe,median_shared
+SRP063998,FB nascent 0min ribo-RNA,1,0,0.0,1.6838
+SRP063998,FB nascent 10min ribo-RNA,1,0,0.0,0.0406
+SRP063998,FB nascent 120min ribo-RNA,2,1,0.0858,2.6174
+SRP063998,FB nascent 15min ribo-RNA,2,0,0.0,0.378
+SRP063998,FB nascent 30min ribo-RNA,2,1,0.0696,0.6417
+SRP063998,FB nascent 60min ribo-RNA,2,2,0.1587,1.105
+SRP063998,FB steady-state ribo-RNA,1,1,0.4141,4.6649
+SRP074715,Astrocytes,8,0,0.0,0.3782
+SRP074715,Cortical Neurons,8,8,0.9798,4.0528
+SRP074715,Dopaminergic Neurons,8,6,0.1825,1.8249
+SRP150394,20 DIV CTIP2-/-,3,3,1.0035,7.8529
+SRP150394,20 DIV control,3,3,0.4765,3.8907
+SRP150394,40 DIV CTIP2-/-,3,3,1.6383,12.0139
+SRP150394,40 DIV control,3,3,1.8959,10.7207

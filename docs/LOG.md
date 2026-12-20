@@ -33,3 +33,11 @@ For each later entry give the date, the question, the data and method, the resul
 - [Neural organoids](../research/need/README.md). Including day 11 changed the interpretation of the earlier endpoint comparison. Signal rose and then fell in all five complete groups. We checked all possible exclusions of three runs because the paper and index give different totals.
 - [Amino acids after the possible pause](../research/product/report.md). The last seven residues are as well preserved as many earlier regions. This weakens a model in which only the growing chain up to position 35 matters.
 - [RNA removal](../research/decay/README.md). Both stops pass a distance check. A comparison with 1,568 genes gives context only. Direct tests had too few marker reads. The need for the RNA and the function of A remain open.
+
+## 20 December 2026 — Natural changes and four related tests
+
+1. [RNA production](../research/production/README.md). The whole gene signal increased inside and outside the nucleus. We cannot assign the increase to new copies of the complete version.
+2. [Nearby proteins](../research/regulators/README.md). Four neural candidates have nearby binding signals. None covered the exact start.
+3. [Possible location](../research/location/README.md). The same region of A scores highest across 39 assemblies. The shuffle test does not prove membrane insertion.
+4. [Natural variation](../research/natural/README.md). Two early stops, a start change, a stop loss and a B-specific stop give testable predictions. No linked outcomes emerged. [Larger losses and animal checks](../research/disruption/README.md) illustrate confounding by neighboring genes and reference differences.
+5. [Cell types](../research/celltypes/README.md). Several cultures showed RNA signal. Eight runs per type in one comparison correspond to only one registered sample per type.

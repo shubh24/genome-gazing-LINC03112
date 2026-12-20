@@ -41,3 +41,9 @@ The [binding test](../research/switch/README.md) weakens the simplest local NGN2
 ## 8. The last part of A matters
 
 The [last seven amino acids](../research/product/report.md) stay similar even when their DNA changes. A growing peptide at codon 35 cannot use these later amino acids. Check for an effect at termination and for a released product. To separate the mechanisms, look for a change in neuron development when A is absent. Check if A from a separate RNA restores that function. Check the original RNA, B and DHRSX in the same comparison.
+
+## 9. Natural changes can separate some of the mechanisms
+
+[Two early stops](../research/natural/README.md) would remove position 35 and the end of A. They cannot separate a pause from a finished product. Both affect B. The stop at 30 would leave the predicted [membrane segment](../research/location/README.md) at 11–29 intact. The stop at 26 would interrupt it. Neither proves that a shorter product survives.
+
+A more selective comparison uses rs2046169388, which predicts a stop in B while preserving the amino acid sequence of A. The rs2046169514 change alters the usual start of A while preserving the amino acid sequence of B. RNA structure and abundance could still change. The normal stop loss in A leaves position 35 present. Compare development, RNA and protein in confirmed carriers and comparable controls. We have no linked outcomes. Rare changes with no reported homozygotes cannot establish that loss is harmful or harmless.

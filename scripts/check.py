@@ -60,3 +60,17 @@ pairs=[r for r in rows('decay/pairs') if min(int(r['total'+k]) for k in ['0','4'
 assert len(pairs)==1568 and sum(float(r['share30'])>float(r['share0']) for r in pairs)==1083
 assert max(int(r['marker']) for r in rows('decay/screen'))==2
 print('Mechanism checks passed')
+variants=rows('natural/variants')
+assert len(variants)==44
+assert {(r['id'],r['alt'],r['A_site'],r['AC'],r['AN']) for r in variants if r['effect']=='early_stop' and r['filter']=='PASS' and r['nhomalt']=='0'}=={('rs1313712262','T','30','8','151886'),('rs2046169077','T','26','1','151822')}
+assert any(r['id']=='rs2046169388' and r['B_change']=='Q45*' and r['effect']=='same' for r in variants)
+assert len(rows('natural/phenotypes'))==5 and all(r['ensembl_phenotype_entries']=='0' for r in rows('natural/phenotypes'))
+losses=rows('disruption/losses')
+assert len(losses)==71 and min(int(r['length']) for r in losses)==1982244
+assert Counter(r['status'] for r in rows('disruption/animals'))==dict(aligned=38,gap=8,missing=3,discontinuous=2)
+anchors=[r for r in rows('location/windows') if r['frame']=='A' and r['length']=='19']
+assert len(anchors)==39 and all((r['first'],r['last'])==('11','29') for r in anchors)
+assert len(rows('celltypes/runs'))==47 and len(rows('regulators/peaks'))==41
+nuc={r['stage']:float(r['mean_tpm']) for r in rows('production/summary') if r['fraction']=='nuc'}
+assert round(nuc['npc']/nuc['hesc'],2)==6.52
+print('Natural variants and cell studies passed')

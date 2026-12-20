@@ -101,3 +101,14 @@ These instructions describe the original analysis and later checks. We have not 
 - [Organoid time course](../research/need/README.md) uses the local neural coverage tables.
 - [End of A](../research/product/report.md) uses the stored reference alignment.
 - [RNA removal](../research/decay/README.md) uses GENCODE 47, both atlas tables and the human screen.
+
+## Natural variation and cell studies
+
+Start in the linked directory for each test. The reports specify the public inputs and commands.
+
+- [Human small variants](../research/natural/README.md) uses byte ranges from gnomAD and database queries.
+- [Human deletions and animal alignments](../research/disruption/README.md) includes an offline check and a separate refresh option.
+- [Nuclear RNA](../research/production/README.md) compares cell fractions.
+- [DNA binding](../research/regulators/README.md) checks the two start regions.
+- [Membrane prediction](../research/location/README.md) uses a local shuffle test.
+- [Neural cell types](../research/celltypes/README.md) uses run metadata and local coverage intervals.
