@@ -1,0 +1,5 @@
+stage,strand,chrom,genomic_one_based,relative_to_A,codon,one_of_three_zero_based,signal
+48h,fwd,chr1,33383701,-184,-61,2,1.0
+48h,fwd,chr1,33383806,-79,-26,2,1.0
+48h,fwd,chr1,33383811,-74,-24,1,4.0
+48h,fwd,chr1,33383995,110,37,2,1.0

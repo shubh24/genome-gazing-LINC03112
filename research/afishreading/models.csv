@@ -1,0 +1,7 @@
+source,chrom,total_rows,unique_transcripts,matched_exon_model,overlapping_models,tested_models_covering_all_129bp
+bartel,chr1,23333,565,0,0,0
+bartel,chr9,23333,565,0,0,0
+ens73,chr1,916949,53094,53094,1,0
+ens73,chr9,916949,53094,53094,0,0
+schier,chr1,17362,1115,852,0,0
+schier,chr9,17362,1115,852,0,0

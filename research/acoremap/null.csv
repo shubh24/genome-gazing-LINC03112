@@ -1,0 +1,4 @@
+panel,weight,seed,trials,single_at_most,single_fraction,any_at_most,any_fraction
+primary,genus,1172026,25000,467,0.018719251,3531,0.141274349
+nonprimates,genus,1172026,25000,607,0.024319027,4402,0.176112955
+without_hare,genus,1172026,25000,200,0.008039678,1504,0.060197592

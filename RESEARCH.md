@@ -8,7 +8,15 @@ This page includes the RNA start analysis and the subsequent tests. Follow the l
 
 [Genome Gazing conjecture 25](https://conjectures.claude.com/genome-gazing/25) asks whether a conserved sequence in LINC03112 encodes a functional small protein. This repository records independent calculations on public data. Some tests reuse the original studies. We did no laboratory experiments.
 
+## Reading the zebrafish sequence
+
+[E116](research/afishreading/README.md) used eight stages in GSE46512 and a separate measurement at 48 hours in GSE53693. At day 5, five positions on chromosome 1 had signal. Only two of the five positions had the expected grouping. Neither copy reached six. The two day 5 control sets gave 37.4% and 36.9% in the expected grouping. We required 50%. The 48-hour estimates passed calibration but had only one occupied position in A.
+
+An extra comparison tested the two peaks at the end. They contained at least half the signal in 48 of 2,016 final windows versus one preceding window. With 1–10 occupied positions and 15–58 signal units, the counts were ten and zero in 240 pairs. With 22–36 units, neither group had a hit in 42 pairs. This exploratory comparison cannot establish whether reading started 180 letters before A or at A.
+
 ## Conservation and the proposed chemical roles
+
+[E117](research/acoremap/README.md) excluded humans and the species used to choose the interval. In this set, 322 of 323 predictions match positions 19–37. Five of 23 equal-length windows had fewer differences when each genus had equal weight. In 3,531 of 25,000 random orders at least one window matched or exceeded this conservation. A model of positions 11–29 gave no clear preference for one side. [Adding mouse and rat](research/acoremap/RODENTS.md) gave 323 matches in 325 species. Rat and hare both differ at 36. [A second hare assembly](research/acoremap/HARE.md) agrees on the sequence, but contains multiple similar sites.
 
 [Our review of Pond’s article](research/pondaudit/README.md) separates models of DNA change from measurements of the product. A reported rate ratio of about 57 favors preservation of the amino acids. It gives no probability of a functional peptide.
 

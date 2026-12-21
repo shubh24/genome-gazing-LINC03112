@@ -2,6 +2,14 @@
 
 [Home](README.md) · [All analyses](experiments/README.md) · [Detailed log](docs/LOG.md)
 
+## Two possible starts share one stop in zebrafish
+
+[The day 5 signal](experiments/E116.md) clusters near the end of the chromosome 1 copy. The two positions account for 17 of 29 units. We checked this pattern after seeing it. Both the 42- and 102-amino-acid predictions end there. The planned test for reading the whole chain failed. [See the two starts](research/afishreading/end_signal.svg).
+
+## Which positions change across mammals?
+
+[In the main panel](experiments/E117.md), 249 species used different DNA to specify the same 19 amino acids at positions 19–37. A further 73 matched the DNA. The snowshoe hare was the exception in this panel. When we added two missing rodents, the rat also differed. Other windows match or exceed this conservation. We found no distinctive side of the possible membrane helix. [See all positions](research/acoremap/positions.svg).
+
 ## The same length does not ensure the same recovery
 
 The [neuron culture search](experiments/E103.md) recovered 60 of 61 spectra for other known chains of length 42. Seven of 90,564 spectra matched a possible mass of A. None had enough matching fragments. None of the reported neural chains had a segment as water-repelling as the predicted anchor in A. This leaves open a loss during sample preparation.

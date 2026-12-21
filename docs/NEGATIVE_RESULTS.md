@@ -51,3 +51,7 @@ A failed control limits what a method can tell us. A comparison with too few obs
 | [Identify A by a precise mass](../experiments/E110.md) | The modified first piece and the actin fragment have the same formula. Even an exact mass does not identify either sequence. In the [reference comparison](../experiments/E115.md) most comparable modified starts had a match to another peptide. |
 | [Separate A from actin](../experiments/E111.md) | The tested subsets contained 82 of 299 brain spectra and [66 of 133 selected motor neuron spectra](../experiments/E113.md). The search stopped early. [Control mixtures](../experiments/E112.md) often lost the weaker signal. |
 | [Distinguish A by scan time](../experiments/E114.md) | The largest separate group occurred during the return to the starting solvent. It overlapped a second group of actin scans. |
+
+## Limits of the fish and mammal results
+
+The [day 5 fish control](../experiments/E116.md) failed to locate enough sites in the correct groups of three letters. The 48-hour sample passed this control but contained only one position in A. The [helix comparison](../experiments/E117.md) had differences at only five positions in 11–29. A single-sided contact remains possible.

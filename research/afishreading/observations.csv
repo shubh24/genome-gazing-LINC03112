@@ -1,0 +1,8 @@
+stage,strand,chrom,genomic_one_based,relative_to_A,codon,one_of_three_zero_based,signal
+5dpf,fwd,chr1,33049199,62,21,2,4.0
+5dpf,fwd,chr1,33049203,66,23,0,2.0
+5dpf,fwd,chr1,33049255,118,40,1,6.0
+5dpf,fwd,chr1,33049260,123,42,0,11.0
+5dpf,fwd,chr1,33049261,124,42,1,6.0
+5dpf,fwd,chr9,57867193,23,8,2,6.0
+5dpf,fwd,chr9,57867249,79,27,1,3.0

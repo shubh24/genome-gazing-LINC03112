@@ -1,0 +1,7 @@
+stage,chrom,correction,sites0,sites1,sites2,sum0,sum1,sum2,third1_sites0,third2_sites0,third3_sites0,last_first_stop_minus3,stop_first,screen
+48h,chr1,-1,0,1,0,0.0,1.0,0.0,0,0,0,0,0,0
+48h,chr1,0,0,0,1,0.0,0.0,1.0,0,0,0,0,0,0
+48h,chr1,1,1,0,0,1.0,0.0,0.0,0,0,1,0,0,0
+48h,chr9,-1,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0
+48h,chr9,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0
+48h,chr9,1,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0

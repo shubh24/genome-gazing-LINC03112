@@ -1,0 +1,43 @@
+position,human,codon,species,changed,changed_genera,changed_groups,genus_mismatch_fraction,synonymous,synonymous_genera,amino_counts,other_synonymous_codons,changed_species
+1,M,ATG,323,0,0,0,0.0,0,0,,,
+2,Q,CAG,323,0,0,0,0.0,0,0,,,
+3,S,TCT,323,6,6,3,0.037037037,138,108,A=6,TCC TCG,Aplodontia_rufa Catagonus_wagneri Dicerorhinus_sumatrensis Hippopotamus_amphibius Lepus_americanus Rhizomys_pruinosus
+4,L,CTC,323,20,12,1,0.074074074,8,7,F=16 I=4,CTG CTT,Alces_alces Ammotragus_lervia Axis_porcinus Capra_aegagrus Capra_hircus Capra_ibex Capra_sibirica Giraffa_camelopardalis Giraffa_tippelskirchi Hemitragus_hylocrius Moschus_chrysogaster Moschus_moschiferus Muntiacus_crinifrons Odocoileus_virginianus Ovis_aries Ovis_canadensis Ovis_nivicola Ovis_orientalis Rangifer_tarandus Saiga_tatarica
+5,I,ATC,323,3,3,3,0.015432099,8,7,M=1 V=2,ATT,Callithrix_geoffroyi Dicerorhinus_sumatrensis Lepus_americanus
+6,S,TCG,323,0,0,0,0.0,32,9,,TCA TCC TCT,
+7,P,CCG,323,0,0,0,0.0,28,17,,CCC,
+8,V,GTG,323,1,1,1,0.00617284,7,7,L=1,GTC,Lepus_americanus
+9,T,ACC,323,0,0,0,0.0,2,2,,ACG,
+10,K,AAG,323,0,0,0,0.0,0,0,,,
+11,A,GCG,323,0,0,0,0.0,31,19,,GCA GCC,
+12,I,ATC,323,28,19,6,0.105967078,0,0,L=1 V=27,,Cacajao_ayresi Cacajao_calvus Cacajao_hosomi Cacajao_melanocephalus Capra_aegagrus Capra_hircus Capra_ibex Capra_sibirica Chiropotes_israelita Cryptoprocta_ferox Glis_glis Hemitragus_hylocrius Hipposideros_galeritus Kogia_breviceps Lepus_americanus Megaderma_lyra Mungos_mungo Myotis_septentrionalis Myrmecophaga_tridactyla Ovis_aries Ovis_canadensis Ovis_nivicola Ovis_orientalis Physeter_catodon Rhizomys_pruinosus Saiga_tatarica Semnopithecus_priam Tamandua_tetradactyla
+13,L,CTG,323,0,0,0,0.0,23,22,,CTA CTC TTG,
+14,V,GTG,323,0,0,0,0.0,5,5,,GTA GTC,
+15,A,GCC,323,1,1,1,0.00308642,51,32,G=1,GCG GCT,Moschus_moschiferus
+16,L,CTC,323,0,0,0,0.0,82,55,,CTG CTT TTG,
+17,F,TTC,323,0,0,0,0.0,1,1,,TTT,
+18,I,ATC,323,1,1,1,0.00308642,7,3,S=1,ATT,Callithrix_geoffroyi
+19,F,TTC,323,1,1,1,0.00617284,15,7,L=1,TTT,Lepus_americanus
+20,A,GCC,323,0,0,0,0.0,11,10,,GCA GCG GCT,
+21,I,ATC,323,1,1,1,0.00617284,12,8,L=1,ATT,Lepus_americanus
+22,L,CTC,323,0,0,0,0.0,109,87,,CTG TTG,
+23,L,CTC,323,0,0,0,0.0,1,1,,CTG,
+24,I,ATC,323,0,0,0,0.0,5,5,,ATT,
+25,L,CTC,323,0,0,0,0.0,67,52,,CTG CTT TTG,
+26,Y,TAC,323,0,0,0,0.0,82,21,,TAT,
+27,V,GTG,323,0,0,0,0.0,3,3,,GTA GTC,
+28,I,ATC,323,0,0,0,0.0,21,18,,ATA ATT,
+29,L,CTC,323,0,0,0,0.0,91,29,,CTA CTG CTT TTG,
+30,W,TGG,323,0,0,0,0.0,0,0,,,
+31,Y,TAC,323,0,0,0,0.0,0,0,,,
+32,I,ATC,323,0,0,0,0.0,1,1,,ATT,
+33,C,TGC,323,0,0,0,0.0,1,1,,TGT,
+34,R,CGC,323,0,0,0,0.0,26,14,,CGA CGG,
+35,D,GAT,323,0,0,0,0.0,14,10,,GAC,
+36,V,GTG,323,1,1,1,0.00617284,8,6,A=1,GTA GTC,Lepus_americanus
+37,D,GAC,323,0,0,0,0.0,3,3,,GAT,
+38,C,TGT,323,0,0,0,0.0,300,150,,TGC,
+39,D,GAC,323,1,1,1,0.00617284,0,0,E=1,,Lepus_americanus
+40,H,CAC,323,0,0,0,0.0,87,25,,CAT,
+41,G,GGC,323,0,0,0,0.0,7,7,,GGG GGT,
+42,I,ATC,323,6,6,3,0.037037037,3,3,L=6,ATA ATT,Glis_glis Hipposideros_galeritus Lepus_americanus Megaderma_lyra Mungos_mungo Rhizomys_pruinosus

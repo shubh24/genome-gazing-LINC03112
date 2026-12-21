@@ -124,7 +124,7 @@
     "topic": "Evolution",
     "status": "supported",
     "question": "Does evolution preserve the amino acid sequence of A?",
-    "assessment": "DNA changes often preserve A. Two earlier PhyloCSF tables cover all 42 groups in the A frame. The new jawless fish matches also preserve positions 19 through 37. A shared sequence cannot establish release or a date of origin.",
+    "assessment": "In 249 of 323 other mammal species the DNA for positions 19–37 differs from the human sequence and specifies the same amino acids. Another 73 keep the DNA unchanged there. The comparison includes intact predictions. It cannot establish how often cells release the chain.",
     "test": "Check the same genomic location in additional lineages and account for common ancestry.",
     "weakens": "Frequent disruptions in high quality genomes would weaken the claim.",
     "alternative": "Shared ancestry and overlapping sequence constraints can inflate apparent agreement."
@@ -144,7 +144,7 @@
     "topic": "Protein",
     "status": "partial",
     "question": "Could part of A anchor it in a membrane?",
-    "assessment": "The middle of A strongly repels water in a sequence calculation. The three jawless fish predictions preserve part of this region. Human protein studies detected other small membrane proteins. They do not establish where A occurs or whether it crosses a membrane.",
+    "assessment": "Positions 11–29 strongly repel water in a sequence calculation. The mammal comparison gives no clear evidence of a more conserved side of the predicted helix. We have no direct measurement of its shape, location or membrane insertion.",
     "test": "Find direct evidence that the full product enters a membrane and identify which membrane.",
     "weakens": "A verified soluble product without membrane association would weaken this model.",
     "alternative": "Hydrophobic residues can also form other structures."
@@ -324,7 +324,7 @@
     "topic": "Protein",
     "status": "open",
     "question": "Does the tail of A bind zinc?",
-    "assessment": "The proposed cysteines 33 and 38 and histidine 40 match in all 38 earlier references. The jawless fish sequences differ at 38. This weakens a universal requirement. We have no measurement of zinc binding in humans.",
+    "assessment": "Positions 33, 38 and 40 match human A in the 38 earlier references and 323 additional mammal species. Many other positions also match. Jawless fish differ at 38. The data do not identify a zinc binding site.",
     "test": "Look for evidence that an identified form of A binds zinc at a specific site. Check competing explanations and comparison proteins.",
     "weakens": "Absence of binding in correctly folded A under relevant conditions with successful controls would weaken this proposal.",
     "alternative": "These positions could matter for folding, another interaction or a role during translation."
@@ -408,5 +408,35 @@
     "test": "Compare the frequency of matching a named protein in a reference panel defined before the search. Account for the abundance of the protein and the way the samples were prepared.",
     "weakens": "Frequent exact matches in the same comparison group weaken the claim that matching at least one known peptide is unusual.",
     "alternative": "Many short sequences have the same elemental composition. A formula match by itself gives no evidence of a shared biological function."
+  },
+  {
+    "id": "H042",
+    "topic": "Reading",
+    "status": "open",
+    "question": "Do zebrafish ribosomes read all 42 codons starting at A?",
+    "assessment": "Two signals cluster at the last codon of the chromosome 1 copy on day 5. Neither copy passed the test across all three parts of A. The data cannot distinguish the 42-amino-acid start from an earlier start.",
+    "test": "Use an independent late sample. Verify both the start of reading and the grouping of three letters at several positions across A. Check the earlier start 180 bases upstream.",
+    "weakens": "Repeated evidence of initiation only at an earlier start with clear coverage across that extension would weaken a separate 42-amino-acid product.",
+    "alternative": "An earlier start can give a longer chain with the same end. Position errors can split the signal at a stop."
+  },
+  {
+    "id": "H043",
+    "topic": "Evolution",
+    "status": "weakened",
+    "question": "Are positions 19–37 a uniquely conserved section of A?",
+    "assessment": "Most of the 323 mammal predictions keep all 19 amino acids. Five other windows of the same length have fewer differences after weighting each genus equally. Four other windows tie. The precise boundaries remain uncertain.",
+    "test": "Compare equivalent positions in additional lineages with verified copies. Test the same boundaries before inspecting the results.",
+    "weakens": "Other windows with similar or stronger conservation weaken the case for the exact boundaries.",
+    "alternative": "A broader region may have a similar constraint. The comparison with the jawless fish helped select these positions."
+  },
+  {
+    "id": "H044",
+    "topic": "Evolution",
+    "status": "open",
+    "question": "Does one side of the predicted membrane helix show greater conservation?",
+    "assessment": "Only five positions in the proposed helix differ in any species in this panel. About 41 percent of random orders of the same scores give a pattern at least as strong.",
+    "test": "Compare more independent changes in species with verified copies. Check the proposed helix against a measured structure if one becomes available.",
+    "weakens": "With enough independent substitutions and a verified helix, no concentration of changes on one side would weaken this prediction.",
+    "alternative": "Most of the helix may face similar constraints. With few changes we cannot identify a binding surface."
   }
 ]

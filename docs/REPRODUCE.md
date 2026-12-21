@@ -193,3 +193,7 @@ The [published protein tables](../research/aintact/METHODS.md) and [direct spect
 The earlier [brain fragment table](../research/afractions/proxi_scores.csv) has 29 distinct spectra for this form. The [motor neuron table](../research/aneuralfractions/scores.csv) has 73. Each table repeats spectra under two scoring rules. The repository check verifies the overlap counts using the original primary rule.
 
 The [brain selection](../research/aactin/METHODS.md) specifies how to obtain the recorded 82 spectra from the 299 scan entries. The [mixture test](../research/amixture/METHODS.md) uses those same 82. The [time comparison](../research/aretention/METHODS.md) requires the 299 scan entries only. The [motor neuron comparison](../research/amotoractin/README.md) uses the first 24 runs and a saved selection of 66 spectra. The timing of an interrupted transfer cannot reproduce a sample. Use the saved selections. The [reference comparison](../research/atwins/README.md) gives the source and release of the protein list. All six offline checks use only saved tables.
+
+## Fish reading and mammal conservation
+
+See the [two fish studies](../research/afishreading/METHODS.md), [48-hour conversion](../research/afishreading/g11.md) and [mammal comparison](../research/acoremap/METHODS.md). The main validator checks the saved outputs offline. To regenerate the day 5 diagram run `python3 research/afishreading/end_chart.py` from the repository root.

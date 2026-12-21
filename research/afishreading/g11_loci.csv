@@ -1,0 +1,9 @@
+record,chr,first,length,signal_positions,units,offsets_from_A
+rpf_48h_plus,chr1,33383885,129,1,1.0,110
+rpf_48h_plus,chr9,55649254,129,0,0.0,
+rpf_48h_minus,chr1,33383885,129,0,0.0,
+rpf_48h_minus,chr9,55649254,129,0,0.0,
+mrna_r0_48h_plus,chr1,33383885,129,7,7.0,1 45 84 104 118 119 126
+mrna_r0_48h_plus,chr9,55649254,129,4,5.0,82 116 127 128
+mrna_r0_48h_minus,chr1,33383885,129,0,0.0,
+mrna_r0_48h_minus,chr9,55649254,129,0,0.0,

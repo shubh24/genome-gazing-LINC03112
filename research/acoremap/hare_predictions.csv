@@ -1,0 +1,6 @@
+set,accession,left1,right1,strand,identical_aa,start_stop,changes
+controls,direct,21,146,+,33,1,3=A 5=V 8=L 12=L 19=L 21=L 36=A 39=E 42=L
+controls,reverse,24,149,-,33,1,3=A 5=V 8=L 12=L 19=L 21=L 36=A 39=E 42=L
+controls,other,24,149,-,42,1,
+reference,CM144497.1,14855,14980,-,33,1,3=A 5=V 8=L 12=L 19=L 21=L 36=A 39=E 42=L
+reference,JBUQDJ010000066.1,420302,420427,+,33,1,3=A 5=V 8=L 12=L 19=L 21=L 36=A 39=E 42=L

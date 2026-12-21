@@ -780,5 +780,51 @@
       "PMC2820399"
     ],
     "source": "research/amixture/PLAN.md"
+  },
+  {
+    "id": "fishfoot",
+    "name": "Zebrafish ribosome profiles from eight developmental stages",
+    "accessions": [
+      "GSE46512",
+      "GSM1131537",
+      "Zv9",
+      "danRer7"
+    ],
+    "source": "research/afishreading/METHODS.md"
+  },
+  {
+    "id": "fish48",
+    "name": "Bazzini and colleagues, zebrafish ribosome measurements and candidate table",
+    "accessions": [
+      "GSE53693",
+      "SRP034750",
+      "PMID:24705786",
+      "GRCz11",
+      "Giraldez v9"
+    ],
+    "source": "research/afishreading/g11.md"
+  },
+  {
+    "id": "fishinput",
+    "name": "Zebrafish RNA profile at 48 hours from Johnstone and colleagues",
+    "accessions": [
+      "SRR2982513",
+      "PMID:26896445",
+      "GRCz11",
+      "Giraldez v9"
+    ],
+    "source": "research/afishreading/g11.md"
+  },
+  {
+    "id": "snowhare",
+    "name": "Snowshoe hare assemblies and checks of the copies",
+    "accessions": [
+      "GCA_004026855.1",
+      "SAMN07678042",
+      "PVJM010122560.1",
+      "GCA_055471105.1",
+      "SAMN50926889"
+    ],
+    "source": "research/acoremap/HARE.md"
   }
 ]

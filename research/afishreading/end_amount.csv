@@ -1,0 +1,17 @@
+min_units,max_units,sites,filtering,region,genes,both,half
+15,58,any,individual,end,525,58,23
+15,58,any,individual,prior,506,3,0
+15,58,any,paired,end,275,30,10
+15,58,any,paired,prior,275,1,0
+15,58,1-10,individual,end,493,52,23
+15,58,1-10,individual,prior,470,3,0
+15,58,1-10,paired,end,240,26,10
+15,58,1-10,paired,prior,240,1,0
+22,36,any,individual,end,208,19,8
+22,36,any,individual,prior,190,2,0
+22,36,any,paired,end,45,2,0
+22,36,any,paired,prior,45,1,0
+22,36,1-10,individual,end,206,19,8
+22,36,1-10,individual,prior,187,2,0
+22,36,1-10,paired,end,42,2,0
+22,36,1-10,paired,prior,42,1,0

@@ -9,7 +9,7 @@ Records under one heading can use the same people, samples or reference structur
 
 GCF_048934315.1 · GCF_040869285.1 · NC_133684.1 · NC_133727.1 · NC_090433.1 · XR_012942191.1
 
-[E105](../experiments/E105.md)
+[E105](../experiments/E105.md) · [E117](../experiments/E117.md)
 
 ## atlas
 
@@ -179,13 +179,37 @@ GSE106589 · SRP124299
 
 [E081](../experiments/E081.md)
 
+## fish48
+
+**[Bazzini and colleagues, zebrafish ribosome measurements and candidate table](../research/afishreading/g11.md)**
+
+GSE53693 · SRP034750 · PMID:24705786 · GRCz11 · Giraldez v9
+
+[E116](../experiments/E116.md)
+
+## fishfoot
+
+**[Zebrafish ribosome profiles from eight developmental stages](../research/afishreading/METHODS.md)**
+
+GSE46512 · GSM1131537 · Zv9 · danRer7
+
+[E116](../experiments/E116.md)
+
+## fishinput
+
+**[Zebrafish RNA profile at 48 hours from Johnstone and colleagues](../research/afishreading/g11.md)**
+
+SRR2982513 · PMID:26896445 · GRCz11 · Giraldez v9
+
+[E116](../experiments/E116.md)
+
 ## fishrna
 
 **[Zebrafish developmental and brain RNA in DANIO-CODE](../research/animalstarts/METHODS.md)**
 
 GRCz11 · PRJEB12982 · GSE61108 · GSE62221 · GSE66362 · SRP044781
 
-[E069](../experiments/E069.md)
+[E069](../experiments/E069.md) · [E116](../experiments/E116.md)
 
 ## fishstarts
 
@@ -217,7 +241,7 @@ TOPMed · 1000-Genomes-Phase-3 · 1000-Genomes-high-coverage
 
 GCF_028858775.2 · GCF_029289425.2 · GCF_029281585.2 · GCF_028885625.2 · GCF_028885655.2 · GCF_028878055.3 · GCF_006542625.1 · GCF_009828535.3 · GCA_021498465.1 · GCA_023748175.1 · GCA_023783065.1 · GCF_049350105.2 · GCF_037993035.2 · GCF_043159975.1 · GCF_047675955.1 · GCF_000955945.1 · GCF_008728515.1 · GCF_040869185.1 · GCF_009764315.1 · GCF_007565055.1 · GCF_002776525.5 · GCF_048565385.1 · GCF_030222135.1 · GCF_001604975.1 · GCF_009761245.1 · GCF_049354715.1 · GCF_008122165.1 · GCF_002880775.1 · GCF_013052645.1 · GCF_002880755.1 · GCF_000956065.1 · GCF_003339765.1 · GCF_000409795.2
 
-[E074](../experiments/E074.md)
+[E074](../experiments/E074.md) · [E117](../experiments/E117.md)
 
 ## gencode21
 
@@ -321,7 +345,7 @@ gnomAD-v4.1-SV
 
 UCSC-hg38-cactus447way · UCSC-hg38-multiz470way · PVIV010017968.1 · PVHT021183672.1 · CACVBW010002133.1 · BMBI01003580.1 · susScr11
 
-[E073](../experiments/E073.md) · [E074](../experiments/E074.md) · [E078](../experiments/E078.md) · [E079](../experiments/E079.md) · [E097](../experiments/E097.md) · [E104](../experiments/E104.md)
+[E073](../experiments/E073.md) · [E074](../experiments/E074.md) · [E078](../experiments/E078.md) · [E079](../experiments/E079.md) · [E097](../experiments/E097.md) · [E104](../experiments/E104.md) · [E117](../experiments/E117.md)
 
 ## mammalref
 
@@ -329,7 +353,7 @@ UCSC-hg38-cactus447way · UCSC-hg38-multiz470way · PVIV010017968.1 · PVHT02118
 
 ARS-UCD2.0 · EquCab3.0 · F.catus_Fca126_mat1.0 · ARS-UI_Ramb_v3.0 · ARS1 · MusPutFur1.0 · ROS_Cfam_1.0 · ASM200744v2
 
-[E075](../experiments/E075.md)
+[E075](../experiments/E075.md) · [E117](../experiments/E117.md)
 
 ## met
 
@@ -361,7 +385,7 @@ PXD041543 · 10.1007/s00401-023-02611-y
 
 GSE96107 · OZ077248.1
 
-[E021](../experiments/E021.md) · [E067](../experiments/E067.md) · [E071](../experiments/E071.md) · [E075](../experiments/E075.md)
+[E021](../experiments/E021.md) · [E067](../experiments/E067.md) · [E071](../experiments/E071.md) · [E075](../experiments/E075.md) · [E117](../experiments/E117.md)
 
 ## mousechange
 
@@ -513,7 +537,7 @@ GSE212990 · GSE191168
 
 NC_137366.1 · NW_024704745.1 · NC_140996.1
 
-[E099](../experiments/E099.md) · [E105](../experiments/E105.md)
+[E099](../experiments/E099.md) · [E105](../experiments/E105.md) · [E117](../experiments/E117.md)
 
 ## ref
 
@@ -521,7 +545,7 @@ NC_137366.1 · NW_024704745.1 · NC_140996.1
 
 GRCh38 · UCSC-multiz100way · phyloP · Ensembl-EPO · MANE-1.5 · UCSC-refGene · rn7 · danRer11
 
-[E001](../experiments/E001.md) · [E002](../experiments/E002.md) · [E003](../experiments/E003.md) · [E004](../experiments/E004.md) · [E005](../experiments/E005.md) · [E012](../experiments/E012.md) · [E039](../experiments/E039.md) · [E058](../experiments/E058.md) · [E059](../experiments/E059.md) · [E060](../experiments/E060.md) · [E061](../experiments/E061.md) · [E062](../experiments/E062.md) · [E063](../experiments/E063.md) · [E064](../experiments/E064.md) · [E067](../experiments/E067.md) · [E068](../experiments/E068.md) · [E069](../experiments/E069.md) · [E070](../experiments/E070.md) · [E072](../experiments/E072.md) · [E073](../experiments/E073.md) · [E074](../experiments/E074.md) · [E075](../experiments/E075.md) · [E076](../experiments/E076.md) · [E078](../experiments/E078.md) · [E079](../experiments/E079.md) · [E080](../experiments/E080.md) · [E081](../experiments/E081.md) · [E082](../experiments/E082.md) · [E083](../experiments/E083.md) · [E084](../experiments/E084.md) · [E085](../experiments/E085.md) · [E086](../experiments/E086.md) · [E087](../experiments/E087.md) · [E088](../experiments/E088.md) · [E089](../experiments/E089.md) · [E090](../experiments/E090.md) · [E091](../experiments/E091.md) · [E093](../experiments/E093.md) · [E094](../experiments/E094.md) · [E095](../experiments/E095.md) · [E097](../experiments/E097.md) · [E098](../experiments/E098.md) · [E099](../experiments/E099.md) · [E100](../experiments/E100.md) · [E101](../experiments/E101.md) · [E102](../experiments/E102.md) · [E103](../experiments/E103.md) · [E104](../experiments/E104.md) · [E105](../experiments/E105.md) · [E106](../experiments/E106.md) · [E107](../experiments/E107.md) · [E109](../experiments/E109.md) · [E110](../experiments/E110.md) · [E111](../experiments/E111.md) · [E112](../experiments/E112.md) · [E113](../experiments/E113.md) · [E114](../experiments/E114.md) · [E115](../experiments/E115.md)
+[E001](../experiments/E001.md) · [E002](../experiments/E002.md) · [E003](../experiments/E003.md) · [E004](../experiments/E004.md) · [E005](../experiments/E005.md) · [E012](../experiments/E012.md) · [E039](../experiments/E039.md) · [E058](../experiments/E058.md) · [E059](../experiments/E059.md) · [E060](../experiments/E060.md) · [E061](../experiments/E061.md) · [E062](../experiments/E062.md) · [E063](../experiments/E063.md) · [E064](../experiments/E064.md) · [E067](../experiments/E067.md) · [E068](../experiments/E068.md) · [E069](../experiments/E069.md) · [E070](../experiments/E070.md) · [E072](../experiments/E072.md) · [E073](../experiments/E073.md) · [E074](../experiments/E074.md) · [E075](../experiments/E075.md) · [E076](../experiments/E076.md) · [E078](../experiments/E078.md) · [E079](../experiments/E079.md) · [E080](../experiments/E080.md) · [E081](../experiments/E081.md) · [E082](../experiments/E082.md) · [E083](../experiments/E083.md) · [E084](../experiments/E084.md) · [E085](../experiments/E085.md) · [E086](../experiments/E086.md) · [E087](../experiments/E087.md) · [E088](../experiments/E088.md) · [E089](../experiments/E089.md) · [E090](../experiments/E090.md) · [E091](../experiments/E091.md) · [E093](../experiments/E093.md) · [E094](../experiments/E094.md) · [E095](../experiments/E095.md) · [E097](../experiments/E097.md) · [E098](../experiments/E098.md) · [E099](../experiments/E099.md) · [E100](../experiments/E100.md) · [E101](../experiments/E101.md) · [E102](../experiments/E102.md) · [E103](../experiments/E103.md) · [E104](../experiments/E104.md) · [E105](../experiments/E105.md) · [E106](../experiments/E106.md) · [E107](../experiments/E107.md) · [E109](../experiments/E109.md) · [E110](../experiments/E110.md) · [E111](../experiments/E111.md) · [E112](../experiments/E112.md) · [E113](../experiments/E113.md) · [E114](../experiments/E114.md) · [E115](../experiments/E115.md) · [E116](../experiments/E116.md) · [E117](../experiments/E117.md)
 
 ## relome
 
@@ -554,6 +578,14 @@ PMC1084265 · PMID:11265756
 4H1W · 3W5A
 
 [E048](../experiments/E048.md) · [E049](../experiments/E049.md) · [E050](../experiments/E050.md) · [E051](../experiments/E051.md) · [E052](../experiments/E052.md) · [E053](../experiments/E053.md)
+
+## snowhare
+
+**[Snowshoe hare assemblies and checks of the copies](../research/acoremap/HARE.md)**
+
+GCA_004026855.1 · SAMN07678042 · PVJM010122560.1 · GCA_055471105.1 · SAMN50926889
+
+[E117](../experiments/E117.md)
 
 ## startmodels
 

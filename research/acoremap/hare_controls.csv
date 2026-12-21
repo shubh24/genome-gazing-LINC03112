@@ -1,0 +1,6 @@
+control,start,strand,differences_2019,differences_human
+direct,21,+,0,24
+reverse,21,-,0,24
+seven,21,+,7,30
+other,21,-,24,0
+empty,,,,

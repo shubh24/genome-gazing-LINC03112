@@ -16,3 +16,7 @@
 12. **Separate a mass match from a sequence assignment.** Two pieces can have the same number of atoms of each element. Their intact masses cannot distinguish them. A sequence assignment can identify the dominant piece and still miss a weaker second signal. [Actin comparison](../experiments/E110.md) · [Weak mixture controls](../experiments/E112.md)
 
 These analyses have no independent peer review. They do not establish a diagnosis or a treatment.
+
+## Fish and mammal comparisons
+
+Signals in the same [fish track](../experiments/E116.md) can come from repeated fragments. The analysis of the last two positions followed inspection of the peaks. The 48-hour profile uses different samples and processing. The [mammal panel](../experiments/E117.md) includes only intact predictions in the alignments. The direct mouse and rat sequences illustrate omissions. The species share ancestors. Neither conservation nor a helical model establishes the presence of a protein.

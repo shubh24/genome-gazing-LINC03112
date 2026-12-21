@@ -1,0 +1,3 @@
+# E116 · Additional 48-hour comparison
+
+The day 5 data are sparse. We know the chromosome 1 model in the older table may omit the start. Before checking this second track, we selected the 48-hour forward and reverse ribosome profiles from the Giraldez lab. We will verify provenance against the publication table, genome order and orientation before interpretation. We will check both A copies and use the same calibration and minimum counts as in the earlier plan. A separate 48-hour RNA track can give context for low coverage. It comes from a different experiment. A missing signal cannot exclude translation in a cell type.

@@ -1,0 +1,15 @@
+panel,weight,start,end,angle,variable_sites_or_control_values,changed_genera,status,amplitude,trials,at_least,fraction
+primary,genus,11,29,100,5,21,enough_for_screen,0.536825633,25000,10309,0.412383505
+primary,genus,19,29,100,2,1,sparse,0.096810235,25000,23632,0.945282189
+primary,genus,11,33,100,5,21,enough_for_screen,0.51161121,25000,13390,0.535618575
+primary,genus,11,29,95,5,21,enough_for_screen,0.521473049,25000,14644,0.585776569
+primary,genus,11,29,105,5,21,enough_for_screen,0.531394979,25000,11218,0.44874205
+primary,species,11,29,100,5,21,enough_for_screen,0.536468976,25000,9850,0.394024239
+primary,group,11,29,100,5,21,enough_for_screen,0.535410906,25000,9993,0.39974401
+strict,genus,11,29,100,5,21,enough_for_screen,0.530344514,25000,12051,0.482060718
+nonprimates,genus,11,29,100,4,17,enough_for_screen,0.540834425,25000,8751,0.350065997
+without_hare,genus,11,29,100,3,20,sparse,0.534737854,25000,9859,0.394384225
+cactus447,genus,11,29,100,2,4,sparse,0.379613453,25000,16367,0.654693812
+multiz470,genus,11,29,100,5,18,enough_for_screen,0.546387726,25000,6859,0.274389024
+constant,none,11,29,100,1,,control,0.0,0,0,
+one_side,none,11,29,100,2,,control,0.657870218,25000,0,3.9998e-05

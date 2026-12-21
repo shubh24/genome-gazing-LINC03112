@@ -165,3 +165,8 @@ The proposed searches of PXD035950 and PXD027456 now have results. The following
 - [E115](../experiments/E115.md) reused the E085 human reference. Of 668 comparable starts after the two chemical changes, 507 had an exact formula match to a piece of another protein. This is a comparison to any piece. It cannot give the chance of observing the specific actin fragment.
 
 We stopped further downloads and put the [actin search](../hypotheses/H040.md) on hold. Both fragment subsets depend on retrieval order. We kept the incomplete counts and control failures. Neither establishes that A is absent. The priorities remain evidence for a complete chain and a separate region of A.
+
+## 20 December 2026 · Ribosomes in fish and patterns across mammals
+
+- [E116](../experiments/E116.md) tested both zebrafish copies. In one day 5 sample, two signals at the last codon held 17 of 29 units on chromosome 1. We checked this pattern after seeing it. The planned rule failed for both copies. The day 5 control grouping fell below 50%. An earlier start can lead to the same stop. The 48-hour profile passed calibration but had only one position in A. The candidate table and the profile reuse the 48-hour study.
+- [E117](../experiments/E117.md) reused the E073 alignments. We left out the species used to choose the interval. Across 323 species, 322 matched all 19 amino acids. The [second hare genome](../research/acoremap/HARE.md) repeated the exceptional sequence. Adding missing rodent references changed the count to 323 of 325. Other windows were at least as conserved. We found no clear preference for one side of the proposed helix.

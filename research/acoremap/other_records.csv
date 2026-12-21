@@ -1,0 +1,87 @@
+source,species_or_tag,reference,in_primary,chosen_E073,same_peptide_as_E073,same_as_human_42,changes_from_human,core_changes,E073_reasons
+E067,Danio_rerio,danRer11/chr1,0,,,42,,,
+E067,Danio_rerio,danRer11/chr9,0,,,41,12=V,,
+E067,Rattus_norvegicus,rn7/chr20,0,,,36,3=P 5=V 12=L 18=V 36=A 42=L,V36A,no_A_anchor_block
+E067,Gallus_gallus,galGal6/chr1,0,,,42,,,
+E067,Mus_musculus,OZ077248.1/chr7,0,,,39,5=V 12=L 42=L,,no_A_anchor_block
+E074,Pan_troglodytes,GCF_028858775.2/X,0,Pan_troglodytes,1,42,,,usable_A
+E074,Pan_paniscus,GCF_029289425.2/X,1,panPan3,1,42,,,A_unknown_bases usable_A
+E074,Gorilla_gorilla,GCF_029281585.2/X,1,Gorilla_gorilla,1,42,,,A_unknown_bases usable_A
+E074,Pongo_pygmaeus,GCF_028885625.2/X,1,Pongo_pygmaeus,1,42,,,usable_A
+E074,Pongo_abelii,GCF_028885655.2/X,0,Pongo_abelii,1,42,,,usable_A
+E074,Symphalangus_syndactylus,GCF_028878055.3/X,1,Symphalangus_syndactylus,1,42,,,usable_A
+E074,Nomascus_leucogenys,GCF_006542625.1/X,0,nomLeu3,1,42,,,usable_A
+E074,Hylobates_pileatus,GCA_021498465.1/LG06,1,Hylobates_pileatus_a,1,42,,,usable_A
+E074,Hoolock_leuconedys,GCA_023748175.1/ctg302,1,Hoolock_leuconedys,1,42,,,usable_A
+E074,Nomascus_siki,GCA_023783065.1/tarseq286,1,Nomascus_siki_a,1,42,,,usable_A
+E074,Macaca_mulatta,GCF_049350105.2/X,1,Macaca_mulatta,1,42,,,no_A_anchor_block usable_A
+E074,Macaca_fascicularis,GCF_037993035.2/X,0,Macaca_fascicularis,1,42,,,A_context_incomplete usable_A
+E074,Cercocebus_atys,GCF_000955945.1/Scaffold4,1,Cercocebus_atys,1,42,,,usable_A
+E074,Cebus_imitator,GCF_001604975.1/Scaffold708,1,cebus_imitator,1,42,,,usable_A
+E074,Callithrix_jacchus,GCF_049354715.1/X,1,Callithrix_jacchus,1,42,,,usable_A usable_A_uncalled_aligned_B
+E074,Pan_troglodytes,GCF_028858775.2/Y,0,Pan_troglodytes,1,42,,,usable_A
+E074,Pan_paniscus,GCF_029289425.2/Y,1,panPan3,1,42,,,A_unknown_bases usable_A
+E074,Pongo_pygmaeus,GCF_028885625.2/Y,1,Pongo_pygmaeus,1,42,,,usable_A
+E074,Pongo_abelii,GCF_028885655.2/Y,0,Pongo_abelii,1,42,,,usable_A
+E074,Gorilla_gorilla,GCF_008122165.1/X,1,Gorilla_gorilla,1,42,,,A_unknown_bases usable_A
+E074,Pan_troglodytes,GCF_002880755.1/X,0,Pan_troglodytes,1,42,,,usable_A
+E074,Macaca_nemestrina,GCF_000956065.1/Scaffold7,1,Macaca_nemestrina,1,42,,,usable_A
+E074,Macaca_mulatta,GCF_003339765.1/X,1,Macaca_mulatta,1,42,,,no_A_anchor_block usable_A
+E074,Chlorocebus_sabaeus,GCF_000409795.2/X,0,Chlorocebus_sabaeus,1,42,,,usable_A
+E075,Heterocephalus_glaber,hetGla2,0,,,41,42=L,,A_context_incomplete no_A_anchor_block
+E075,Canis_lupus,canFam3,0,canFam3,1,40,34=L 35=Y,R34L D35Y,no_A_anchor_block usable_A
+E075,Monodelphis_domestica,monDom5,0,,,42,,,A_context_incomplete
+E075,Sarcophilus_harrisii,sarHar1,0,,,42,,,A_context_incomplete
+E075,Macropus_eugenii,macEug2,0,,,42,,,A_context_incomplete no_A_anchor_block
+E075,Ornithorhynchus_anatinus,ornAna1,0,HLornAna3,1,42,,,A_context_incomplete usable_A
+E075,Rattus_norvegicus,rn7,0,,,36,3=P 5=V 12=L 18=V 36=A 42=L,V36A,no_A_anchor_block
+E075,Mus_musculus,OZ077248.1,0,,,39,5=V 12=L 42=L,,no_A_anchor_block
+E075,Bos_taurus,ARS-UCD2.0,1,bosTau9,1,42,,,no_A_anchor_block usable_A
+E075,Equus_caballus,EquCab3.0,1,equCab3,1,42,,,no_A_anchor_block usable_A
+E075,Felis_catus,F.catus_Fca126_mat1.0,0,,,42,,,A_length_change no_A_anchor_block
+E075,Ovis_aries,ARS-UI_Ramb_v3.0,1,HLoviAri5,1,40,4=I 12=V,,no_A_anchor_block usable_A
+E075,Canis_lupus,ROS_Cfam_1.0,0,canFam3,0,42,,,no_A_anchor_block usable_A
+E098,allMis1,allMis1,0,,,42,,,
+E098,amaVit1,amaVit1,0,,,42,,,
+E098,anoCar2,anoCar2,0,,,42,,,
+E098,apaSpi1,apaSpi1,0,,,42,,,
+E098,astMex1,astMex1,0,,,41,12=V,,
+E098,Canis_lupus,canFam3,0,canFam3,1,40,34=L 35=Y,R34L D35Y,no_A_anchor_block usable_A
+E098,cheMyd1,cheMyd1,0,,,42,,,
+E098,Chlorocebus_sabaeus,chlSab2,0,Chlorocebus_sabaeus,1,42,,,usable_A
+E098,Chrysochloris_asiatica,chrAsi1,0,,,42,,,A_context_incomplete A_length_change no_A_anchor_block
+E098,chrPic2,chrPic2,0,,,42,,,
+E098,danRer10,danRer10,0,,,41,12=V,,
+E098,fr3,fr3,0,,,42,,,
+E098,gadMor1,gadMor1,0,,,41,4=F,,
+E098,gasAcu1,gasAcu1,0,,,42,,,
+E098,hapBur1,hapBur1,0,,,42,,,
+E098,Heterocephalus_glaber,hetGla2,0,,,41,42=L,,A_context_incomplete no_A_anchor_block
+E098,latCha1,latCha1,0,,,42,,,
+E098,Macropus_eugenii,macEug2,0,,,42,,,A_context_incomplete no_A_anchor_block
+E098,Macaca_fascicularis,macFas5,0,Macaca_fascicularis,1,42,,,A_context_incomplete usable_A
+E098,mayZeb1,mayZeb1,0,,,41,4=F,,
+E098,melUnd1,melUnd1,0,,,42,,,
+E098,Monodelphis_domestica,monDom5,0,,,42,,,A_context_incomplete
+E098,neoBri1,neoBri1,0,,,42,,,
+E098,Nomascus_leucogenys,nomLeu3,0,nomLeu3,1,42,,,usable_A
+E098,Odobenus_rosmarus,odoRosDiv1,0,odoRosDiv1,1,42,,,no_A_anchor_block usable_A
+E098,Orcinus_orca,orcOrc1,0,orcOrc1,1,42,,,no_A_anchor_block usable_A
+E098,oreNil2,oreNil2,0,,,41,4=F,,
+E098,Ornithorhynchus_anatinus,ornAna1,0,HLornAna3,1,42,,,A_context_incomplete usable_A
+E098,oryLat2,oryLat2,0,,,42,,,
+E098,Otolemur_garnettii,otoGar3,0,otoGar3,1,42,,,no_A_anchor_block uncertain_coordinates usable_A_uncalled_aligned_B
+E098,Pan_troglodytes,panTro4,0,Pan_troglodytes,1,42,,,usable_A
+E098,pelSin1,pelSin1,0,,,42,,,
+E098,Pongo_abelii,ponAbe2,0,Pongo_abelii,1,42,,,usable_A
+E098,pseHum1,pseHum1,0,,,42,,,
+E098,punNye1,punNye1,0,,,41,4=F,,
+E098,Sarcophilus_harrisii,sarHar1,0,,,42,,,A_context_incomplete
+E098,takFla1,takFla1,0,,,42,,,
+E098,xipMac1,xipMac1,0,,,42,,,
+E099,Raja_brachyura,NC_137366.1,0,,,42,,,
+E099,Callorhinchus_milii,NW_024704745.1,0,,,41,5=V,,
+E099,Somniosus_microcephalus,NC_140996.1,0,,,41,8=I,,
+E105,lamp,NC_133684.1,0,,,34,2=H 4=F 5=L 9=S 15=G 18=L 38=Y 40=Q,,
+E105,lamp,NC_133727.1,0,,,34,1=H 3=T 5=A 8=F 18=L 38=Y 40=P 42=L,,
+E105,hag,NC_090433.1,0,,,35,3=T 5=L 8=F 9=N 18=L 38=Y 42=L,,

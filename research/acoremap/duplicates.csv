@@ -1,0 +1,50 @@
+species,assemblies,distinct_dna,distinct_peptides,assemblies_in_panel
+Allenopithecus_nigroviridis,2,1,1,cactus447/Allenopithecus_nigroviridis multiz470/HLallNig1
+Alouatta_palliata,2,1,1,cactus447/Alouatta_palliata multiz470/HLaloPal1
+Aotus_nancymaae,2,1,1,cactus447/Aotus_nancymaae multiz470/aotNan1
+Artibeus_jamaicensis,2,2,1,multiz470/HLartJam1 multiz470/HLartJam2
+Ateles_geoffroyi,3,1,1,cactus447/Ateles_geoffroyi_a cactus447/Ateles_geoffroyi_b multiz470/HLateGeo1
+Callithrix_jacchus,2,2,2,cactus447/Callithrix_jacchus multiz470/HLcalJac4
+Canis_lupus,4,2,2,multiz100/canFam3 multiz470/HLcanLupDin1 multiz470/canFam4 multiz470/canFam5
+Cebuella_pygmaea,2,1,1,cactus447/Cebuella_pygmaea multiz470/HLcalPym1
+Cebus_albifrons,2,1,1,cactus447/Cebus_albifrons multiz470/HLcebAlb1
+Cebus_imitator,2,1,1,EPO/cebus_imitator multiz470/cebCap1
+Cercocebus_atys,3,1,1,EPO/cercocebus_atys cactus447/Cercocebus_atys multiz470/cerAty1
+Cercopithecus_mona,2,1,1,cactus447/Cercopithecus_mona multiz470/HLcerMon1
+Cercopithecus_neglectus,2,1,1,cactus447/Cercopithecus_neglectus multiz470/HLcerNeg1
+Chlorocebus_sabaeus,3,1,1,cactus447/Chlorocebus_sabaeus multiz100/chlSab2 multiz470/chlSab2
+Choloepus_didactylus,2,1,1,multiz470/HLchoDid1 multiz470/HLchoDid2
+Erythrocebus_patas,2,2,1,cactus447/Erythrocebus_patas multiz470/HLeryPat1
+Eulemur_flavifrons,2,1,1,multiz470/HLeulFla1 multiz470/eulFla1
+Gorilla_gorilla,2,1,1,cactus447/Gorilla_gorilla multiz470/gorGor6
+Homo_sapiens,4,1,1,EPO/homo_sapiens cactus447/hg38 multiz100/hg38 multiz470/hg38
+Hylobates_pileatus,2,1,1,cactus447/Hylobates_pileatus_a cactus447/Hylobates_pileatus_b
+Macaca_fascicularis,2,1,1,cactus447/Macaca_fascicularis multiz470/HLmacFas6
+Macaca_fuscata,2,1,1,cactus447/Macaca_fuscata multiz470/HLmacFus1
+Macaca_mulatta,2,1,1,cactus447/Macaca_mulatta multiz470/rheMac10
+Macaca_nemestrina,3,1,1,EPO/macaca_nemestrina cactus447/Macaca_nemestrina multiz470/macNem1
+Mandrillus_sphinx,2,1,1,cactus447/Mandrillus_sphinx multiz470/HLmanSph1
+Manis_tricuspis,2,1,1,multiz470/HLmanTri1 multiz470/HLphaTri2
+Marmota_monax,2,1,1,multiz470/HLmarMon1 multiz470/HLmarMon2
+Microcebus_murinus,2,1,1,EPO/microcebus_murinus multiz470/micMur3
+Nomascus_leucogenys,2,1,1,multiz100/nomLeu3 multiz470/HLnomLeu4
+Nomascus_siki,2,1,1,cactus447/Nomascus_siki_a cactus447/Nomascus_siki_b
+Odobenus_rosmarus,3,1,1,multiz100/odoRosDiv1 multiz470/HLodoRos1 multiz470/odoRosDiv1
+Orcinus_orca,2,1,1,multiz100/orcOrc1 multiz470/orcOrc1
+Otolemur_garnettii,2,1,1,multiz100/otoGar3 multiz470/otoGar3
+Pan_troglodytes,3,1,1,cactus447/Pan_troglodytes multiz100/panTro4 multiz470/panTro6
+Panthera_onca,2,1,1,multiz470/HLpanOnc1 multiz470/HLpanOnc2
+Papio_anubis,2,1,1,cactus447/Papio_anubis multiz470/HLpapAnu5
+Phocoena_phocoena,2,1,1,multiz470/HLphoPho1 multiz470/HLphoPho2
+Piliocolobus_tephrosceles,2,1,1,cactus447/Piliocolobus_tephrosceles multiz470/HLpilTep2
+Pongo_abelii,3,1,1,cactus447/Pongo_abelii multiz100/ponAbe2 multiz470/ponAbe3
+Pteronura_brasiliensis,2,1,1,multiz470/HLpteBra1 multiz470/HLpteBra2
+Pygathrix_nigripes,2,1,1,cactus447/Pygathrix_nigripes_a cactus447/Pygathrix_nigripes_b
+Rhinopithecus_roxellana,3,1,1,EPO/rhinopithecus_roxellana cactus447/Rhinopithecus_roxellana multiz470/HLrhiRox2
+Saguinus_imperator,2,1,1,cactus447/Saguinus_imperator multiz470/HLsagImp1
+Saimiri_boliviensis,2,1,1,cactus447/Saimiri_boliviensis multiz470/HLsaiBol1
+Semnopithecus_entellus,2,2,1,cactus447/Semnopithecus_entellus multiz470/HLsemEnt1
+Tapirus_indicus,2,1,1,multiz470/HLtapInd1 multiz470/HLtapInd2
+Theropithecus_gelada,2,1,1,cactus447/Theropithecus_gelada multiz470/HLtheGel1
+Trachypithecus_francoisi,2,1,1,cactus447/Trachypithecus_francoisi multiz470/HLtraFra1
+Urocitellus_parryii,2,1,1,EPO/urocitellus_parryii multiz470/HLuroPar1

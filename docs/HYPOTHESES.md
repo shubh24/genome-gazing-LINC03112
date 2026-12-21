@@ -132,3 +132,9 @@ The [cultured neuron search](../experiments/E103.md) found no intact A. The [two
 [H041](../hypotheses/H041.md) asks whether a formula match to any other peptide is unusual. That prediction weakened. In [E115](../experiments/E115.md), 507 of 668 comparable modified starting pieces had such a match. A separate question would concern the frequency of observing the particular actin fragment in the same tissue. Counts from the reference proteins cannot answer that question.
 
 The [brain comparison](../experiments/E111.md) and [motor neuron comparison](../experiments/E113.md) found no fragment pattern in favor of A. The [mixture test](../experiments/E112.md) missed weak controls. The [timing group](../experiments/E114.md) also included known actin assignments. We put the search on hold after partial retrieval. H040 remains open because we cannot exclude a weak second signal.
+
+## Reading in fish and conservation across mammals, 20 December 2026
+
+- [H042](../hypotheses/H042.md) remains open. Neither copy passed the [zebrafish test](../experiments/E116.md). The signal at the last codon could occur with either of two starts.
+- [H043](../hypotheses/H043.md) addresses the proposed boundaries of positions 19–37. The evidence supports a broad area of conservation. The claim that this particular window stands out weakened after comparison with all equal-length windows.
+- [H044](../hypotheses/H044.md) concerns one side of a predicted helix. The [mammal comparison](../experiments/E117.md) lacks enough changes to locate a binding surface. All 323 main predictions match three possible zinc sites. Many other amino acids also stayed the same.

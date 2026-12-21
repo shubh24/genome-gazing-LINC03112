@@ -235,3 +235,8 @@ assert Counter(r['role'] for r in old_motor)=={'unassigned':71,'alternate':2}
 assert len({r['index'] for r in old_brain})==29
 assert len({r['index'] for r in old_motor})==73
 print('Original brain and motor neuron subsets for the modified A start agree')
+
+# E116 and E117 use different samples and tests.
+for module in ('afishreading','acoremap'):
+    subprocess.run([sys.executable,'check.py'],cwd=root/'research'/module,check=True)
+subprocess.run([sys.executable,'end_chart.py','--check'],cwd=root/'research/afishreading',check=True)

@@ -1,0 +1,3 @@
+chrom,strand,danRer11_first,danRer11_last,danRer7_first,danRer7_last,chain,aligned_bp,differences
+chr1,+,33383885,33384013,33049137,33049265,3,623,0
+chr9,+,55649254,55649382,57867170,57867298,4,623,0

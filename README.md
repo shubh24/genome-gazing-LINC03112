@@ -21,7 +21,17 @@ An [earlier search of 2,059,870 human brain spectra](experiments/E091.md) also f
 | Could a ribosome read past the stop signal? | [Three RNA models](experiments/E104.md) could specify 133 amino acids if this happens. The ribosome data do not establish it. |
 | Could A affect calcium pumps? | RNA for [three pump genes](experiments/E108.md) rose with RNA over A in all 12 donors. Many other genes showed the same change. This cannot identify a partner. A [simulation control](experiments/E051.md) failed to recover a known interaction. |
 
+## Do fish ribosomes read A?
+
+In [one day 5 zebrafish sample](research/afishreading/README.md), two positions in the last group of three letters carried **17 of 29 signal units** on chromosome 1. The pattern resembles signals at the ends of known genes. We chose this comparison after seeing the signals. Neither copy passed our planned test for reading the whole sequence.
+
+An earlier start could give **102 amino acids with the same last 42**. Both predictions have the same stop. We cannot tell which start the cell used. At 48 hours, [a separate study](research/afishreading/g11.md) showed signal at only one position. The samples contain whole animals.
+
+[![The 42- and 102-amino-acid predictions share the same stop.](research/afishreading/end_signal.svg)](experiments/E116.md)
+
 ## Which parts of A have stayed the same?
+
+In [322 of 323 mammal species](research/acoremap/README.md), the predicted amino acids at positions 19–37 match human A. The DNA differed in 249 of these matches. Adding [mouse and rat](research/acoremap/RODENTS.md) gives 323 matches in 325 species. Several nearby sections are at least as well preserved. There is no clear preference for one side of the predicted membrane helix.
 
 The [blonde ray](experiments/E099.md) matches all 42 predicted human amino acids. Two sharks each match 41. [Pond](experiments/E097.md) proposed a role for cysteines 33 and 38 and histidine 40. All [38 earlier references](experiments/E098.md) matched these positions.
 

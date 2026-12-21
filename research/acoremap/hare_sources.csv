@@ -1,0 +1,5 @@
+file,bytes,sha256,md5_NCBI,source
+assembly_report.txt,28738,def18a33cf6c4d7aca36b460a7dfdcb307c4c89e8de06a80358b6f752229b4fd,,https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/055/471/105/GCA_055471105.1_ASM5547110v1/GCA_055471105.1_ASM5547110v1_assembly_report.txt
+hare.fna.gz,844722174,b9e8ae8c84e357a3e8b87b4823756a73050fd64959054d32fb78142b8ec98b95,a0d7ab3f98f73f3ec11c0dc734792f86,https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/055/471/105/GCA_055471105.1_ASM5547110v1/GCA_055471105.1_ASM5547110v1_genomic.fna.gz
+old.fa,4634,0942c43853242734d4085c46a144f34015f11b7b906b0188a104c56eb9c4069d,,https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=PVJM010122560.1&rettype=fasta&retmode=text
+harelist.json,9428,e98bf4d620b0f042c34fca06bd9a249ace9dc4ed6be599b5ef66193d2f66bd24,,https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/48086/dataset_report

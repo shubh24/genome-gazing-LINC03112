@@ -182,6 +182,8 @@ def pages():
                  f"- **The end of the peptide.** {link('E008',full=True)} → {link('E003',full=True)} → {link('E042',full=True)}",
                  f"- **Intact A in human samples.** {link('E091',full=True)} → {link('E103',full=True)} → {link('E104',full=True)}",
                  f"- **The two cysteines.** {link('E098',full=True)} → {link('E105',full=True)} → {link('E109',full=True)}",
+                 f"- **Zebrafish RNA and ribosomes.** {link('E069',full=True)} → {link('E080',full=True)} → {link('E116',full=True)}",
+                 f"- **The preserved region.** {link('E099',full=True)} → {link('E105',full=True)} → {link('E117',full=True)}",
                  f"- **Actin and A.** {link('E110',full=True)} → {link('E111',full=True)} → {link('E112',full=True)}",
                  f"- **The pump.** {link('E049',full=True)} → {link('E051',full=True)} → {link('E053',full=True)}",
                  '', '## What each measurement can establish', '', '```mermaid', 'flowchart TD',
