@@ -65,3 +65,7 @@ The [original day 5 fish reads](../experiments/E121.md) showed a single starting
 The [slice follow-up](../experiments/E123.md) obtained one instrument reading for one unknown. It had no matching cut. The two known comparison readings failed the intensity test. A second test of signal timing missed about two thirds of known repeats.
 
 [The related protein study](../experiments/E124.md) used a maximum mass below the mass of intact A. Its fragment table contains assigned sequences. We checked two of 115 candidate spectra. Untested spectra have no new result. [The position test](../experiments/E125.md) could not check the original peak in full. [The pair comparison](../experiments/E126.md) had insufficient information for the exact sequence. [Mouse calibration](../experiments/E127.md) failed in all three runs.
+
+## A published library lacked the sequence
+
+[E128](../research/alibrary/README.md) checked the contents of a collection of 11,338 human sequences. None contained A. We cannot infer what would happen if cells made A separately from its usual RNA.

@@ -3302,5 +3302,26 @@
       "research/amouse35/sensitivity.csv",
       "research/amouse35/summary.csv"
     ]
+  },
+  {
+    "id": "E128",
+    "topic": "Protein",
+    "kind": "review",
+    "question": "Did a published human expression library include A or B?",
+    "method": "Compare the E067 human A and E002 human B predictions with the library and original sequences in Supplementary Table 1. Check full matches, longer entries and sequences without the first amino acid.",
+    "result": "None of the 11,338 library entries contained A. Of these entries, 136 had 42 amino acids. Neither sequence column contained A or B, even after removal of the first amino acid from each query.",
+    "limit": "This checks coverage only. The researchers tested growth and drug response in melanoma cells. We cannot infer how A affects a neuron or whether a cell releases A.",
+    "datasets": [
+      "lafranchi",
+      "ref"
+    ],
+    "reports": [
+      "research/alibrary/README.md"
+    ],
+    "artifacts": [
+      "research/alibrary/check.py",
+      "research/alibrary/coverage.csv",
+      "research/alibrary/search.py"
+    ]
   }
 ]

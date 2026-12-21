@@ -2,10 +2,11 @@
 
 [Home](README.md) · [Hypotheses](hypotheses/README.md) · [How to contribute](AGENTS.md)
 
-The immediate priority is to find a test that can recover an intact chain with the physical properties of A. A function test will need separate evidence. Check the latest [research log](docs/LOG.md) before starting.
+The first proposed check uses existing mouse genomes. [The assessment](docs/ASSESSMENT.md) gives the selection rules and the reasons to stop. The other priorities below apply when suitable data become available. The [library in E128](experiments/E128.md) lacked A. Check the latest [research log](docs/LOG.md) before starting.
 
 | Priority | Question | What would make a new test useful? | Starting evidence |
 |---|---|---|---|
+| First check | Do any mouse strains have a change at the end of A with RNA still present? | Verify the DNA and exclude gaps. Look for comparable RNA and other measurements in related mice. Stop if there is no useful difference. | [Decision](docs/ASSESSMENT.md) · [Reference limits](experiments/E127.md) |
 | 1 | Can we recover intact A from relevant human neural cells? | Check that the cells contain the complete RNA. Establish sensitivity with short membrane chains of similar size and abundance. Require evidence at both ends of the same chain. | [Intact search](experiments/E103.md) · [Controls](experiments/E092.md) · [Fragments](experiments/E101.md) |
 | 1 | Can the method recover the middle of A? | Check membrane-rich samples for fragments that cover the water-repelling region. Include controls of similar length and composition. Compare competing sequences and separate evidence from reused scans. | [Brain fractions](experiments/E102.md) · [Motor neurons](experiments/E106.md) · [Second search](experiments/E107.md) |
 | On hold | Could actin hide part of A? | Revisit only with new evidence specific to A and a control that can detect weak mixtures. Prioritize the complete chain or a different piece. | [H040](hypotheses/H040.md) · [Mixtures](experiments/E112.md) · [Motor neurons](experiments/E113.md) |

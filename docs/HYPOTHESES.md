@@ -154,3 +154,7 @@ The [brain comparison](../experiments/E111.md) and [motor neuron comparison](../
 [H050](../hypotheses/H050.md) asks whether V36A explains the proposed delay at 35. V36A means alanine in the rat prediction in place of human valine. If 35 refers to the next codon to read, this would put the growing chain at 34. [The position check](../experiments/E125.md) tests a necessary condition. It gives no stable assignment to 35 in the complete Biever file. We cannot resolve the published observation from Glock cultures.
 
 [H051](../hypotheses/H051.md) predicts a general increase with alanine after aspartate. The [control genes](../experiments/E126.md) give a lower count. A specific effect in A could still depend on the surrounding amino acids. The [mouse data](../experiments/E127.md) are from a separate preparation and cannot isolate the change at 36.
+
+## 21 December 2026 UTC — What would separate H003 and H004?
+
+The [assessment](ASSESSMENT.md) keeps both explanations open. If A from a second RNA restores a lost function while the original RNA and B stay available, this would favour a role away from the original RNA. The second RNA must fail to restore the function when it cannot make A. A natural change at the end of A could narrow the question. It could affect the end of reading as well as the finished chain. [E128](../experiments/E128.md) found no A in the published library that we checked.

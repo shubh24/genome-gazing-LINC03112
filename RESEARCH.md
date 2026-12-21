@@ -2,6 +2,8 @@
 
 [Home](README.md) · [Research map](MAP.md) · [All analyses](experiments/README.md) · [Current priorities](ROADMAP.md)
 
+Read [the assessment after 127 analyses](docs/ASSESSMENT.md) for the leading explanations and the conditions for another test. [E128](experiments/E128.md) records the limits of a published expression library.
+
 This page includes the RNA start analysis and the subsequent tests. Follow the links to the underlying reports for counts, methods and qualifications.
 
 **20 December 2026 · The RNA change has partial support. The function of the proposed peptide is unknown.**

@@ -187,3 +187,8 @@ We stopped further downloads and put the [actin search](../hypotheses/H040.md) o
 - [E126](../experiments/E126.md) reused the same file. In 6,664 matched genes the signal ratio for aspartate–alanine against aspartate–valine was 0.79. The exact surrounding sequences had insufficient data.
 - [E127](../experiments/E127.md) checked 147,013,455 reads from three separate mouse neuron libraries. After exploratory removal of five terminal letters, 319 reads matched. No length passed the position checks.
 - [Rat research paused](RAT_PAUSE.md). We stopped all remaining retrieval and analysis. We saved the finished tests, failed controls and incomplete checks. In E124 we retrieved two of 30 selected candidates and one of five controls. We recorded the other 113 of 115 possible matches as unresolved. No background requests remain.
+
+## 21 December 2026 UTC — Assessment after 127 analyses and one library check
+
+- [Assessment](ASSESSMENT.md). We favour a role for the amino acid sequence. The available evidence cannot distinguish a role during the end of reading from one after release. We set a decision rule for a possible comparison of 19 mouse strains. We did not start it. The rat studies remain on hold.
+- [E128](../research/alibrary/README.md). We compared the published library with the existing human predictions from E067 and E002. Of 11,338 entries, 136 had 42 amino acids. None contained A. This is a check of a new source. It adds no evidence about a biological effect.

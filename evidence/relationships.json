@@ -2733,5 +2733,20 @@
     "experiment": "E072",
     "hypothesis": "H049",
     "direction": "context"
+  },
+  {
+    "experiment": "E128",
+    "hypothesis": "H003",
+    "direction": "context"
+  },
+  {
+    "experiment": "E128",
+    "hypothesis": "H004",
+    "direction": "context"
+  },
+  {
+    "experiment": "E128",
+    "hypothesis": "H005",
+    "direction": "context"
   }
 ]

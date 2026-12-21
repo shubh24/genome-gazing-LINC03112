@@ -257,3 +257,4 @@ for module in ('aratintact','aratpieces','aratcell','arattarget','aratslices','a
     subprocess.run([sys.executable,'check.py'],cwd=root/'research'/module,check=True)
 subprocess.run([sys.executable,'check.py'],cwd=root/'research/afishraw',check=True)
 subprocess.run([sys.executable,'rat_reading.py','--check'],cwd=root/'research/arattarget',check=True)
+subprocess.run([sys.executable,'check.py'],cwd=root/'research/alibrary',check=True)

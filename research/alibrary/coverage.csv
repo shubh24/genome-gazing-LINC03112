@@ -1,0 +1,5 @@
+query,column,length,rows,unique_sequences,shortest,longest,equal_length,exact,contained,contained_without_first
+A,C,42,11338,11261,10,55,136,0,0,0
+B,C,73,11338,11261,10,55,0,0,0,0
+A,D,42,11321,8071,4,180,126,0,0,0
+B,D,73,11321,8071,4,180,2,0,0,0

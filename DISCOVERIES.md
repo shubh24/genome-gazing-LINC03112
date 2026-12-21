@@ -2,6 +2,10 @@
 
 [Home](README.md) · [All analyses](experiments/README.md) · [Detailed log](docs/LOG.md)
 
+## Why the end of A matters
+
+[The last seven amino acids](experiments/E003.md) remained the same in 37 of 38 comparisons. A pause at 35 alone cannot explain this pattern. The [assessment](docs/ASSESSMENT.md) explains why a role during the end of reading remains possible. [E128](experiments/E128.md) found that a published human study lacked A in its library. This leaves the ranking unchanged.
+
 ## Rat studies are on hold
 
 [The decision record](docs/RAT_PAUSE.md) explains the limits. The [study from the same paper](experiments/E124.md) had a mass limit below the predicted mass of intact A. [The full rat reading check](experiments/E125.md) could not verify the exact position of a delay. In [other genes](experiments/E126.md) the general prediction failed. The [mouse comparison](experiments/E127.md) lacked reliable positions.

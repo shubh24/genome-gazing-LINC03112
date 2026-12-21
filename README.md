@@ -6,6 +6,10 @@
 
 This is an independent investigation of [Genome Gazing conjecture 25](https://conjectures.claude.com/genome-gazing/25). We analysed public data and ran computer simulations. We did no laboratory experiments. The results are exploratory and have not had independent peer review.
 
+## What would change our view?
+
+[Our assessment after 127 analyses](docs/ASSESSMENT.md) explains why the order of the amino acids probably matters. The chain could act while the cell makes it or after release. We propose one check for a natural change that leaves the RNA available. [A subsequent review of 11,338 human library entries](experiments/E128.md) found no copy of A. That study cannot decide between the explanations.
+
 ## Do human neurons make the peptide?
 
 The 129 DNA letters contain a possible recipe for a peptide, a chain of 42 amino acids. We call this recipe **A**. We can test for the chain by measuring its mass and the masses of its pieces. The pattern of these measurements is called a spectrum.

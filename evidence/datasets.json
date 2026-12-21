@@ -926,5 +926,14 @@
       "UCSC ncbiRefSeq"
     ],
     "source": "research/amouse35/METHODS.md"
+  },
+  {
+    "id": "lafranchi",
+    "name": "Lafranchi and colleagues, human short coding sequence library, Supplementary Table 1",
+    "accessions": [
+      "PMC12596725",
+      "10.1093/nar/gkaf1072"
+    ],
+    "source": "research/alibrary/README.md"
   }
 ]
