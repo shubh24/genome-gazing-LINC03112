@@ -8,6 +8,9 @@ A failed control limits what a method can tell us. A comparison with too few obs
 
 | Prediction | What changed our assessment |
 |---|---|
+| Only apes have the two human Kozak sequences. | [94 of 117 monkeys](../experiments/E078.md) matched both 17-letter regions at the human spacing. |
+| Only apes have the predicted 73-amino-acid B length. | A slow loris, pig, peccary and two flying foxes [also have the same first B stop](../research/kozak_mammals/README.md). |
+| A second reporter table independently measures our starts. | [All 9,216 entries](../experiments/E077.md) have other start signals. The earlier study used a model for the two human contexts. |
 | B has the same start and stop across mammals. | [The aligned start occurs outside primates](../experiments/E002.md). Even with identical A, the human B stop can disappear. |
 | Ribosomes pause at exactly 35. | [Changing the position estimate moved the peak](../experiments/E008.md). A pause alone also leaves [the final seven amino acids](../experiments/E003.md) unexplained. |
 | NGN2 directly binds near one start at the sampled times. | [No peak within 5,000 letters](../experiments/E024.md) in four samples. Other times and indirect effects remain open. |

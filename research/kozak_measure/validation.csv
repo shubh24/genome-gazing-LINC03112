@@ -1,0 +1,4 @@
+comparison,n,squared_correlation,median_absolute_difference
+Fig4_model_vs_observed,79,0.83256,8
+Table_S2_vs_observed,79,0.83067,7
+Table_S2_vs_Fig4_model,79,0.99832,6

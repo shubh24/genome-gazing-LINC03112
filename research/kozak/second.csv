@@ -1,0 +1,11 @@
+start,group,codon,amino_acid,n,synonymous_codons,permits_G_at_plus4
+A,ape,CAG,Q,17,CAA CAG,0
+A,other_primate,CAG,Q,126,CAA CAG,0
+A,other_mammal,CAG,Q,52,CAA CAG,0
+B,ape,CGG,R,17,AGA AGG CGA CGC CGG CGT,0
+B,other_primate,CAG,Q,1,CAA CAG,0
+B,other_primate,CCG,P,4,CCA CCC CCG CCT,0
+B,other_primate,CGG,R,121,AGA AGG CGA CGC CGG CGT,0
+B,other_mammal,CCG,P,1,CCA CCC CCG CCT,0
+B,other_mammal,CGG,R,50,AGA AGG CGA CGC CGG CGT,0
+B,other_mammal,TGG,W,1,TGG,0

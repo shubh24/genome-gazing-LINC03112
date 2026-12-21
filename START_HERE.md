@@ -16,6 +16,8 @@ A [new human study analysis](experiments/E058.md) detected a signal near the sta
 
 [See the two readings](experiments/E002.md) · [Earlier ribosome measurements](experiments/E010.md)
 
+The nearby letters can help a ribosome recognize a start. Many monkeys have [the same nearby letters as humans](research/kozak/README.md) at both sites. Farther along, one letter can give B a stop and keep A the same. See the [human and green monkey example](research/kozak/overlap.svg).
+
 ## 2. Why take the recipe seriously?
 
 Many DNA changes can leave an amino acid unchanged. That is what we see here. In one comparison, DNA spelling in the final seven instructions differed from human DNA in 32 of 38 animal genomes. Yet **37 of 38** still predicted the same seven amino acids.

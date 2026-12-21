@@ -25,7 +25,7 @@ GSE201655 · GSE135131
 
 galGal6 · taeGut2 · GCA_009819655.1
 
-[E039](../experiments/E039.md) · [E067](../experiments/E067.md) · [E068](../experiments/E068.md)
+[E039](../experiments/E039.md) · [E067](../experiments/E067.md) · [E068](../experiments/E068.md) · [E080](../experiments/E080.md)
 
 ## brain
 
@@ -81,7 +81,7 @@ ClinVar · GWAS-Catalog · Europe-PMC · FinnGen
 
 galGal6 · rn7 · danRer11 · BX950546.2 · BU371075.1 · BU274803.1 · EB855562.1 · EB857143.1 · EB941837.1 · CB693568.1 · CV116116.1
 
-[E068](../experiments/E068.md)
+[E068](../experiments/E068.md) · [E081](../experiments/E081.md)
 
 ## decay
 
@@ -99,6 +99,14 @@ Dev_Brain_IsoSeq
 
 [E013](../experiments/E013.md)
 
+## diaz
+
+**[Non-AUG reporter study by Diaz de Arce and colleagues](../research/kozak_measure/METHODS.md)**
+
+PMC5778536 · 10.1093/nar/gkx1114
+
+[E077](../experiments/E077.md)
+
 ## dozen
 
 **[Human RNA from matched donors](../research/neural/report.md)**
@@ -114,6 +122,14 @@ GSE67528 · SRP056822
 GSE106589 · SRP124299
 
 [E015](../experiments/E015.md) · [E055](../experiments/E055.md) · [E063](../experiments/E063.md) · [E066](../experiments/E066.md)
+
+## esuca
+
+**[Earlier search for short upstream reading frames in animals](../research/kozak/README.md)**
+
+10.1038/s41598-020-73307-6
+
+[E081](../experiments/E081.md)
 
 ## fishrna
 
@@ -138,6 +154,14 @@ GRCz11 · SRA055273
 TOPMed · 1000-Genomes-Phase-3 · 1000-Genomes-high-coverage
 
 [E035](../experiments/E035.md)
+
+## genark
+
+**[Direct ape and monkey DNA checks at UCSC GenArk](../research/kozak_apes/METHODS.md)**
+
+GCF_028858775.2 · GCF_029289425.2 · GCF_029281585.2 · GCF_028885625.2 · GCF_028885655.2 · GCF_028878055.3 · GCF_006542625.1 · GCF_009828535.3 · GCA_021498465.1 · GCA_023748175.1 · GCA_023783065.1 · GCF_049350105.2 · GCF_037993035.2 · GCF_043159975.1 · GCF_047675955.1 · GCF_000955945.1 · GCF_008728515.1 · GCF_040869185.1 · GCF_009764315.1 · GCF_007565055.1 · GCF_002776525.5 · GCF_048565385.1 · GCF_030222135.1 · GCF_001604975.1 · GCF_009761245.1 · GCF_049354715.1 · GCF_008122165.1 · GCF_002880775.1 · GCF_013052645.1 · GCF_002880755.1 · GCF_000956065.1 · GCF_003339765.1 · GCF_000409795.2
+
+[E074](../experiments/E074.md)
 
 ## h1
 
@@ -211,6 +235,22 @@ gnomAD-v4.1-SV
 
 [E036](../experiments/E036.md) · [E037](../experiments/E037.md)
 
+## mammalalign
+
+**[Additional UCSC mammal alignments and reference intervals](../research/kozak_mammals/METHODS.md)**
+
+UCSC-hg38-cactus447way · UCSC-hg38-multiz470way · PVIV010017968.1 · PVHT021183672.1 · CACVBW010002133.1 · BMBI01003580.1 · susScr11
+
+[E073](../experiments/E073.md) · [E074](../experiments/E074.md) · [E078](../experiments/E078.md) · [E079](../experiments/E079.md)
+
+## mammalref
+
+**[Other mammal references near DHRSX from Ensembl](../research/kozak_outgroups/README.md)**
+
+ARS-UCD2.0 · EquCab3.0 · F.catus_Fca126_mat1.0 · ARS-UI_Ramb_v3.0 · ARS1 · MusPutFur1.0 · ROS_Cfam_1.0 · ASM200744v2
+
+[E075](../experiments/E075.md)
+
 ## met
 
 **[Liver-like and fat cell development](../research/othercells/report.md)**
@@ -225,7 +265,7 @@ GSE90749
 
 GSE96107 · OZ077248.1
 
-[E021](../experiments/E021.md) · [E067](../experiments/E067.md) · [E071](../experiments/E071.md)
+[E021](../experiments/E021.md) · [E067](../experiments/E067.md) · [E071](../experiments/E071.md) · [E075](../experiments/E075.md)
 
 ## mousechange
 
@@ -251,6 +291,14 @@ PXD069736
 
 [E042](../experiments/E042.md)
 
+## noderer
+
+**[Mouse cell start model and measurements by Noderer and colleagues](../research/kozak_measure/METHODS.md)**
+
+PMC4299517 · 10.15252/msb.20145136
+
+[E076](../experiments/E076.md) · [E077](../experiments/E077.md) · [E078](../experiments/E078.md)
+
 ## org
 
 **[Organoid time course from four families](../research/need/README.md)**
@@ -273,7 +321,7 @@ PMC10842930
 
 Genome-Gazing-25 · SRP048825 · SRP071232 · SRP071235 · SRP109126 · SRP328685 · SRP524765
 
-[E001](../experiments/E001.md) · [E005](../experiments/E005.md) · [E006](../experiments/E006.md) · [E057](../experiments/E057.md)
+[E001](../experiments/E001.md) · [E005](../experiments/E005.md) · [E006](../experiments/E006.md) · [E057](../experiments/E057.md) · [E080](../experiments/E080.md) · [E081](../experiments/E081.md)
 
 ## other
 
@@ -337,7 +385,7 @@ GSE212990 · GSE191168
 
 GRCh38 · UCSC-multiz100way · phyloP · Ensembl-EPO · MANE-1.5 · UCSC-refGene · rn7 · danRer11
 
-[E001](../experiments/E001.md) · [E002](../experiments/E002.md) · [E003](../experiments/E003.md) · [E004](../experiments/E004.md) · [E005](../experiments/E005.md) · [E012](../experiments/E012.md) · [E039](../experiments/E039.md) · [E058](../experiments/E058.md) · [E059](../experiments/E059.md) · [E060](../experiments/E060.md) · [E061](../experiments/E061.md) · [E062](../experiments/E062.md) · [E063](../experiments/E063.md) · [E064](../experiments/E064.md) · [E067](../experiments/E067.md) · [E068](../experiments/E068.md) · [E069](../experiments/E069.md) · [E070](../experiments/E070.md) · [E072](../experiments/E072.md)
+[E001](../experiments/E001.md) · [E002](../experiments/E002.md) · [E003](../experiments/E003.md) · [E004](../experiments/E004.md) · [E005](../experiments/E005.md) · [E012](../experiments/E012.md) · [E039](../experiments/E039.md) · [E058](../experiments/E058.md) · [E059](../experiments/E059.md) · [E060](../experiments/E060.md) · [E061](../experiments/E061.md) · [E062](../experiments/E062.md) · [E063](../experiments/E063.md) · [E064](../experiments/E064.md) · [E067](../experiments/E067.md) · [E068](../experiments/E068.md) · [E069](../experiments/E069.md) · [E070](../experiments/E070.md) · [E072](../experiments/E072.md) · [E073](../experiments/E073.md) · [E074](../experiments/E074.md) · [E075](../experiments/E075.md) · [E076](../experiments/E076.md) · [E078](../experiments/E078.md) · [E079](../experiments/E079.md) · [E080](../experiments/E080.md) · [E081](../experiments/E081.md)
 
 ## sln
 

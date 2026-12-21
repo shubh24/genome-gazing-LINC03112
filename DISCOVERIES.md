@@ -2,6 +2,10 @@
 
 [Home](README.md) · [All analyses](experiments/README.md) · [Detailed log](docs/LOG.md)
 
+## Mammals can share both starts and differ at the B stop
+
+In [195 complete comparisons](research/kozak/README.md), 94 monkey references matched the human 17 letters at both starts. None of the 117 monkeys had the same predicted B stop. All 17 apes did. Five other mammals did too. The [diagram](research/kozak/overlap.svg) shows how one DNA letter can preserve A and change B. [Bird and fish DNA](experiments/E080.md) preserves A to a high degree without the exact human B start.
+
 ## The strongest result is in the DNA
 
 In the interior of the recipe, 450 of 460 observed letter differences preserved the predicted amino acid in A. Shifting the grouping by one or two letters gave 16 and 48. Shared ancestry repeats some changes. After the original check collapsed repeated cases, the comparison was 69 of 76 for A, against 4 and 6 for the shifted readings. [Inspect the comparison](experiments/E001.md).

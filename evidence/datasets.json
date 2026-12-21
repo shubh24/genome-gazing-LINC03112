@@ -482,5 +482,100 @@
       "CV116116.1"
     ],
     "source": "research/animalstarts/METHODS.md"
+  },
+  {
+    "id": "mammalalign",
+    "name": "Additional UCSC mammal alignments and reference intervals",
+    "accessions": [
+      "UCSC-hg38-cactus447way",
+      "UCSC-hg38-multiz470way",
+      "PVIV010017968.1",
+      "PVHT021183672.1",
+      "CACVBW010002133.1",
+      "BMBI01003580.1",
+      "susScr11"
+    ],
+    "source": "research/kozak_mammals/METHODS.md"
+  },
+  {
+    "id": "genark",
+    "name": "Direct ape and monkey DNA checks at UCSC GenArk",
+    "accessions": [
+      "GCF_028858775.2",
+      "GCF_029289425.2",
+      "GCF_029281585.2",
+      "GCF_028885625.2",
+      "GCF_028885655.2",
+      "GCF_028878055.3",
+      "GCF_006542625.1",
+      "GCF_009828535.3",
+      "GCA_021498465.1",
+      "GCA_023748175.1",
+      "GCA_023783065.1",
+      "GCF_049350105.2",
+      "GCF_037993035.2",
+      "GCF_043159975.1",
+      "GCF_047675955.1",
+      "GCF_000955945.1",
+      "GCF_008728515.1",
+      "GCF_040869185.1",
+      "GCF_009764315.1",
+      "GCF_007565055.1",
+      "GCF_002776525.5",
+      "GCF_048565385.1",
+      "GCF_030222135.1",
+      "GCF_001604975.1",
+      "GCF_009761245.1",
+      "GCF_049354715.1",
+      "GCF_008122165.1",
+      "GCF_002880775.1",
+      "GCF_013052645.1",
+      "GCF_002880755.1",
+      "GCF_000956065.1",
+      "GCF_003339765.1",
+      "GCF_000409795.2"
+    ],
+    "source": "research/kozak_apes/METHODS.md"
+  },
+  {
+    "id": "mammalref",
+    "name": "Other mammal references near DHRSX from Ensembl",
+    "accessions": [
+      "ARS-UCD2.0",
+      "EquCab3.0",
+      "F.catus_Fca126_mat1.0",
+      "ARS-UI_Ramb_v3.0",
+      "ARS1",
+      "MusPutFur1.0",
+      "ROS_Cfam_1.0",
+      "ASM200744v2"
+    ],
+    "source": "research/kozak_outgroups/README.md"
+  },
+  {
+    "id": "noderer",
+    "name": "Mouse cell start model and measurements by Noderer and colleagues",
+    "accessions": [
+      "PMC4299517",
+      "10.15252/msb.20145136"
+    ],
+    "source": "research/kozak_measure/METHODS.md"
+  },
+  {
+    "id": "diaz",
+    "name": "Non-AUG reporter study by Diaz de Arce and colleagues",
+    "accessions": [
+      "PMC5778536",
+      "10.1093/nar/gkx1114"
+    ],
+    "source": "research/kozak_measure/METHODS.md"
+  },
+  {
+    "id": "esuca",
+    "name": "Earlier search for short upstream reading frames in animals",
+    "accessions": [
+      "10.1038/s41598-020-73307-6"
+    ],
+    "source": "research/kozak/README.md"
   }
 ]

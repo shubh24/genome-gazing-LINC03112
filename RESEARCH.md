@@ -8,6 +8,12 @@ This page includes the RNA start analysis and the subsequent tests. Follow the l
 
 [Genome Gazing conjecture 25](https://conjectures.claude.com/genome-gazing/25) asks whether a conserved sequence in LINC03112 encodes a functional small protein. This repository records independent calculations on public data. Some tests reuse the original studies. We did no laboratory experiments.
 
+## Reading starts and the end of B
+
+[New sequence comparisons](research/kozak/README.md) extend E002 and E067. The short regions around the A and B starts are shared across primates. A reporter model gives A the higher score in 195 pairs. On an RNA with both sites, B comes first. The model cannot measure the choice in a cell.
+
+At the human spacing, the B stop separates the sampled apes and monkeys. Other mammals also have that stop. A change in the third base of A codon 38 can preserve cysteine and change the B stop to arginine. In [one zebrafish copy](experiments/E080.md), 29 different triplets preserve all 42 amino acids of A. These data cannot establish a role for a released peptide.
+
 ## What the RNA data now show
 
 **The RNA beginnings changed in one human series. A separate human neuron study indicates that ribosomes can start near B.** A [new comparison of 48 FANTOM5 samples](research/synthesis/README.md) found enough data in one of four cell lines. From day 6 to day 12, the signal at the start linked to the 129 letters increased. The signal at the alternative start decreased. All three repeats showed the change. These measurements concern RNA ends. They cannot confirm a complete molecule or reproduce the earlier [3% to 79% estimate](research/longreads/report.md).

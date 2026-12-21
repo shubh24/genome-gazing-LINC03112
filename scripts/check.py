@@ -199,3 +199,5 @@ subprocess.run([sys.executable,'check.py'],cwd=root/'research/synthesis',check=T
 subprocess.run([sys.executable, str(root/'scripts/guide.py'), '--check'], check=True)
 for module in ('initiation','initiation/audit','startfactors','turnover','animalstarts'):
     subprocess.run([sys.executable,'check.py'],cwd=root/'research'/module,check=True)
+for module in ('kozak_mammals','kozak_apes','kozak_outgroups','kozak_measure','kozak'):
+    subprocess.run([sys.executable,'check.py'],cwd=root/'research'/module,check=True)

@@ -1,0 +1,3 @@
+species,assembly,bases112to116,A38,A_translation,B_triplet,B_translation,predicted_A_with_stop
+Human,hg38,TGTGA,TGT,C,TGA,*,MQSLISPVTKAILVALFIFAILLILYVILWYICRDVDCDHGI*
+Green monkey,chlSab2,TGCGA,TGC,C,CGA,R,MQSLISPVTKAILVALFIFAILLILYVILWYICRDVDCDHGI*

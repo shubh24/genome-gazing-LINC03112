@@ -97,3 +97,9 @@ The [sarcolipin benchmark](../research/sarcolipin/README.md) failed to recover t
 The [complete GSE180240 scan](../experiments/E058.md) updates the earlier summary table audit. It supports a possible human start near B. The main frame count in the overlap was too small. A wider comparison differed between samples. [Reading preference](../hypotheses/H014.md) remains open. Confirm the B start in independent cells and check for continued reading. The [animal sequences](../experiments/E067.md) weaken a model that requires the exact B position across species.
 
 A [developmental change in whole zebrafish](../hypotheses/H026.md) is compatible with an effect outside neural cells. Test matched cell types. The [MXI1 screen](../hypotheses/H025.md) needs a neural comparison that accounts for cell division. The [intervening RNA test](../experiments/E066.md) does not distinguish processing from longer RNA lifetime. Measure newly copied RNA at both starts and the lifetime of complete versions.
+
+## Start sequences and evolution, 20 December 2026
+
+- [H028](../hypotheses/H028.md) weakened. Exact matches in monkeys contradict a start sequence unique to apes. In [H030](../hypotheses/H030.md) the two local checks favor A. They cannot settle [which reading human cells use](../hypotheses/H014.md).
+- [H029](../hypotheses/H029.md) has support for a specific sequence pattern at the human spacing. The first B stop distinguishes these apes and monkeys. The stop also occurs in five other mammals. Keep the function of [B](../hypotheses/H005.md) open to several explanations.
+- [H031](../hypotheses/H031.md) separates a universal explanation through DHRSX from a possible effect on that gene in some cells. The first is weaker. The second remains open. [Chicken and zebrafish](../experiments/E080.md) help check the conservation of A independently of a human B start.

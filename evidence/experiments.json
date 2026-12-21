@@ -1509,5 +1509,243 @@
       "research/animalstarts/rat_frame.csv",
       "research/animalstarts/rat.py"
     ]
+  },
+  {
+    "id": "E073",
+    "topic": "Evolution",
+    "kind": "comparison",
+    "question": "Are both start sequences distinctive in apes in the wider alignments?",
+    "method": "Extend E002 with two mammal alignments. Compare aligned and fixed sites. Check the missing intervals against direct genome records. Keep one reference per species.",
+    "result": "334 species passed the A filter. Of 252 complete pairs at any spacing, 19 of 20 apes and 100 of 134 other primates matched both human 17-letter windows.",
+    "limit": "The interval check recovered 117 of 153 additional records. The selection requires intact A. Species share ancestors. Different spacing can change B.",
+    "datasets": [
+      "ref",
+      "mammalalign"
+    ],
+    "reports": [
+      "research/kozak_mammals/README.md",
+      "research/kozak_mammals/METHODS.md",
+      "research/kozak_mammals/PLAN.md"
+    ],
+    "artifacts": [
+      "research/kozak_mammals/species.csv",
+      "research/kozak_mammals/strict.csv",
+      "research/kozak_mammals/summary.csv",
+      "research/kozak_mammals/assemblies.csv",
+      "research/kozak_mammals/coverage.csv",
+      "research/kozak_mammals/intervals.csv",
+      "research/kozak_mammals/sources.csv",
+      "research/kozak_mammals/panels.py",
+      "research/kozak_mammals/windows.py",
+      "research/kozak_mammals/fetch.py",
+      "research/kozak_mammals/check.py"
+    ]
+  },
+  {
+    "id": "E074",
+    "topic": "Evolution",
+    "kind": "control",
+    "question": "Do direct primate genome records agree on the starts and spacing?",
+    "method": "Check reference intervals and other genome versions. Compare both 17-letter windows, the distance and first stop. Reuse E002 and some E073 positions.",
+    "result": "Ten of 11 apes and three of five monkeys match both human windows and spacing. All five monkeys lack the human B stop. One gibbon reference has spacing 107.",
+    "limit": "Sixteen of 27 primary species gave usable records. Some genome versions disagree. This is a separate check of overlapping species.",
+    "datasets": [
+      "ref",
+      "mammalalign",
+      "genark"
+    ],
+    "reports": [
+      "research/kozak_apes/README.md",
+      "research/kozak_apes/METHODS.md",
+      "research/kozak_apes/PLAN.md"
+    ],
+    "artifacts": [
+      "research/kozak_apes/primary.csv",
+      "research/kozak_apes/panel.csv",
+      "research/kozak_apes/intervals.csv",
+      "research/kozak_apes/alternates.csv",
+      "research/kozak_apes/status.csv",
+      "research/kozak_apes/sites.csv",
+      "research/kozak_apes/analyse.py",
+      "research/kozak_apes/locate.py",
+      "research/kozak_apes/check.py"
+    ]
+  },
+  {
+    "id": "E075",
+    "topic": "Evolution",
+    "kind": "screen",
+    "question": "Can other mammals have the same key start letters as humans?",
+    "method": "Search DNA near DHRSX in both directions. Reuse E002 and E067 controls. Compare the two key letters and the start exactly 106 letters before A.",
+    "result": "A passed in 12 nonprimate species. Cat and dog had ATG at that position. Their recent references matched the human key letters at both starts. Mouse and rat lacked that ATG.",
+    "limit": "Two versions of dog differ. Three intervals were unavailable and five lacked a passing hit. Six more names returned no DHRSX record. Shifted starts are possible.",
+    "datasets": [
+      "ref",
+      "mouse",
+      "mammalref"
+    ],
+    "reports": [
+      "research/kozak_outgroups/README.md",
+      "research/kozak_outgroups/PLAN.md"
+    ],
+    "artifacts": [
+      "research/kozak_outgroups/sites.csv",
+      "research/kozak_outgroups/windows.csv",
+      "research/kozak_outgroups/lookups.csv",
+      "research/kozak_outgroups/lookup.py",
+      "research/kozak_outgroups/retrieve.py",
+      "research/kozak_outgroups/scan.py",
+      "research/kozak_outgroups/check.py"
+    ]
+  },
+  {
+    "id": "E076",
+    "topic": "Reading",
+    "kind": "model",
+    "question": "How do the E002 start sequences score against a published mouse cell model?",
+    "method": "Score the earlier E002 pairs with the Noderer table and two key letters. Compare model scores with 79 individual reporter measurements.",
+    "result": "Both checks favor A in all ten pairs with spacing 106. The human scores are 92 at A and 50 at B. The squared correlation for the controls is 0.831.",
+    "limit": "These scores measure neither neuronal use nor competition between starts. None of the six distinct contexts had an individual measurement. Excluding the old dog reference leaves nine of nine.",
+    "datasets": [
+      "ref",
+      "noderer"
+    ],
+    "reports": [
+      "research/kozak_measure/README.md",
+      "research/kozak_measure/METHODS.md",
+      "research/kozak_measure/PLAN.md"
+    ],
+    "artifacts": [
+      "research/kozak_measure/contexts.csv",
+      "research/kozak_measure/pairs.csv",
+      "research/kozak_measure/groups.csv",
+      "research/kozak_measure/validation.csv",
+      "research/kozak_measure/scores.py",
+      "research/kozak_measure/compare.py",
+      "research/kozak_measure/check.py"
+    ]
+  },
+  {
+    "id": "E077",
+    "topic": "Reading",
+    "kind": "control",
+    "question": "Does a second study directly measure these AUG starts?",
+    "method": "Check the central triplets in the supplementary table from Diaz de Arce and colleagues. Trace the AUG comparison to E076.",
+    "result": "All 9,216 entries had other triplets. The AUG comparison reused earlier results.",
+    "limit": "This study supplies no independent measurement of the exact AUG sequences.",
+    "datasets": [
+      "diaz",
+      "noderer"
+    ],
+    "reports": [
+      "research/kozak_measure/README.md",
+      "research/kozak_measure/METHODS.md",
+      "research/kozak_measure/PLAN.md"
+    ],
+    "artifacts": [
+      "research/kozak_measure/second_study.csv",
+      "research/kozak_measure/secondary.py"
+    ]
+  },
+  {
+    "id": "E078",
+    "topic": "Evolution",
+    "kind": "comparison",
+    "question": "Can the predicted B stop differ with the same pair of start regions?",
+    "method": "Reuse E073 and the E076 model. Require 106 bases and complete DNA. Compare the key letters, 11 and 17 letters per site, and the first B stop. Repeat on Cactus alone.",
+    "result": "All 17 apes and 94 of 117 monkeys match both 17-letter windows. The human stop occurs in all 17 apes and no monkeys. A slow loris and four other mammals also have that stop. A scores higher in 195 of 195 pairs.",
+    "limit": "This extends E002. Shared ancestry and incomplete references limit generalization. DNA alone cannot show use. The same stop can occur outside apes.",
+    "datasets": [
+      "ref",
+      "mammalalign",
+      "noderer"
+    ],
+    "reports": [
+      "research/kozak/README.md",
+      "research/kozak/METHODS.md",
+      "research/kozak/PLAN.md"
+    ],
+    "artifacts": [
+      "research/kozak/paired.csv",
+      "research/kozak/clades.csv",
+      "research/kozak/example.csv",
+      "research/kozak/overlap.svg",
+      "research/kozak/groups.csv",
+      "research/kozak/site_groups.csv",
+      "research/kozak/windows.csv",
+      "research/kozak/lookup.csv",
+      "research/kozak/integrate.py",
+      "research/kozak/diagram.py",
+      "research/kozak/check.py"
+    ]
+  },
+  {
+    "id": "E079",
+    "topic": "Reading",
+    "kind": "comparison",
+    "question": "Can the letter after ATG change to G without changing the next amino acid?",
+    "method": "Use the standard genetic code to list all spellings of the second amino acid at each start in E078.",
+    "result": "In all 195 pairs, G at that position would change the predicted second amino acid at either start.",
+    "limit": "This is a constraint on a predicted sequence. It cannot establish why the letter was retained or whether A or B is translated.",
+    "datasets": [
+      "ref",
+      "mammalalign"
+    ],
+    "reports": [
+      "research/kozak/README.md",
+      "research/kozak/METHODS.md",
+      "research/kozak/PLAN.md"
+    ],
+    "artifacts": [
+      "research/kozak/second.csv",
+      "research/kozak/integrate.py"
+    ]
+  },
+  {
+    "id": "E080",
+    "topic": "Evolution",
+    "kind": "reanalysis",
+    "question": "Do chicken and both zebrafish copies preserve A without the human B start?",
+    "method": "Check three public genome windows against the E067 hashes. Count changes in the 42 groups of A. Compare the A start letters and the triplet 106 bases before A.",
+    "result": "All 10 changed triplets in chicken and all 29 on zebrafish chromosome 1 preserve their amino acids. On chromosome 9, 18 of 19 do. No copy has ATG at the human B position.",
+    "limit": "Two species and three sites. This repeats a known comparison. It cannot tell whether a released peptide acts or how many ribosomes start at A.",
+    "datasets": [
+      "ref",
+      "bird",
+      "original"
+    ],
+    "reports": [
+      "research/kozak/README.md",
+      "research/kozak/METHODS.md",
+      "research/kozak/PLAN.md"
+    ],
+    "artifacts": [
+      "research/kozak/birds_fish.csv",
+      "research/kozak/birds_fish.py",
+      "research/kozak/check.py"
+    ]
+  },
+  {
+    "id": "E081",
+    "topic": "Evolution",
+    "kind": "review",
+    "question": "Why does the conjecture compare birds and fish with mammals?",
+    "method": "Compare the original fish evidence with the E005 human joins and the E068 chicken RNA. Review the earlier work on upstream reading frames.",
+    "result": "Anthropic reports that some cod and eel relatives retain A where the nearby dhrsx copy appears lost. A chicken brain RNA contains A and later parts of DHRSX.",
+    "limit": "We did not repeat the cod and eel search or the survey of 706 nonprimate species. A lasting peptide and a chain that acts during reading both remain possible.",
+    "datasets": [
+      "original",
+      "esuca",
+      "clones",
+      "ref"
+    ],
+    "reports": [
+      "research/kozak/README.md",
+      "research/kozak/METHODS.md",
+      "research/kozak/PLAN.md"
+    ],
+    "artifacts": [
+      "research/kozak/birds_fish.csv"
+    ]
   }
 ]

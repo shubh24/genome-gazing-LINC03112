@@ -18,6 +18,14 @@ One human study found two versions of the RNA message from LINC03112. One contai
 
 **A clue about the mechanism.** A [study of RNA beginnings](experiments/E054.md) found a shift towards the start linked to the recipe. Only one of four cell lines had enough data. The [human ribosome test](experiments/E058.md) examines the next step.
 
+## Do apes have different start signals?
+
+**Many monkeys share both human start sequences.** B starts 106 letters before A on a human RNA that contains both sites. In the [comparison of 195 mammal references](research/kozak/README.md), all 17 apes and 94 of 117 monkeys matched all 17 letters around each human start. A [model](experiments/E076.md) gives A a higher score in isolation. B comes first. We cannot tell how many ribosomes use each site.
+
+The clearer difference is the predicted **stop** for B. All 17 apes and none of the 117 monkeys had the human stop. [Five other mammals](research/kozak_mammals/README.md) also had it. See [how one letter can alter B and preserve A](research/kozak/overlap.svg).
+
+[Chicken and one zebrafish copy](experiments/E080.md) match all 42 predicted human amino acids in A. Neither has the human B start at the same position. This helps explain why the [original conjecture](experiments/E081.md) concerns A across jawed vertebrates.
+
 ## Four tests on 20 December 2026
 
 **Human neurons gave a signal near a second reading start.** A ribosome can start reading 106 letters before A. We call that recipe B. In the [main test](research/initiation/README.md), we counted 13 reads near B in treated samples and two in controls. The counts near A were one and zero. The treatment makes starts easier to see. An [independent calculation on the same samples](experiments/E060.md) also found a signal near B. Too few fragments told us [which recipe the ribosome continued to read](experiments/E059.md). We cannot infer which peptide the cell makes more often.

@@ -1,0 +1,10 @@
+group,locus,total,both,minus3,plus4,neither,no_ATG,missing
+ape,A,20,0,19,0,1,0,0
+ape,B,20,0,0,0,20,0,0
+ape,fixed,20,0,0,0,17,3,0
+other_primate,A,176,0,176,0,0,0,0
+other_primate,B,176,0,1,0,134,1,40
+other_primate,fixed,176,0,0,0,127,9,40
+other_mammal,A,138,0,137,0,1,0,0
+other_mammal,B,138,0,0,0,124,7,7
+other_mammal,fixed,138,0,0,0,67,65,6

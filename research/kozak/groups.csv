@@ -1,0 +1,16 @@
+group,filter,n,model_A_higher,features_A_higher,A38_cysteine,triplet_TGA,triplet_CGA,B_stop113,B_earlier_stop
+ape,paired,17,17,17,17,17,0,17,0
+ape,no_extra_ATG,17,17,17,17,17,0,17,0
+ape,matches_key,17,17,17,17,17,0,17,0
+ape,matches_11,17,17,17,17,17,0,17,0
+ape,matches_17,17,17,17,17,17,0,17,0
+other_primate,paired,126,126,126,126,1,125,1,0
+other_primate,no_extra_ATG,126,126,126,126,1,125,1,0
+other_primate,matches_key,124,124,124,124,1,123,1,0
+other_primate,matches_11,110,110,110,110,0,110,0,0
+other_primate,matches_17,94,94,94,94,0,94,0,0
+other_mammal,paired,52,52,52,52,4,48,4,0
+other_mammal,no_extra_ATG,51,51,51,51,4,47,4,0
+other_mammal,matches_key,51,51,51,51,4,47,4,0
+other_mammal,matches_11,2,2,2,2,0,2,0,0
+other_mammal,matches_17,0,0,0,0,0,0,0,0

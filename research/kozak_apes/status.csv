@@ -1,0 +1,35 @@
+species,accession,result,y_hits
+Homo sapiens,hg38,primary,0
+Pan troglodytes,GCF_028858775.2,primary,1
+Pan paniscus,GCF_029289425.2,primary,1
+Gorilla gorilla gorilla,GCF_029281585.2,primary,0
+Pongo pygmaeus,GCF_028885625.2,primary,1
+Pongo abelii,GCF_028885655.2,primary,1
+Symphalangus syndactylus,GCF_028878055.3,primary,0
+Nomascus leucogenys,GCF_006542625.1,primary,0
+Hylobates moloch,GCF_009828535.3,no_named_interval,0
+Hylobates pileatus,GCA_021498465.1,primary,0
+Hoolock leuconedys,GCA_023748175.1,primary,0
+Nomascus siki,GCA_023783065.1,primary,0
+Macaca mulatta,GCF_049350105.2,primary,0
+Macaca fascicularis,GCF_037993035.2,primary,0
+Macaca nemestrina,GCF_043159975.1,no_match,0
+Chlorocebus sabaeus,GCF_047675955.1,no_match,0
+Cercocebus atys,GCF_000955945.1,primary,0
+Papio anubis,GCF_008728515.1,no_match,0
+Theropithecus gelada,GCF_040869185.1,no_named_interval,0
+Trachypithecus francoisi,GCF_009764315.1,no_named_interval,0
+Rhinopithecus roxellana,GCF_007565055.1,no_named_interval,0
+Piliocolobus tephrosceles,GCF_002776525.5,no_match,0
+Saimiri boliviensis,GCF_048565385.1,no_match,0
+Aotus nancymaae,GCF_030222135.1,no_named_interval,0
+Cebus imitator,GCF_001604975.1,primary,0
+Sapajus apella,GCF_009761245.1,no_named_interval,0
+Callithrix jacchus,GCF_049354715.1,primary,0
+Gorilla gorilla gorilla,GCF_008122165.1,assembly_check,0
+Pongo abelii,GCF_002880775.1,no_match,0
+Pan paniscus,GCF_013052645.1,no_match,0
+Pan troglodytes,GCF_002880755.1,assembly_check,0
+Macaca nemestrina,GCF_000956065.1,assembly_check,0
+Macaca mulatta,GCF_003339765.1,assembly_check,0
+Chlorocebus sabaeus,GCF_000409795.2,assembly_check,0

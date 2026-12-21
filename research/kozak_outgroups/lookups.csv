@@ -1,0 +1,15 @@
+species,accession,assembly,status
+bos_taurus,ENSBTAG00000049411,ARS-UCD2.0,ok
+equus_caballus,ENSECAG00000031419,EquCab3.0,ok
+felis_catus,ENSFCTG00005001363,F.catus_Fca126_mat1.0,ok
+sus_scrofa,,,No valid lookup found for symbol DHRSX
+ovis_aries,ENSOARG00020069537,ARS-UI_Ramb_v3.0,ok
+capra_hircus,ENSCHIG00000016682,ARS1,ok
+oryctolagus_cuniculus,,,No valid lookup found for symbol DHRSX
+mustela_putorius_furo,ENSMPUG00000001189,MusPutFur1.0,ok
+cavia_porcellus,,,No valid lookup found for symbol DHRSX
+myotis_lucifugus,,,No valid lookup found for symbol DHRSX
+canis_lupus_familiaris,ENSCAFG00845022258,ROS_Cfam_1.0,ok
+loxodonta_africana,,,No valid lookup found for symbol DHRSX
+alpaca,,,No valid lookup found for symbol DHRSX
+ailuropoda_melanoleuca,ENSAMEG00000005535,ASM200744v2,ok

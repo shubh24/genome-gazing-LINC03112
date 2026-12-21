@@ -163,3 +163,7 @@ Run `python3 scripts/guide.py --check` from the root to validate the [JSON regis
 ## Four parallel tests
 
 The [human neuron protocol](../research/initiation/METHODS.md) gives commands for the 12 public SRA files and the [independent position check](../research/initiation/audit/README.md). The [candidate screen](../research/startfactors/METHODS.md), [RNA lifetime comparison](../research/turnover/METHODS.md) and [animal comparison](../research/animalstarts/METHODS.md) have separate inputs. The offline checks use the saved summaries. Run `python3 scripts/check.py` from the repository root.
+
+## Mammal start regions and bird and fish comparisons
+
+See the [combined commands and inclusion rules](../research/kozak/METHODS.md), [mammal alignments](../research/kozak_mammals/METHODS.md), [direct primate references](../research/kozak_apes/METHODS.md), [other mammal references](../research/kozak_outgroups/README.md) and [published model files](../research/kozak_measure/METHODS.md). Run `python3 scripts/check.py` at the repository root for all offline checks.

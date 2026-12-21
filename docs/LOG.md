@@ -110,3 +110,10 @@ We added [E057](../experiments/E057.md) for the earlier check of 24 GSE180240 co
 - [Animals, E067 to E072](../research/animalstarts/README.md). The human B start at the same spacing was absent in five sequences from four species. Whole zebrafish showed more frequent RNA signal at later stages. A chicken brain record connected A with six later DHRSX sections. The checks of mouse beginnings and rat frames reused earlier files. Neither established which product occurs in cells.
 
 We verified the counts and checksums for all 12 new human archives. We removed the 22,495,496,861 bytes of temporary SRA archives and kept the matching reads outside Git. The evidence register separates the main observations from controls and repeated analyses.
+
+## 20 December 2026 · The letters around A and B
+
+- [Alignment comparison](../experiments/E073.md), [direct primate checks](../experiments/E074.md) and [other mammals](../experiments/E075.md) extend E002 and E067. We checked missing intervals, alternate genomes and failed lookups. We counted one reference per species in the main table. The other checks reuse some of those references.
+- [Model and reporter controls](../experiments/E076.md) ranked A higher in isolation. [Another table](../experiments/E077.md) contained no AUG entries. The human signal near B in E058 remains possible because B is first on a long RNA.
+- [Complete pairs](../experiments/E078.md) extended the initial alignment. The first 113 monkeys included 91 matches at both starts. After adding the verified intervals we had 94 matches in 117 monkeys. All 17 apes matched. The human B stop occurred in all 17 and in no monkey. We also verified five cases outside apes. The [second amino acid](../experiments/E079.md) constrains the letter after ATG.
+- [Bird and fish comparison](../experiments/E080.md) used the same three sites as E067. One zebrafish copy differed in 29 of 42 triplets. All specified the same amino acids. The [review](../experiments/E081.md) keeps the original cod and eel results separate from our checks. We did not repeat the full survey.

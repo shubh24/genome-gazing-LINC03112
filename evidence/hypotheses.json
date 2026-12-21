@@ -44,7 +44,7 @@
     "topic": "Reading",
     "status": "mixed",
     "question": "Does the overlapping recipe B have a role?",
-    "assessment": "A human neuron study shows a signal near the B start. None of five additional animal sites had the standard start at the same spacing. We do not know whether B affects A or produces a separate peptide.",
+    "assessment": "A signal in human neurons suggests a start near B. Many mammals have the same key letters there. The predicted end can differ even when the start regions match. A role for B remains unknown.",
     "test": "Confirm the B start independently. Measure A when the B start changes and the amount of RNA stays the same.",
     "weakens": "No initiation at B in sensitive matched measurements would weaken both possibilities.",
     "alternative": "A may account for much of the sequence shared with B."
@@ -54,7 +54,7 @@
     "topic": "Regulation",
     "status": "open",
     "question": "Does the RNA or nearby DNA regulate DHRSX?",
-    "assessment": "The two genes are close. Most measured joins in the original nervous system evidence lead to LINC03112. A separate local effect is still possible.",
+    "assessment": "A chicken brain RNA contains A and later DHRSX sections. Most measured human nervous system joins lead to LINC03112. A local effect in some cells or species remains possible.",
     "test": "Compare DHRSX with changes that separately affect the local DNA, the RNA and the peptide.",
     "weakens": "An unchanged DHRSX response in all three comparisons would weaken the proposed link in those cells.",
     "alternative": "The genes may share a regulator."
@@ -84,7 +84,7 @@
     "topic": "Genetics",
     "status": "partial",
     "question": "Can natural changes distinguish A from B?",
-    "assessment": "Some variants change the prediction for one reading while preserving the other. We lack verified effects in carriers.",
+    "assessment": "A change at letter 114 can preserve the A amino acid and alter the B stop. Several human variants also separate the predictions. We lack verified effects in carriers.",
     "test": "Compare the RNA, products and outcomes for people with confirmed changes specific to A or B.",
     "weakens": "If both products or the RNA change together, the variant cannot isolate one reading.",
     "alternative": "A change in the RNA itself can affect both predictions."
@@ -124,7 +124,7 @@
     "topic": "Evolution",
     "status": "supported",
     "question": "Does evolution preserve the amino acid sequence of A?",
-    "assessment": "DNA spelling varies much more than the predicted 42 amino acids. The other ways to group the letters preserve fewer amino acids.",
+    "assessment": "Changes in DNA tend to preserve the amino acids of A. All 29 changed groups in one zebrafish copy preserve the amino acid. This supports sequence conservation without establishing a stable product.",
     "test": "Check the same genomic location in additional lineages and account for common ancestry.",
     "weakens": "Frequent disruptions in high quality genomes would weaken the claim.",
     "alternative": "Shared ancestry and overlapping sequence constraints can inflate apparent agreement."
@@ -134,7 +134,7 @@
     "topic": "Reading",
     "status": "open",
     "question": "Do ribosomes prefer A over B in human cells?",
-    "assessment": "The human start signal is clearer for B. In the overlap, the main solvent test had only five usable fragments. The wider comparison favored A in two samples and B in one. Preference remains open.",
+    "assessment": "An isolated sequence model favors A. In human neurons B is first on the long RNA and the signal near B was clearer. Few fragments resolved the reading frame. Preference remains open.",
     "test": "Use an independent human neural study. Check the start and the three-letter spacing for each recipe in the same samples. Measure the RNA versions.",
     "weakens": "Clear initiation and consistent spacing for B alone would weaken a preference for A.",
     "alternative": "A and B could be read at different stages."
@@ -264,9 +264,49 @@
     "topic": "Reading",
     "status": "partial",
     "question": "Do human neural ribosomes start reading near B?",
-    "assessment": "A signal occurred near B in treated neurons. It persisted under different length rules. The number of different positions is small.",
+    "assessment": "A treated neuron study gave a signal near B. Few distinct sites contributed. A low model score for B cannot exclude reading at the first available start.",
     "test": "Repeat the measurement in other human neural cell lines. Measure the B start separately from subsequent reading.",
     "weakens": "Absence in independent samples with clear control peaks and enough B-containing RNA would weaken this interpretation.",
     "alternative": "Repeated fragments or a local pause could affect the peak. A start can also occur without a stable product."
+  },
+  {
+    "id": "H028",
+    "topic": "Evolution",
+    "status": "weakened",
+    "question": "Do the Kozak sequences at A and B distinguish apes from other mammals?",
+    "assessment": "All 17 ape references with the human spacing matched both human 17-letter regions. So did 94 of 117 monkeys. The two short start signals do not separate the groups.",
+    "test": "Compare complete RNA beginnings and actual reading at both sites in apes and monkeys with the same local sequence.",
+    "weakens": "A complete monkey sequence matching both human windows at the same spacing contradicts strict specificity.",
+    "alternative": "Changes farther away, the order of the starts and the available forms of RNA could affect reading."
+  },
+  {
+    "id": "H029",
+    "topic": "Evolution",
+    "status": "supported",
+    "question": "Does the predicted end of B differ between the sampled apes and monkeys at the human spacing?",
+    "assessment": "All 17 apes in the comparison have a first B stop at letter 114 of A. None of the 117 monkeys has that stop. Five other mammals do. This is a DNA pattern in the selected references.",
+    "test": "Check additional high quality references. Compare RNA and B reading across that position in human and monkey cells with both starts.",
+    "weakens": "An early stop in a matched ape or a stop at letter 114 in a matched monkey would break the observed separation.",
+    "alternative": "One inherited change that leaves the A amino acid unchanged could explain the pattern without a function for B."
+  },
+  {
+    "id": "H030",
+    "topic": "Reading",
+    "status": "partial",
+    "question": "Does the local sequence favor recognition of A over B?",
+    "assessment": "A has one standard favorable letter and B has neither in 195 pairs. A mouse cell model ranks A higher in all pairs. These data predict recognition of isolated sites.",
+    "test": "Compare independent start measurements for the exact sequences in the same cell type. Distinguish isolated starts from their natural order.",
+    "weakens": "Equal or greater recognition of B in accurate measurements of the two isolated sequences would weaken this prediction.",
+    "alternative": "The first amino acids also constrain the sequence. On a complete RNA some ribosomes can start at B before they reach A."
+  },
+  {
+    "id": "H031",
+    "topic": "Evolution",
+    "status": "weakened",
+    "question": "Is control of the adjacent DHRSX gene the only reason A is conserved?",
+    "assessment": "A chicken RNA connects A to DHRSX. The original report also describes preserved A in fish at locations that appear to lack a nearby intact dhrsx. This weighs against a single universal role.",
+    "test": "Verify the reported fish gene losses in newer complete genomes and check the matching RNA molecules.",
+    "weakens": "Conserved A after well established loss of the local downstream gene would weaken this explanation.",
+    "alternative": "A can have a role during translation or after release, with an additional effect on DHRSX in some species."
   }
 ]

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="348" viewBox="0 0 920 348" role="img" aria-labelledby="title desc">
+<title id="title">One letter can change where B stops</title>
+<desc id="desc">Both A readings give cysteine. The same letter is also the first letter of a B triplet. It gives a stop in humans and arginine in the green monkey.</desc>
+<rect width="920" height="348" rx="16" fill="#f5f8fb"/>
+<text x="30" y="40" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="27" font-weight="700" fill="#102e44">One letter can change where B stops</text>
+<text x="30" y="71" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" fill="#435e71">Both species have the same 17 DNA letters around each start.</text>
+<text x="30" y="116" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" fill="#435e71">Species</text>
+<text x="228" y="116" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" fill="#435e71">DNA letters in A</text>
+<text x="469" y="116" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" fill="#08655a">A reads 112–114</text>
+<text x="682" y="116" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" fill="#154e89">B reads 114–116</text>
+<rect x="29" y="128" width="862" height="1" rx="0" fill="#cbd8e3"/>
+<text x="30" y="177" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" fill="#102e44">Human</text>
+<text x="240" y="177" text-anchor="middle" font-family="Menlo,Consolas,monospace" font-size="25" font-weight="700" fill="#102e44">T</text>
+<text x="279" y="177" text-anchor="middle" font-family="Menlo,Consolas,monospace" font-size="25" font-weight="700" fill="#102e44">G</text>
+<rect x="301" y="144" width="34" height="46" rx="8" fill="#ffe1d2"/>
+<text x="318" y="177" text-anchor="middle" font-family="Menlo,Consolas,monospace" font-size="25" font-weight="700" fill="#a83313">T</text>
+<text x="357" y="177" text-anchor="middle" font-family="Menlo,Consolas,monospace" font-size="25" font-weight="700" fill="#102e44">G</text>
+<text x="396" y="177" text-anchor="middle" font-family="Menlo,Consolas,monospace" font-size="25" font-weight="700" fill="#102e44">A</text>
+<rect x="456" y="145" width="194" height="46" rx="8" fill="#e0f2ee"/>
+<rect x="669" y="145" width="222" height="46" rx="8" fill="#e3edfa"/>
+<text x="470" y="176" text-anchor="start" font-family="Menlo,Consolas,monospace" font-size="21" font-weight="700" fill="#08655a">T</text>
+<text x="484" y="176" text-anchor="start" font-family="Menlo,Consolas,monospace" font-size="21" font-weight="700" fill="#08655a">G</text>
+<text x="498" y="176" text-anchor="start" font-family="Menlo,Consolas,monospace" font-size="21" font-weight="700" fill="#a83313">T</text>
+<text x="683" y="176" text-anchor="start" font-family="Menlo,Consolas,monospace" font-size="21" font-weight="700" fill="#a83313">T</text>
+<text x="697" y="176" text-anchor="start" font-family="Menlo,Consolas,monospace" font-size="21" font-weight="700" fill="#154e89">G</text>
+<text x="711" y="176" text-anchor="start" font-family="Menlo,Consolas,monospace" font-size="21" font-weight="700" fill="#154e89">A</text>
+<text x="526" y="176" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="400" fill="#08655a">cysteine</text>
+<text x="739" y="176" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="700" fill="#154e89">STOP</text>
+<text x="30" y="249" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" fill="#102e44">Green monkey</text>
+<text x="240" y="249" text-anchor="middle" font-family="Menlo,Consolas,monospace" font-size="25" font-weight="700" fill="#102e44">T</text>
+<text x="279" y="249" text-anchor="middle" font-family="Menlo,Consolas,monospace" font-size="25" font-weight="700" fill="#102e44">G</text>
+<rect x="301" y="216" width="34" height="46" rx="8" fill="#ffe1d2"/>
+<text x="318" y="249" text-anchor="middle" font-family="Menlo,Consolas,monospace" font-size="25" font-weight="700" fill="#a83313">C</text>
+<text x="357" y="249" text-anchor="middle" font-family="Menlo,Consolas,monospace" font-size="25" font-weight="700" fill="#102e44">G</text>
+<text x="396" y="249" text-anchor="middle" font-family="Menlo,Consolas,monospace" font-size="25" font-weight="700" fill="#102e44">A</text>
+<rect x="456" y="217" width="194" height="46" rx="8" fill="#e0f2ee"/>
+<rect x="669" y="217" width="222" height="46" rx="8" fill="#e3edfa"/>
+<text x="470" y="248" text-anchor="start" font-family="Menlo,Consolas,monospace" font-size="21" font-weight="700" fill="#08655a">T</text>
+<text x="484" y="248" text-anchor="start" font-family="Menlo,Consolas,monospace" font-size="21" font-weight="700" fill="#08655a">G</text>
+<text x="498" y="248" text-anchor="start" font-family="Menlo,Consolas,monospace" font-size="21" font-weight="700" fill="#a83313">C</text>
+<text x="683" y="248" text-anchor="start" font-family="Menlo,Consolas,monospace" font-size="21" font-weight="700" fill="#a83313">C</text>
+<text x="697" y="248" text-anchor="start" font-family="Menlo,Consolas,monospace" font-size="21" font-weight="700" fill="#154e89">G</text>
+<text x="711" y="248" text-anchor="start" font-family="Menlo,Consolas,monospace" font-size="21" font-weight="700" fill="#154e89">A</text>
+<text x="526" y="248" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="400" fill="#08655a">cysteine</text>
+<text x="739" y="248" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="700" fill="#154e89">arginine</text>
+<rect x="29" y="282" width="862" height="1" rx="0" fill="#cbd8e3"/>
+<text x="30" y="319" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" fill="#435e71">Letter 114 is the last letter of one A instruction and the first letter of one B instruction.</text>
+</svg>

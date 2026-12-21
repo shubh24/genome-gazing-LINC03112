@@ -1,0 +1,34 @@
+group,species,accession,build
+ape,Pan troglodytes,GCF_028858775.2,NHGRI_mPanTro3-v2.1_pri
+ape,Pan paniscus,GCF_029289425.2,NHGRI_mPanPan1-v2.1_pri
+ape,Gorilla gorilla gorilla,GCF_029281585.2,NHGRI_mGorGor1-v2.1_pri
+ape,Pongo pygmaeus,GCF_028885625.2,NHGRI_mPonPyg2-v2.1_pri
+ape,Pongo abelii,GCF_028885655.2,NHGRI_mPonAbe1-v2.1_pri
+ape,Symphalangus syndactylus,GCF_028878055.3,NHGRI_mSymSyn1-v2.1_pri
+ape,Nomascus leucogenys,GCF_006542625.1,Asia_NLE_v1
+ape,Hylobates moloch,GCF_009828535.3,HMol_V3
+ape,Hylobates pileatus,GCA_021498465.1,ASM2149846v1
+ape,Hoolock leuconedys,GCA_023748175.1,ASM2374817v1
+ape,Nomascus siki,GCA_023783065.1,ASM2378306v1
+old,Macaca mulatta,GCF_049350105.2,T2T-MMU8v2.0
+old,Macaca fascicularis,GCF_037993035.2,T2T-MFA8v1.1
+old,Macaca nemestrina,GCF_043159975.1,mMacNem.hap1
+old,Chlorocebus sabaeus,GCF_047675955.1,mChlSab1.0.hap1
+old,Cercocebus atys,GCF_000955945.1,Caty_1.0
+old,Papio anubis,GCF_008728515.1,Panubis1.0
+old,Theropithecus gelada,GCF_040869185.1,ASM4086918v1
+old,Trachypithecus francoisi,GCF_009764315.1,Tfra_2.0
+old,Rhinopithecus roxellana,GCF_007565055.1,ASM756505v1
+old,Piliocolobus tephrosceles,GCF_002776525.5,ASM277652v5
+new,Saimiri boliviensis,GCF_048565385.1,mSaiBol1.pri
+new,Aotus nancymaae,GCF_030222135.1,86718_ANA_hifiasm-v0.15.2.pri
+new,Cebus imitator,GCF_001604975.1,Cebus_imitator-1.0
+new,Sapajus apella,GCF_009761245.1,GSC_monkey_1.0
+new,Callithrix jacchus,GCF_049354715.1,calJac240_pri
+check,Gorilla gorilla gorilla,GCF_008122165.1,Kamilah_GGO_v0
+check,Pongo abelii,GCF_002880775.1,Susie_PABv2
+check,Pan paniscus,GCF_013052645.1,Mhudiblu_PPA_v0
+check,Pan troglodytes,GCF_002880755.1,Clint_PTRv2
+check,Macaca nemestrina,GCF_000956065.1,Mnem_1.0
+check,Macaca mulatta,GCF_003339765.1,Mmul_10
+check,Chlorocebus sabaeus,GCF_000409795.2,Chlorocebus_sabeus_1.1

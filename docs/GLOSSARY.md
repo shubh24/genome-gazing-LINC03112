@@ -15,6 +15,7 @@
 | Exon and join | An exon is a section retained in a processed message. A join connects two retained sections. Different messages can use the same join. |
 | Ribosome | The part of the cell that reads an RNA message to build an amino acid chain. |
 | Translation | The process of reading RNA to make that chain. The start of translation can be far from the beginning of the RNA. |
+| Kozak sequence | The letters around a possible start for a ribosome. They can affect how easily the ribosome recognizes the start. ATG in DNA corresponds to AUG in RNA. |
 | Codon and reading frame | A codon is a group of three letters. The reading frame tells us how to divide the message into these groups. |
 | A and B | A is the proposed 42-amino-acid recipe. B starts earlier and groups overlapping letters differently. It could specify 73 amino acids in humans. |
 | Peptide | A short chain of amino acids. The sequence can predict properties before anyone has measured the product. |

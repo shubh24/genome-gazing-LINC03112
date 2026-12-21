@@ -1,0 +1,10 @@
+name,sha256,source
+main.json,1102feae1fb61ac118cd7c187109b8a768a7beeb28a9fa8de82892595c3624ae,https://api.genome.ucsc.edu/getData/track?genome=hg38;track=cactus447way;chrom=chrX;start=2583950;end=2584420
+tree,c8b7793d8175987745d043e247152e32b5e3bbe8c9f4d0be8c2567abfd925468,https://hgdownload.soe.ucsc.edu/goldenPath/hg38/cactus447way/hg38.447way.nh.txt
+stree,98defafffb53ef6cb8c784e8b90f33c36eb65750a84d722091dea3e0ce9f330c,https://hgdownload.soe.ucsc.edu/goldenPath/hg38/cactus447way/hg38.447way.scientificNames.nh.txt
+multiz470way.json,bd75637c2978dcd443ee38066a2794eaa9c5def8f15be248675807383d1b0a76,https://api.genome.ucsc.edu/getData/track?genome=hg38;track=multiz470way;chrom=chrX;start=2583950;end=2584420
+cons470,364fa58d5af4d1e862a41b9feb033c8a3bab2806c7a3efe5c50c86e7e3d33080,https://raw.githubusercontent.com/ucscGenomeBrowser/kent/master/src/hg/makeDb/trackDb/human/hg38/cons470way.html
+research/evolution/region.maf,dddc4538f2b0aca9f4a4a493208119630386244b4dcf16e2e12b946892a95c9c,repository
+extended.json,9eebc2f4d6929e83fb0860b3a941bc58fde89fb077c0e5e2aabc12f88f4cbc1a,repository
+rna-pairs/locus.json,ead9a3c7d0d64810b6211c4fbe884f61a0746e84abb84d8a3248790ed3f19432,repository
+human.json,0676ea644730383724076f1a4538220f2f82188a953e7d533084e2c26e77cc7c,repository
