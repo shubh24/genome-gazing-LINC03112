@@ -1,0 +1,7 @@
+main,added,scale,n_main,n_added,pairs,main_flag,added_flag,both_flags,A_flags
+actin,ELLAVPDNYK,0.02,46,6,276,276,0,0,0
+actin,ELLAVPDNYK,0.1,46,6,276,276,6,6,0
+actin,ELLAVPDNYK,0.5,46,6,276,264,226,215,0
+ELLAVPDNYK,actin,0.02,6,46,276,276,0,0,0
+ELLAVPDNYK,actin,0.1,6,46,276,276,13,13,0
+ELLAVPDNYK,actin,0.5,6,46,276,276,229,229,0

@@ -49,7 +49,7 @@ PXD000437
 
 PXD027456 · 10.1093/braincomms/fcac103
 
-[E085](../experiments/E085.md) · [E102](../experiments/E102.md) · [E107](../experiments/E107.md)
+[E085](../experiments/E085.md) · [E102](../experiments/E102.md) · [E107](../experiments/E107.md) · [E110](../experiments/E110.md) · [E111](../experiments/E111.md) · [E112](../experiments/E112.md) · [E114](../experiments/E114.md)
 
 ## brainpellets
 
@@ -297,7 +297,7 @@ HPA-v25.1
 
 UP000005640 · UniProt-2026_04
 
-[E083](../experiments/E083.md) · [E084](../experiments/E084.md) · [E085](../experiments/E085.md) · [E090](../experiments/E090.md) · [E092](../experiments/E092.md) · [E101](../experiments/E101.md) · [E102](../experiments/E102.md) · [E105](../experiments/E105.md) · [E106](../experiments/E106.md) · [E107](../experiments/E107.md)
+[E083](../experiments/E083.md) · [E084](../experiments/E084.md) · [E085](../experiments/E085.md) · [E090](../experiments/E090.md) · [E092](../experiments/E092.md) · [E101](../experiments/E101.md) · [E102](../experiments/E102.md) · [E105](../experiments/E105.md) · [E106](../experiments/E106.md) · [E107](../experiments/E107.md) · [E110](../experiments/E110.md) · [E111](../experiments/E111.md) · [E112](../experiments/E112.md) · [E115](../experiments/E115.md)
 
 ## longmouse
 
@@ -339,13 +339,21 @@ GSE90749
 
 [E017](../experiments/E017.md)
 
+## metloss
+
+**[Fragmentation of peptides with oxidized methionine](../research/amixture/PLAN.md)**
+
+PMID:15359728 · PMC2820399
+
+[E110](../experiments/E110.md) · [E112](../experiments/E112.md)
+
 ## motorfractions
 
 **[Matched lysate and synaptic fractions from 12 human motor neuron lines](../research/aneuralfractions/METHODS.md)**
 
 PXD041543 · 10.1007/s00401-023-02611-y
 
-[E106](../experiments/E106.md)
+[E106](../experiments/E106.md) · [E110](../experiments/E110.md) · [E113](../experiments/E113.md)
 
 ## mouse
 
@@ -435,6 +443,14 @@ ENCSR404BPV · ENCSR934NHU · ENCSR198ZYJ · ENCSR069DPL
 
 [E025](../experiments/E025.md) · [E063](../experiments/E063.md)
 
+## peptidechem
+
+**[Elemental masses, chemical changes and peptide fragments](../research/aformula/README.md)**
+
+NIST-Isotopic-Compositions · Unimod:1 · Unimod:4 · Unimod:35 · Matrix-Science-Amino-Acids · Matrix-Science-Fragmentation
+
+[E110](../experiments/E110.md) · [E111](../experiments/E111.md) · [E112](../experiments/E112.md) · [E113](../experiments/E113.md) · [E115](../experiments/E115.md)
+
 ## pgp
 
 **[Long RNA comparisons using the same cell source](../research/replication/report.md)**
@@ -505,7 +521,7 @@ NC_137366.1 · NW_024704745.1 · NC_140996.1
 
 GRCh38 · UCSC-multiz100way · phyloP · Ensembl-EPO · MANE-1.5 · UCSC-refGene · rn7 · danRer11
 
-[E001](../experiments/E001.md) · [E002](../experiments/E002.md) · [E003](../experiments/E003.md) · [E004](../experiments/E004.md) · [E005](../experiments/E005.md) · [E012](../experiments/E012.md) · [E039](../experiments/E039.md) · [E058](../experiments/E058.md) · [E059](../experiments/E059.md) · [E060](../experiments/E060.md) · [E061](../experiments/E061.md) · [E062](../experiments/E062.md) · [E063](../experiments/E063.md) · [E064](../experiments/E064.md) · [E067](../experiments/E067.md) · [E068](../experiments/E068.md) · [E069](../experiments/E069.md) · [E070](../experiments/E070.md) · [E072](../experiments/E072.md) · [E073](../experiments/E073.md) · [E074](../experiments/E074.md) · [E075](../experiments/E075.md) · [E076](../experiments/E076.md) · [E078](../experiments/E078.md) · [E079](../experiments/E079.md) · [E080](../experiments/E080.md) · [E081](../experiments/E081.md) · [E082](../experiments/E082.md) · [E083](../experiments/E083.md) · [E084](../experiments/E084.md) · [E085](../experiments/E085.md) · [E086](../experiments/E086.md) · [E087](../experiments/E087.md) · [E088](../experiments/E088.md) · [E089](../experiments/E089.md) · [E090](../experiments/E090.md) · [E091](../experiments/E091.md) · [E093](../experiments/E093.md) · [E094](../experiments/E094.md) · [E095](../experiments/E095.md) · [E097](../experiments/E097.md) · [E098](../experiments/E098.md) · [E099](../experiments/E099.md) · [E100](../experiments/E100.md) · [E101](../experiments/E101.md) · [E102](../experiments/E102.md) · [E103](../experiments/E103.md) · [E104](../experiments/E104.md) · [E105](../experiments/E105.md) · [E106](../experiments/E106.md) · [E107](../experiments/E107.md) · [E109](../experiments/E109.md)
+[E001](../experiments/E001.md) · [E002](../experiments/E002.md) · [E003](../experiments/E003.md) · [E004](../experiments/E004.md) · [E005](../experiments/E005.md) · [E012](../experiments/E012.md) · [E039](../experiments/E039.md) · [E058](../experiments/E058.md) · [E059](../experiments/E059.md) · [E060](../experiments/E060.md) · [E061](../experiments/E061.md) · [E062](../experiments/E062.md) · [E063](../experiments/E063.md) · [E064](../experiments/E064.md) · [E067](../experiments/E067.md) · [E068](../experiments/E068.md) · [E069](../experiments/E069.md) · [E070](../experiments/E070.md) · [E072](../experiments/E072.md) · [E073](../experiments/E073.md) · [E074](../experiments/E074.md) · [E075](../experiments/E075.md) · [E076](../experiments/E076.md) · [E078](../experiments/E078.md) · [E079](../experiments/E079.md) · [E080](../experiments/E080.md) · [E081](../experiments/E081.md) · [E082](../experiments/E082.md) · [E083](../experiments/E083.md) · [E084](../experiments/E084.md) · [E085](../experiments/E085.md) · [E086](../experiments/E086.md) · [E087](../experiments/E087.md) · [E088](../experiments/E088.md) · [E089](../experiments/E089.md) · [E090](../experiments/E090.md) · [E091](../experiments/E091.md) · [E093](../experiments/E093.md) · [E094](../experiments/E094.md) · [E095](../experiments/E095.md) · [E097](../experiments/E097.md) · [E098](../experiments/E098.md) · [E099](../experiments/E099.md) · [E100](../experiments/E100.md) · [E101](../experiments/E101.md) · [E102](../experiments/E102.md) · [E103](../experiments/E103.md) · [E104](../experiments/E104.md) · [E105](../experiments/E105.md) · [E106](../experiments/E106.md) · [E107](../experiments/E107.md) · [E109](../experiments/E109.md) · [E110](../experiments/E110.md) · [E111](../experiments/E111.md) · [E112](../experiments/E112.md) · [E113](../experiments/E113.md) · [E114](../experiments/E114.md) · [E115](../experiments/E115.md)
 
 ## relome
 

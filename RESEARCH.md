@@ -42,6 +42,27 @@ For a [second search with Sage](experiments/E107.md), the liquid file from one E
 
 [E106](research/aneuralfractions/README.md) examined 12 human motor neuron lines in PXD041543. The 48 runs compared two fractions from each line. The mass screen retained 3,145,230 of 6,283,876 scans. Of 598 mass matches, 478 had other assignments. All 120 unassigned spectra failed the fragment test. The method retained seven of seven selected positive controls. In the broader panel, three of 14 short membrane proteins appeared in the lysate and five in the fraction enriched for nerve endings. No result places A in either fraction.
 
+## Does an actin assignment leave room for A?
+
+[E110](experiments/E110.md) explains why the mass match in E102 is exact. Add an acetyl group at the start of `MQSLISPVTK` and one oxygen on its methionine. This form of A and the unmodified actin fragment `EITALAPSTMK` have the same formula, C50H88N12O17S. Their predicted neutral mass is 1160.6111106 daltons. The small difference in [the original values](research/afractions/actin.csv) came from rounding. A third sequence, `ELLAVPDNYK`, is 0.0033713 daltons lighter. It also falls within the five parts per million search interval. The model predicts that fragments at eight of nine cuts could distinguish A from both alternatives. These predictions do not establish that either chemical change occurred in the samples.
+
+The table counts the original study assignments. Each row is a subset of the earlier mass search. The studies used different numbers for the same chemical form.
+
+| Study | All earlier mass matches | Matches for this form | Actin sequence | ELLAVPDNYK | Other assignments | Unassigned |
+|---|---:|---:|---:|---:|---:|---:|
+| [Adult brain, form 18](research/afractions/alternatives.csv) | 642 | 299 | 183 | 54 | 0 | 62 |
+| [Motor neurons, form 5](research/aneuralfractions/choices.csv) | 598 | 440 | 234 | 64 | 71 | 71 |
+
+E102 previously checked the fragments in 29 of these 299 brain spectra. E106 previously checked 73 of the 440 motor neuron spectra. These are overlapping observations. An assignment records the sequence that a study selected. Checking the smaller pieces can support that assignment. Ruling out a second peptide in the same measurement requires a separate test. Even a confirmed first piece would leave [the complete chain](hypotheses/H032.md) open.
+
+[E111](experiments/E111.md) checked 82 of the 299 brain spectra. Thirteen of the 82 overlap the 29 previously checked. Actin scored higher than A in all 54 available actin assignments. No spectrum passed for A. The [mixture screen](experiments/E112.md) reused the 82 spectra. Of these, 64 had consistent charge and mass. We found no direct signal for A that the two competing peptides could not explain in the main test. The test often missed the weaker of two known peptides in computer mixtures. It cannot exclude a small amount of A.
+
+[E113](experiments/E113.md) used the first 24 motor neuron runs for its selection. We checked 66 of 133 selected spectra from the two sample types. Twenty of these spectra overlap E106. The test accepted actin in all 22 checked actin assignments. A passed in none of the 66. Both the motor neuron and brain collections stopped early. We put the actin search on hold. Only new sequence evidence would justify another comparison.
+
+[E114](experiments/E114.md) compared the times of the 299 scans across the same 70 runs. The planned test found a group of 18 unassigned scans in eight brains near minute 189. This was when the instrument returned to the initial solvent. Seven actin assignments occurred in the same time interval. A follow-up restricted to the main separation found 11 of the 17 unassigned scans within half a minute of an actin scan in the same run. None of the other groups recurred in three brains. Timing cannot identify A.
+
+[E115](experiments/E115.md) used the same 20,414 reviewed human proteins as E085. Among 668 distinct comparable starting pieces, 507 had an exact formula match to another peptide after the two changes. Six different peptide sequences in 11 proteins had the formula of the modified A start. One of the six sequences occurs in six actins. None of the 668 comparison starts matched this particular actin formula. We chose the actin piece after seeing the assignments. These figures describe a reference list. They cannot predict which proteins a sample contains or which peptides an instrument detects.
+
 ## Could the chain extend past the stop?
 
 [E100](experiments/E100.md) found TGA at the end of all 38 earlier nonhuman sequences. [E104](research/aextension/README.md) found that all three human RNA models retain this stop. Reading through it would allow 133 amino acids. The first 17 complete triplets after the stop precede the next AUG. The main human neuron test found one read in the A frame there. A wider range gave one of six. A check of fragment beginnings gave four of 15. These calculations reuse the same reads. A search for the structure that permits insertion of selenocysteine recovered only 12 of 24 eligible control genes. There was no qualifying match in the three RNA models.

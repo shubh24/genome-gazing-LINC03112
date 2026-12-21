@@ -1,0 +1,4 @@
+time_sign,index_sign,pairs,median_gap_min,p95_gap_min,within_0_05_min,same_estimated_scan
+0,0,43190,0.110000,0.880000,13188,90
+-1,1,43190,0.224439,1.630196,5959,841
+1,-1,43190,0.030585,1.036451,27222,19808

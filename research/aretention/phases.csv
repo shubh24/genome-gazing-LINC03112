@@ -1,0 +1,10 @@
+phase,group,scans,runs,brains,min_min,median_min,max_min,max_shift_min,shifts_gt_5
+main,actin,142,70,10,50.813000,53.285500,55.458000,2.327750,0
+main,ELLAVPDNYK,54,51,10,63.212000,65.483000,67.423000,2.315000,0
+main,unassigned,17,17,9,17.841000,53.292000,71.973000,1.579500,0
+change,actin,0,0,0,,,,,0
+change,ELLAVPDNYK,0,0,0,,,,,0
+change,unassigned,0,0,0,,,,,0
+return,actin,41,22,8,186.590000,188.170000,194.260000,27.370000,3
+return,ELLAVPDNYK,0,0,0,,,,,0
+return,unassigned,45,28,9,187.690000,188.970000,192.110000,8.665000,1

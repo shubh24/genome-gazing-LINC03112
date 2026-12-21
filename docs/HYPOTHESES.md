@@ -124,3 +124,11 @@ If developing neurons make A, a direct search that includes its sequence could f
 The [cultured neuron search](../experiments/E103.md) found no intact A. The [two screens](../experiments/E101.md) of [shared neurons](../experiments/E107.md) also found no accepted fragment of A. The next test of H032 needs evidence of sensitivity to a chain that is both short and strongly water-repelling. The current controls cannot establish this.
 
 [E109](../experiments/E109.md) checked a specific prediction of H034. Linking the two cysteines changes the expected mass. No primary match appeared. The procedure recovered many chains with one cysteine. Such a chain cannot contain a bond between two of its own cysteines. A verified positive control for the bond is still necessary.
+
+## A and actin in the same measurement, 20 December 2026
+
+[H040](../hypotheses/H040.md) asks whether a spectrum assigned to an actin fragment could also contain part of A. [The mass calculation](../experiments/E110.md) gives an exact match for one modified form of the first ten amino acids of A. Two questions follow. Does A explain the smaller pieces better than the assigned sequence? Do signals specific to A remain when the other sequence explains most peaks? A match to the beginning alone cannot establish [the complete chain](../hypotheses/H032.md) or [its function](../hypotheses/H003.md).
+
+[H041](../hypotheses/H041.md) asks whether a formula match to any other peptide is unusual. That prediction weakened. In [E115](../experiments/E115.md), 507 of 668 comparable modified starting pieces had such a match. A separate question would concern the frequency of observing the particular actin fragment in the same tissue. Counts from the reference proteins cannot answer that question.
+
+The [brain comparison](../experiments/E111.md) and [motor neuron comparison](../experiments/E113.md) found no fragment pattern in favor of A. The [mixture test](../experiments/E112.md) missed weak controls. The [timing group](../experiments/E114.md) also included known actin assignments. We put the search on hold after partial retrieval. H040 remains open because we cannot exclude a weak second signal.

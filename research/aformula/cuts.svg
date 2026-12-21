@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 726" width="1100" height="726" role="img" aria-labelledby="title desc">
+<title id="title">Two peptides with equal mass give different smaller pieces</title>
+<desc id="desc">Both chains end in K. Their final three letters are VTK and TMK. The shared K was the only A match in one spectrum from human brain tissue. Actin matched nine cuts.</desc>
+<rect x="0" y="0" width="1100" height="726" rx="0" fill="#F1F5F7"/>
+<text x="40" y="54" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="37" font-weight="700" fill="#102A43">Same atoms, different chains</text>
+<text x="40" y="94" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="400" fill="#40586A">Both pieces have the formula C50H88N12O17S and a mass of 1160.6111 Da.</text>
+<rect x="26" y="122" width="1048" height="219" rx="16" fill="#FFFFFF"/>
+<text x="49" y="165" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="27" font-weight="700" fill="#102A43">Cut before the last letter. Both pieces end in K.</text>
+<text x="50" y="200" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" fill="#40586A">PREDICTION</text>
+<text x="282" y="200" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" fill="#40586A">Dashes show the cut</text>
+<text x="1039" y="200" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" fill="#40586A">Signal (m/z, charge 1)</text>
+<text x="49" y="249" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="700" fill="#102A43">Modified A</text>
+<rect x="314" y="217" width="38" height="45" rx="6" fill="#EDF2F6"/>
+<text x="333" y="249" text-anchor="middle" font-family="Courier New,monospace" font-size="29" font-weight="700" fill="#40586A">M</text>
+<rect x="362" y="217" width="38" height="45" rx="6" fill="#EDF2F6"/>
+<text x="381" y="249" text-anchor="middle" font-family="Courier New,monospace" font-size="29" font-weight="700" fill="#40586A">Q</text>
+<rect x="410" y="217" width="38" height="45" rx="6" fill="#EDF2F6"/>
+<text x="429" y="249" text-anchor="middle" font-family="Courier New,monospace" font-size="29" font-weight="700" fill="#40586A">S</text>
+<rect x="458" y="217" width="38" height="45" rx="6" fill="#EDF2F6"/>
+<text x="477" y="249" text-anchor="middle" font-family="Courier New,monospace" font-size="29" font-weight="700" fill="#40586A">L</text>
+<rect x="506" y="217" width="38" height="45" rx="6" fill="#EDF2F6"/>
+<text x="525" y="249" text-anchor="middle" font-family="Courier New,monospace" font-size="29" font-weight="700" fill="#40586A">I</text>
+<rect x="554" y="217" width="38" height="45" rx="6" fill="#EDF2F6"/>
+<text x="573" y="249" text-anchor="middle" font-family="Courier New,monospace" font-size="29" font-weight="700" fill="#40586A">S</text>
+<rect x="602" y="217" width="38" height="45" rx="6" fill="#EDF2F6"/>
+<text x="621" y="249" text-anchor="middle" font-family="Courier New,monospace" font-size="29" font-weight="700" fill="#40586A">P</text>
+<rect x="650" y="217" width="38" height="45" rx="6" fill="#EDF2F6"/>
+<text x="669" y="249" text-anchor="middle" font-family="Courier New,monospace" font-size="29" font-weight="700" fill="#40586A">V</text>
+<rect x="698" y="217" width="38" height="45" rx="6" fill="#EDF2F6"/>
+<text x="717" y="249" text-anchor="middle" font-family="Courier New,monospace" font-size="29" font-weight="700" fill="#40586A">T</text>
+<rect x="746" y="217" width="38" height="45" rx="6" fill="#D2F1E9"/>
+<text x="765" y="249" text-anchor="middle" font-family="Courier New,monospace" font-size="29" font-weight="700" fill="#125654">K</text>
+<path d="M 741 212 v54" stroke="#183D56" stroke-width="3.5" stroke-dasharray="6 4"/>
+<text x="1039" y="249" text-anchor="end" font-family="Courier New,monospace" font-size="31" font-weight="700" fill="#125654">147.1128</text>
+<text x="49" y="308" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="700" fill="#102A43">Actin</text>
+<rect x="266" y="276" width="38" height="45" rx="6" fill="#EDF2F6"/>
+<text x="285" y="308" text-anchor="middle" font-family="Courier New,monospace" font-size="29" font-weight="700" fill="#40586A">E</text>
+<rect x="314" y="276" width="38" height="45" rx="6" fill="#EDF2F6"/>
+<text x="333" y="308" text-anchor="middle" font-family="Courier New,monospace" font-size="29" font-weight="700" fill="#40586A">I</text>
+<rect x="362" y="276" width="38" height="45" rx="6" fill="#EDF2F6"/>
+<text x="381" y="308" text-anchor="middle" font-family="Courier New,monospace" font-size="29" font-weight="700" fill="#40586A">T</text>
+<rect x="410" y="276" width="38" height="45" rx="6" fill="#EDF2F6"/>
+<text x="429" y="308" text-anchor="middle" font-family="Courier New,monospace" font-size="29" font-weight="700" fill="#40586A">A</text>
+<rect x="458" y="276" width="38" height="45" rx="6" fill="#EDF2F6"/>
+<text x="477" y="308" text-anchor="middle" font-family="Courier New,monospace" font-size="29" font-weight="700" fill="#40586A">L</text>
+<rect x="506" y="276" width="38" height="45" rx="6" fill="#EDF2F6"/>
+<text x="525" y="308" text-anchor="middle" font-family="Courier New,monospace" font-size="29" font-weight="700" fill="#40586A">A</text>
+<rect x="554" y="276" width="38" height="45" rx="6" fill="#EDF2F6"/>
+<text x="573" y="308" text-anchor="middle" font-family="Courier New,monospace" font-size="29" font-weight="700" fill="#40586A">P</text>
+<rect x="602" y="276" width="38" height="45" rx="6" fill="#EDF2F6"/>
+<text x="621" y="308" text-anchor="middle" font-family="Courier New,monospace" font-size="29" font-weight="700" fill="#40586A">S</text>
+<rect x="650" y="276" width="38" height="45" rx="6" fill="#EDF2F6"/>
+<text x="669" y="308" text-anchor="middle" font-family="Courier New,monospace" font-size="29" font-weight="700" fill="#40586A">T</text>
+<rect x="698" y="276" width="38" height="45" rx="6" fill="#EDF2F6"/>
+<text x="717" y="308" text-anchor="middle" font-family="Courier New,monospace" font-size="29" font-weight="700" fill="#40586A">M</text>
+<rect x="746" y="276" width="38" height="45" rx="6" fill="#D2F1E9"/>
+<text x="765" y="308" text-anchor="middle" font-family="Courier New,monospace" font-size="29" font-weight="700" fill="#125654">K</text>
+<path d="M 741 271 v54" stroke="#183D56" stroke-width="3.5" stroke-dasharray="6 4"/>
+<text x="1039" y="308" text-anchor="end" font-family="Courier New,monospace" font-size="31" font-weight="700" fill="#125654">147.1128</text>
+<rect x="26" y="359" width="1048" height="219" rx="16" fill="#FFFFFF"/>
+<text x="49" y="402" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="27" font-weight="700" fill="#102A43">Cut three letters from the end. The pieces differ.</text>
+<text x="50" y="437" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" fill="#40586A">PREDICTION</text>
+<text x="282" y="437" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" fill="#40586A">Dashes show the cut</text>
+<text x="1039" y="437" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" fill="#40586A">Signal (m/z, charge 1)</text>
+<text x="49" y="486" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="700" fill="#102A43">Modified A</text>
+<rect x="314" y="454" width="38" height="45" rx="6" fill="#EDF2F6"/>
+<text x="333" y="486" text-anchor="middle" font-family="Courier New,monospace" font-size="29" font-weight="700" fill="#40586A">M</text>
+<rect x="362" y="454" width="38" height="45" rx="6" fill="#EDF2F6"/>
+<text x="381" y="486" text-anchor="middle" font-family="Courier New,monospace" font-size="29" font-weight="700" fill="#40586A">Q</text>
+<rect x="410" y="454" width="38" height="45" rx="6" fill="#EDF2F6"/>
+<text x="429" y="486" text-anchor="middle" font-family="Courier New,monospace" font-size="29" font-weight="700" fill="#40586A">S</text>
+<rect x="458" y="454" width="38" height="45" rx="6" fill="#EDF2F6"/>
+<text x="477" y="486" text-anchor="middle" font-family="Courier New,monospace" font-size="29" font-weight="700" fill="#40586A">L</text>
+<rect x="506" y="454" width="38" height="45" rx="6" fill="#EDF2F6"/>
+<text x="525" y="486" text-anchor="middle" font-family="Courier New,monospace" font-size="29" font-weight="700" fill="#40586A">I</text>
+<rect x="554" y="454" width="38" height="45" rx="6" fill="#EDF2F6"/>
+<text x="573" y="486" text-anchor="middle" font-family="Courier New,monospace" font-size="29" font-weight="700" fill="#40586A">S</text>
+<rect x="602" y="454" width="38" height="45" rx="6" fill="#EDF2F6"/>
+<text x="621" y="486" text-anchor="middle" font-family="Courier New,monospace" font-size="29" font-weight="700" fill="#40586A">P</text>
+<rect x="650" y="454" width="38" height="45" rx="6" fill="#D2F1E9"/>
+<text x="669" y="486" text-anchor="middle" font-family="Courier New,monospace" font-size="29" font-weight="700" fill="#125654">V</text>
+<rect x="698" y="454" width="38" height="45" rx="6" fill="#D2F1E9"/>
+<text x="717" y="486" text-anchor="middle" font-family="Courier New,monospace" font-size="29" font-weight="700" fill="#125654">T</text>
+<rect x="746" y="454" width="38" height="45" rx="6" fill="#D2F1E9"/>
+<text x="765" y="486" text-anchor="middle" font-family="Courier New,monospace" font-size="29" font-weight="700" fill="#125654">K</text>
+<path d="M 645 449 v54" stroke="#183D56" stroke-width="3.5" stroke-dasharray="6 4"/>
+<text x="1039" y="486" text-anchor="end" font-family="Courier New,monospace" font-size="31" font-weight="700" fill="#125654">347.2289</text>
+<text x="49" y="545" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="700" fill="#102A43">Actin</text>
+<rect x="266" y="513" width="38" height="45" rx="6" fill="#EDF2F6"/>
+<text x="285" y="545" text-anchor="middle" font-family="Courier New,monospace" font-size="29" font-weight="700" fill="#40586A">E</text>
+<rect x="314" y="513" width="38" height="45" rx="6" fill="#EDF2F6"/>
+<text x="333" y="545" text-anchor="middle" font-family="Courier New,monospace" font-size="29" font-weight="700" fill="#40586A">I</text>
+<rect x="362" y="513" width="38" height="45" rx="6" fill="#EDF2F6"/>
+<text x="381" y="545" text-anchor="middle" font-family="Courier New,monospace" font-size="29" font-weight="700" fill="#40586A">T</text>
+<rect x="410" y="513" width="38" height="45" rx="6" fill="#EDF2F6"/>
+<text x="429" y="545" text-anchor="middle" font-family="Courier New,monospace" font-size="29" font-weight="700" fill="#40586A">A</text>
+<rect x="458" y="513" width="38" height="45" rx="6" fill="#EDF2F6"/>
+<text x="477" y="545" text-anchor="middle" font-family="Courier New,monospace" font-size="29" font-weight="700" fill="#40586A">L</text>
+<rect x="506" y="513" width="38" height="45" rx="6" fill="#EDF2F6"/>
+<text x="525" y="545" text-anchor="middle" font-family="Courier New,monospace" font-size="29" font-weight="700" fill="#40586A">A</text>
+<rect x="554" y="513" width="38" height="45" rx="6" fill="#EDF2F6"/>
+<text x="573" y="545" text-anchor="middle" font-family="Courier New,monospace" font-size="29" font-weight="700" fill="#40586A">P</text>
+<rect x="602" y="513" width="38" height="45" rx="6" fill="#EDF2F6"/>
+<text x="621" y="545" text-anchor="middle" font-family="Courier New,monospace" font-size="29" font-weight="700" fill="#40586A">S</text>
+<rect x="650" y="513" width="38" height="45" rx="6" fill="#FDE5CC"/>
+<text x="669" y="545" text-anchor="middle" font-family="Courier New,monospace" font-size="29" font-weight="700" fill="#853B08">T</text>
+<rect x="698" y="513" width="38" height="45" rx="6" fill="#FDE5CC"/>
+<text x="717" y="545" text-anchor="middle" font-family="Courier New,monospace" font-size="29" font-weight="700" fill="#853B08">M</text>
+<rect x="746" y="513" width="38" height="45" rx="6" fill="#FDE5CC"/>
+<text x="765" y="545" text-anchor="middle" font-family="Courier New,monospace" font-size="29" font-weight="700" fill="#853B08">K</text>
+<path d="M 645 508 v54" stroke="#183D56" stroke-width="3.5" stroke-dasharray="6 4"/>
+<text x="1039" y="545" text-anchor="end" font-family="Courier New,monospace" font-size="31" font-weight="700" fill="#853B08">379.2010</text>
+<rect x="26" y="597" width="1048" height="108" rx="16" fill="#123249"/>
+<text x="49" y="631" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="700" fill="#AADDE4">OBSERVED IN ONE SPECTRUM FROM HUMAN BRAIN TISSUE   ·   E102, INDEX 5</text>
+<text x="49" y="678" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="27" font-weight="700" fill="#FFFFFF">Actin matched 9 of 10 cuts. Only the shared K matched A.</text>
+</svg>

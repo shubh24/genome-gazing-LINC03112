@@ -2198,5 +2198,115 @@
     "experiment": "E109",
     "hypothesis": "H038",
     "direction": "context"
+  },
+  {
+    "experiment": "E102",
+    "hypothesis": "H040",
+    "direction": "context"
+  },
+  {
+    "experiment": "E106",
+    "hypothesis": "H040",
+    "direction": "context"
+  },
+  {
+    "experiment": "E110",
+    "hypothesis": "H003",
+    "direction": "context"
+  },
+  {
+    "experiment": "E110",
+    "hypothesis": "H032",
+    "direction": "context"
+  },
+  {
+    "experiment": "E110",
+    "hypothesis": "H040",
+    "direction": "context"
+  },
+  {
+    "experiment": "E110",
+    "hypothesis": "H041",
+    "direction": "context"
+  },
+  {
+    "experiment": "E115",
+    "hypothesis": "H041",
+    "direction": "weakens"
+  },
+  {
+    "experiment": "E115",
+    "hypothesis": "H003",
+    "direction": "context"
+  },
+  {
+    "experiment": "E115",
+    "hypothesis": "H032",
+    "direction": "context"
+  },
+  {
+    "experiment": "E115",
+    "hypothesis": "H040",
+    "direction": "context"
+  },
+  {
+    "experiment": "E111",
+    "hypothesis": "H003",
+    "direction": "context"
+  },
+  {
+    "experiment": "E111",
+    "hypothesis": "H032",
+    "direction": "context"
+  },
+  {
+    "experiment": "E111",
+    "hypothesis": "H040",
+    "direction": "context"
+  },
+  {
+    "experiment": "E112",
+    "hypothesis": "H003",
+    "direction": "context"
+  },
+  {
+    "experiment": "E112",
+    "hypothesis": "H032",
+    "direction": "context"
+  },
+  {
+    "experiment": "E112",
+    "hypothesis": "H040",
+    "direction": "inconclusive"
+  },
+  {
+    "experiment": "E113",
+    "hypothesis": "H003",
+    "direction": "context"
+  },
+  {
+    "experiment": "E113",
+    "hypothesis": "H032",
+    "direction": "context"
+  },
+  {
+    "experiment": "E113",
+    "hypothesis": "H040",
+    "direction": "context"
+  },
+  {
+    "experiment": "E114",
+    "hypothesis": "H003",
+    "direction": "context"
+  },
+  {
+    "experiment": "E114",
+    "hypothesis": "H032",
+    "direction": "context"
+  },
+  {
+    "experiment": "E114",
+    "hypothesis": "H040",
+    "direction": "context"
   }
 ]

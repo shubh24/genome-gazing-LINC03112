@@ -758,5 +758,27 @@
       "PMC5775508"
     ],
     "source": "research/afractions/README.md"
+  },
+  {
+    "id": "peptidechem",
+    "name": "Elemental masses, chemical changes and peptide fragments",
+    "accessions": [
+      "NIST-Isotopic-Compositions",
+      "Unimod:1",
+      "Unimod:4",
+      "Unimod:35",
+      "Matrix-Science-Amino-Acids",
+      "Matrix-Science-Fragmentation"
+    ],
+    "source": "research/aformula/README.md"
+  },
+  {
+    "id": "metloss",
+    "name": "Fragmentation of peptides with oxidized methionine",
+    "accessions": [
+      "PMID:15359728",
+      "PMC2820399"
+    ],
+    "source": "research/amixture/PLAN.md"
   }
 ]

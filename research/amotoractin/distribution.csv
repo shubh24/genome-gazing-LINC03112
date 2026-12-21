@@ -1,0 +1,13 @@
+fraction,assignment,scans,runs,lines,first12
+Ly,actin,37,10,10,37
+Ly,other,32,12,12,32
+Ly,unassigned,20,10,10,20
+Ly,all,89,12,12,89
+Sy,actin,69,12,12,0
+Sy,other,32,11,11,0
+Sy,unassigned,21,10,10,0
+Sy,all,122,12,12,0
+all,actin,106,22,12,37
+all,other,64,23,12,32
+all,unassigned,41,20,12,20
+all,all,211,24,12,89

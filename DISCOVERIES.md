@@ -22,6 +22,14 @@ The [neuron culture search](experiments/E103.md) recovered 60 of 61 spectra for 
 
 [The fish check](research/pondfish/README.md) confirms the reported amino acid counts. The three printed intervals end at the first letter of the stop. Two more letters complete each sequence. [The proposed sites near the end of A](research/pondaudit/TAIL.md) are conserved, as are most other positions. No chemical interaction follows from these counts alone.
 
+## Why a modified piece of A can weigh exactly as much as an actin fragment
+
+[The atom count](experiments/E110.md) gives the same result for both pieces after two chemical changes to A. Each has 50 carbon atoms, 88 hydrogen atoms, 12 nitrogen atoms, 17 oxygen atoms and one sulfur atom. The atoms have different arrangements. The masses of smaller pieces can distinguish the two sequences. This result concerns the first ten amino acids of A. It does not show that A touches actin.
+
+In [82 brain spectra](experiments/E111.md) and [66 motor neuron spectra](experiments/E113.md), no result supported this modified piece of A. The [mixture test](experiments/E112.md) often missed a weaker second signal. We stopped retrieval early. The search for A in actin assignments is on hold.
+
+Is an exact match unusual? In a [comparison of 668 similar starting pieces](experiments/E115.md), 507 had an exact formula match to a piece of another protein after the same two changes. None of the 668 matched this particular actin formula. The earlier search led us to that actin fragment. We cannot use the same finding to calculate how surprising it was.
+
 ## A matching mass can come from another protein
 
 One [pellet spectrum](research/afractions/proxi_scores.csv) matched a possible mass for the beginning of A. The 50 strongest peaks supported one of nine cut positions in A. They supported nine of ten positions in a piece of actin. The original study also assigned this spectrum to that actin sequence. See index 5 in the [brain fraction test](experiments/E102.md).

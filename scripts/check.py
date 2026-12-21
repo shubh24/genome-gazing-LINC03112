@@ -220,3 +220,18 @@ hues9=peak_files('aintactdev','HUES9_hypothalamic')
 assert len(hues9)==2 and sum(hues9.values())==34397
 assert peak_files('abond','HUES9_hypothalamic')==hues9
 print('Repeated neural sample sets agree')
+for module in ('aformula','aactin','amixture','amotoractin','aretention','atwins'):
+    subprocess.run([sys.executable,'check.py'],cwd=root/'research'/module,check=True)
+subprocess.run([sys.executable,'draw.py','--check'],cwd=root/'research/aformula',check=True)
+# The two studies use different numbers for the same modified A fragment.
+brain_form=next(r for r in rows('afractions/forms') if r['form']=='18')
+motor_form=next(r for r in rows('aneuralfractions/forms') if r['form']=='5')
+for key in ('target','sequence','oxidized','acetylated','neutral_Da'):
+    assert brain_form[key]==motor_form[key]
+old_brain=[r for r in rows('afractions/proxi_scores') if r['form']=='18' and r['top']=='50']
+old_motor=[r for r in rows('aneuralfractions/scores') if r['form']=='5' and r['min_pct']=='1']
+assert Counter(r['assignment'] for r in old_brain)=={'unassigned':21,'other':8}
+assert Counter(r['role'] for r in old_motor)=={'unassigned':71,'alternate':2}
+assert len({r['index'] for r in old_brain})==29
+assert len({r['index'] for r in old_motor})==73
+print('Original brain and motor neuron subsets for the modified A start agree')

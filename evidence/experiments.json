@@ -2524,5 +2524,209 @@
       "research/abond/analyze_bond.py",
       "research/abond/check.py"
     ]
+  },
+  {
+    "id": "E110",
+    "topic": "Protein",
+    "kind": "model",
+    "question": "Why can the first ten amino acids of A have the same mass as a piece of actin?",
+    "method": "Count the atoms and compare predicted fragments of A with EITALAPSTMK and ELLAVPDNYK. Check separate chemical changes and both charges. Reuse the E102 and E106 assignment tables and eight selected E102 spectra.",
+    "result": "With an acetyl group at the start and an extra oxygen on methionine, the A piece and unchanged actin fragment share the formula C50H88N12O17S. The third sequence is 2.905 parts per million lighter. After allowing water and ammonia losses, 15 of 18 predicted A ions per charge distinguish A from both rivals. These span eight cuts.",
+    "limit": "These are predictions for two alternatives. They do not establish either chemical change in A. Five of the eight spectra matched A only at the shared final lysine. Three had no match. These spectra are a subset of E102.",
+    "datasets": [
+      "brainfractions",
+      "motorfractions",
+      "ref",
+      "humanproteins",
+      "peptidechem",
+      "metloss"
+    ],
+    "reports": [
+      "research/aformula/README.md",
+      "research/aformula/PLAN.md"
+    ],
+    "artifacts": [
+      "research/aformula/precursors.csv",
+      "research/aformula/fragments.csv",
+      "research/aformula/counts.csv",
+      "research/aformula/previous.csv",
+      "research/aformula/formula.py",
+      "research/aformula/check.py",
+      "research/aformula/cuts.svg",
+      "research/aformula/draw.py"
+    ]
+  },
+  {
+    "id": "E111",
+    "topic": "Protein",
+    "kind": "reanalysis",
+    "question": "Does the modified start of A explain the brain fragments better than actin?",
+    "method": "Compare the three sequences in E110 with the same 50 strongest peaks per spectrum. Check the 100 strongest peaks separately. Use E115 for additional competitors and E114 for timing.",
+    "result": "Actin scored higher than A in all 54 checked actin assignments and passed the main rule in 50. A passed in none of 82 spectra. Each spectrum had no matched cut for A or only a match to the last amino acid, shared by all three sequences.",
+    "limit": "We stopped retrieval with 82 of 299 spectra. Only 64 had consistent mass and charge. Thirteen overlap E102. The subset depends on transfer order and priorities. A weaker second peptide could escape the test.",
+    "datasets": [
+      "brainfractions",
+      "ref",
+      "peptidechem",
+      "humanproteins"
+    ],
+    "reports": [
+      "research/aactin/README.md",
+      "research/aactin/PLAN.md",
+      "research/aactin/METHODS.md"
+    ],
+    "artifacts": [
+      "research/aactin/selection.csv",
+      "research/aactin/spectra.csv",
+      "research/aactin/missing.csv",
+      "research/aactin/counts.csv",
+      "research/aactin/scores.csv",
+      "research/aactin/broader.csv",
+      "research/aactin/outliers.csv",
+      "research/aactin/phases.csv",
+      "research/aactin/overlap.csv",
+      "research/aactin/ranges.py",
+      "research/aactin/acquire.py",
+      "research/aactin/frozen.py",
+      "research/aactin/compare.py",
+      "research/aactin/additional.py",
+      "research/aactin/phases.py",
+      "research/aactin/check.py"
+    ]
+  },
+  {
+    "id": "E112",
+    "topic": "Protein",
+    "kind": "reanalysis",
+    "question": "Do any fragments support a second peptide after we exclude the signals that actin and ELLAVPDNYK can explain?",
+    "method": "Use the same 82 spectra as E111. Compare the remaining singly charged signals among the 100 strongest peaks with the modified start of A. Require three distinct cuts and evidence from both ends. Test mixtures and 499 rearrangements.",
+    "result": "The main test found no remaining A fragment in the 64 consistent spectra. This also held for the other 18. The rule detected the known peptide in all 46 consistent actin assignments and all six ELLAVPDNYK assignments.",
+    "limit": "At 10 percent relative peak height the method recovered the weaker measured pattern in only six of 276 pairs in one direction and 13 in the other. These computer mixtures reused the same spectra. They cannot establish sensitivity to A in tissue.",
+    "datasets": [
+      "brainfractions",
+      "ref",
+      "peptidechem",
+      "metloss",
+      "humanproteins"
+    ],
+    "reports": [
+      "research/amixture/README.md",
+      "research/amixture/PLAN.md",
+      "research/amixture/METHODS.md"
+    ],
+    "artifacts": [
+      "research/amixture/coverage.csv",
+      "research/amixture/inputs.csv",
+      "research/amixture/masks.csv",
+      "research/amixture/residuals.csv",
+      "research/amixture/comparison.csv",
+      "research/amixture/added.csv",
+      "research/amixture/blend.csv",
+      "research/amixture/separate.csv",
+      "research/amixture/shared_loss.csv",
+      "research/amixture/specific_ions.csv",
+      "research/amixture/specific_counts.csv",
+      "research/amixture/model.py",
+      "research/amixture/evaluate.py",
+      "research/amixture/followup.py",
+      "research/amixture/specificity.py",
+      "research/amixture/check.py"
+    ]
+  },
+  {
+    "id": "E113",
+    "topic": "Protein",
+    "kind": "reanalysis",
+    "question": "Do motor neuron spectra at the same mass support actin or the modified start of A?",
+    "method": "Revisit E106 form 5 in PXD041543. Read the first 24 of 48 runs. Compare A and seven alternative sequences with the same fragment test. Check charge and mass, other scoring rules and repeated measurements.",
+    "result": "Of 440 spectra in the full mass interval, the study assigned 234 to actin. We tested 66 spectra from ten lines. All 22 actin and 24 other assigned spectra passed for the named peptide. A passed in none. Six unassigned spectra met the stricter actin check in only three lines.",
+    "limit": "We stopped with 66 of 133 selected spectra. Only 51 had consistent mass and charge. Twenty overlap E106. Sixty came from lysates and six from the sample enriched for nerve endings. The selection cannot compare sample types or exclude a weak second signal.",
+    "datasets": [
+      "motorfractions",
+      "ref",
+      "peptidechem"
+    ],
+    "reports": [
+      "research/amotoractin/README.md",
+      "research/amotoractin/PLAN.md"
+    ],
+    "artifacts": [
+      "research/amotoractin/full_counts.csv",
+      "research/amotoractin/coverage.csv",
+      "research/amotoractin/distribution.csv",
+      "research/amotoractin/candidates.csv",
+      "research/amotoractin/sources.csv",
+      "research/amotoractin/frozen.txt",
+      "research/amotoractin/summary.csv",
+      "research/amotoractin/scores.csv",
+      "research/amotoractin/repeats.csv",
+      "research/amotoractin/earlier.csv",
+      "research/amotoractin/fetch_scans.py",
+      "research/amotoractin/extract.py",
+      "research/amotoractin/fetch_spectra.py",
+      "research/amotoractin/compare.py",
+      "research/amotoractin/check.py"
+    ]
+  },
+  {
+    "id": "E114",
+    "topic": "Protein",
+    "kind": "reanalysis",
+    "question": "Do unassigned scans form a separate group in time at the mass of the modified A start?",
+    "method": "Use all 299 scan times in the E102 mass interval. Align 70 runs with other peptides. Require a group in three brains. Check the solvent schedule and repeat the comparison during the main separation.",
+    "result": "The first group had 18 unassigned scans from eight brains near minute 189. Seven assigned actin scans also occurred in this interval. During the main separation 11 of 17 unassigned scans were near actin in the same run. No separate group occurred in three brains.",
+    "limit": "The late group occurred when the instrument returned to its starting solvent. A single reference time missed many actin assignments. We separated the two phases after seeing this result. Scan times cannot identify a sequence or exclude a mixture.",
+    "datasets": [
+      "brainfractions",
+      "ref"
+    ],
+    "reports": [
+      "research/aretention/README.md",
+      "research/aretention/PLAN.md",
+      "research/aretention/METHODS.md"
+    ],
+    "artifacts": [
+      "research/aretention/times.csv",
+      "research/aretention/alignment.csv",
+      "research/aretention/controls.csv",
+      "research/aretention/windows.csv",
+      "research/aretention/phases.csv",
+      "research/aretention/main.csv",
+      "research/aretention/main_windows.csv",
+      "research/aretention/late.csv",
+      "research/aretention/repeat_controls.csv",
+      "research/aretention/offset_control.csv",
+      "research/aretention/apex_windows.csv",
+      "research/aretention/compare.py",
+      "research/aretention/phases.py",
+      "research/aretention/check.py"
+    ]
+  },
+  {
+    "id": "E115",
+    "topic": "Protein",
+    "kind": "model",
+    "question": "How often does another human peptide share the formula of a modified start?",
+    "method": "Reuse the 20,414 reviewed human proteins from E085. Simulate cutting proteins into pieces. Select 668 different starts of ten amino acids. Apply the E110 chemical changes. Compare each with unchanged pieces of other proteins. Repeat with the E102 cutting rules.",
+    "result": "Of 668 modified starts, 507 had an exact formula match and 650 had a mass match within five parts per million. Modified A had six exact matches in 11 proteins. One of the six sequences occurred in six actins. Of the 668 comparison starts, 166 had at least six matches. None matched that particular actin formula.",
+    "limit": "The study assignments led us to this particular actin sequence before the comparison. The counts concern a reference list. They do not measure protein abundance, the probability of detecting actin or the error rate of a spectrum assignment. The overlap gives no evidence that A interacts with actin.",
+    "datasets": [
+      "humanproteins",
+      "ref",
+      "peptidechem"
+    ],
+    "reports": [
+      "research/atwins/README.md",
+      "research/atwins/PLAN.md"
+    ],
+    "artifacts": [
+      "research/atwins/starts.csv",
+      "research/atwins/counts.csv",
+      "research/atwins/candidates.csv",
+      "research/atwins/controls.csv",
+      "research/atwins/library.csv",
+      "research/atwins/twins.py",
+      "research/atwins/check.py"
+    ]
   }
 ]

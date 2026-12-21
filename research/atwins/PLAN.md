@@ -1,0 +1,8 @@
+# E115 · Plan before the reference search
+
+E110 already showed an exact elemental match between the doubly modified A start and a piece of actin. We do not know the reference frequency.
+
+1. Use the E085 reviewed human proteins. Select distinct first pieces of exactly ten standard amino acids. Require initial M, a different second amino acid, terminal K or R, and no internal K or R. Count each sequence once. Also check the group with exactly one M and no C, and the closer subset with second letter Q. Show a wider group of 9 to 11 residues, even if the ten-residue group is large.
+2. Apply an acetyl group at the start and one oxygen to the first M. Compare with plain peptides from other proteins after cutting after every K or R, including before P. Include protein ends. Require at least seven residues and at most 4,600 Da. Exclude proteins that supply the query start. Exclude the query and its isoleucine/leucine equivalents. Count exact equal elemental formulas, then all matches within 5 parts per million. Report distinct sequences. Count repeated proteins and sites separately for A.
+3. Test the frequency for similar masses within 5 percent of the modified A mass, and a second digestion allowing up to two missed cuts and fixed carbamidomethylation on C as in E102. Compare distinct query formulas to check duplication. Check A without changes and with each change alone. Check the two known competing peptides and their source proteins separately. Exclude nonstandard residues.
+4. Report descriptive reference frequencies only. This cannot estimate the rate of false assignments in spectra or test whether two proteins share a biological function.

@@ -17,7 +17,7 @@ An [earlier search of 2,059,870 human brain spectra](experiments/E091.md) also f
 | What else did we check? | Evidence |
 |---|---|
 | Could we detect pieces of A after an enzyme cut the proteins? | No piece passed in [324,394 spectra from cultured neurons and cortex](experiments/E101.md). [A second search](experiments/E107.md) reused six neuron files and missed all five membrane controls up to 42 amino acids. |
-| Could a different protein explain a mass match? | In [brain fractions](experiments/E102.md), 183 of 642 possible mass matches had assignments to an actin fragment. In [motor neurons](experiments/E106.md), 478 of 598 had other assignments. |
+| Could actin hide a piece of A? | A piece of actin and one modified form of the first ten amino acids of A have [the same chemical formula](experiments/E110.md). No spectrum passed for this piece of A in the [82 brain](experiments/E111.md) or [66 motor neuron](experiments/E113.md) spectra checked. [Mixture controls](experiments/E112.md) often missed weak signals. We stopped retrieval early and put this search [on hold](hypotheses/H040.md). |
 | Could a ribosome read past the stop signal? | [Three RNA models](experiments/E104.md) could specify 133 amino acids if this happens. The ribosome data do not establish it. |
 | Could A affect calcium pumps? | RNA for [three pump genes](experiments/E108.md) rose with RNA over A in all 12 donors. Many other genes showed the same change. This cannot identify a partner. A [simulation control](experiments/E051.md) failed to recover a known interaction. |
 

@@ -1,0 +1,13 @@
+subset,assignment,spectra,metadata_ok,earlier,A_pass,actin_pass,other_pass,A_top50,actin_top50,A_top100,actin_top100,assigned_pass,assigned_top50,assigned_top100
+first12,actin,21,17,0,0,21,0,0,18,0,18,21,18,18
+first12,other,23,20,0,0,0,23,0,0,0,0,23,17,19
+first12,unassigned,16,10,16,0,10,1,0,7,0,7,0,0,0
+first12,all,60,47,16,0,31,24,0,25,0,25,44,35,37
+extension,actin,1,1,0,0,1,0,0,1,0,1,1,1,1
+extension,other,1,1,0,0,0,1,0,0,0,0,1,1,1
+extension,unassigned,4,2,4,0,3,0,0,3,0,3,0,0,0
+extension,all,6,4,4,0,4,1,0,4,0,4,2,2,2
+all,actin,22,18,0,0,22,0,0,19,0,19,22,19,19
+all,other,24,21,0,0,0,24,0,0,0,0,24,18,20
+all,unassigned,20,12,20,0,13,1,0,10,0,10,0,0,0
+all,all,66,51,20,0,35,25,0,29,0,29,46,37,39

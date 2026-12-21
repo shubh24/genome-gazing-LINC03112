@@ -13,5 +13,6 @@
 9. **Respect missing clinical information.** Recruitment category, population frequency and a missing record cannot establish a person's health. We have no verified two-copy loss with an outcome specific to this sequence. [Health evidence](../experiments/E037.md)
 10. **Distinguish a chain from its pieces.** A study that cuts proteins before measurement cannot usually show that both ends came from the same chain. A matching mass alone cannot identify a sequence. Recovery of a reported control does not measure the fraction of molecules lost in preparation. [Neuron cultures](../experiments/E103.md)
 11. **Check the proposed stop.** RNA beyond a stop signal can remain available even when a ribosome has finished. Later starts can also produce pieces of the predicted extension. [Readthrough test](../experiments/E104.md)
+12. **Separate a mass match from a sequence assignment.** Two pieces can have the same number of atoms of each element. Their intact masses cannot distinguish them. A sequence assignment can identify the dominant piece and still miss a weaker second signal. [Actin comparison](../experiments/E110.md) · [Weak mixture controls](../experiments/E112.md)
 
 These analyses have no independent peer review. They do not establish a diagnosis or a treatment.

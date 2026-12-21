@@ -1,0 +1,13 @@
+mask,competitors,z,loss,permitted_ions,permitted_cuts,ions
+exact_plus_other,11,1,0,9,6,b1 y9 b3 y6 y4 b7 y3 b8 y2
+exact_plus_other,11,2,0,9,6,b1 y9 b3 y6 y4 b7 y3 b8 y2
+exact_plus_other,11,3,0,9,6,b1 y9 b3 y6 y4 b7 y3 b8 y2
+exact_plus_other,11,1,1,6,6,b1-CH3SOH b2-CH3SOH b5-CH3SOH b7-CH3SOH b8-CH3SOH b9-CH3SOH
+exact_plus_other,11,2,1,6,6,b1-CH3SOH b2-CH3SOH b5-CH3SOH b7-CH3SOH b8-CH3SOH b9-CH3SOH
+exact_plus_other,11,3,1,5,5,b1-CH3SOH b5-CH3SOH b7-CH3SOH b8-CH3SOH b9-CH3SOH
+near,85,1,0,2,1,b1 y9
+near,85,2,0,2,1,b1 y9
+near,85,3,0,2,1,b1 y9
+near,85,1,1,2,2,b1-CH3SOH b2-CH3SOH
+near,85,2,1,1,1,b2-CH3SOH
+near,85,3,1,0,0,-

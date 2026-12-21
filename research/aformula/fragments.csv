@@ -1,0 +1,131 @@
+variant,cut,ion,sequence,charge,loss,mz,nearest_no_loss,signed_ppm,other_no_loss_20ppm,other_with_losses_20ppm,overlapping_windows_with_losses
+A_AcOx,1,b1,M,1,none,190.0532409,actin:y3+2,267.7210,,,
+A_AcOx,1,b1,M,2,none,95.5302587,actin:y1+2,-224747.8301,,,
+A_AcOx,1,b1,M,1,CH3SOH,126.0549549,actin:b2+2,-31608.0390,,,
+A_AcOx,1,b1,M,2,CH3SOH,63.5311157,actin:b1+2,31440.6144,,,
+A_AcOx,1,y9,QSLISPVTK,1,none,972.5724227,other:b9+1,44147.9363,,,
+A_AcOx,1,y9,QSLISPVTK,2,none,486.7898496,actin:y4+1,-42229.4209,,,
+A_AcOx,2,b2,MQ,1,none,318.1118184,actin:y6+2,-1404.3592,,,
+A_AcOx,2,b2,MQ,2,none,159.5595474,other:y2+2,-24867.4736,,,
+A_AcOx,2,b2,MQ,1,CH3SOH,254.1135324,other:b5+2,37588.9796,,,
+A_AcOx,2,b2,MQ,2,CH3SOH,127.5604045,actin:b1+1,19515.9706,,,
+A_AcOx,2,y8,SLISPVTK,1,none,844.5138452,other:b8+1,9392.7582,,,
+A_AcOx,2,y8,SLISPVTK,2,none,422.7605608,other:y3+1,3449.9418,,,
+A_AcOx,3,b3,MQS,1,none,405.1438468,other:y7+2,-3549.5076,,,
+A_AcOx,3,b3,MQS,2,none,203.0755616,actin:b4+2,24805.7396,,,
+A_AcOx,3,b3,MQS,1,CH3SOH,341.1455608,actin:b3+1,8899.5769,,,
+A_AcOx,3,b3,MQS,2,CH3SOH,171.0764187,actin:b3+2,8873.3771,,,
+A_AcOx,3,y7,LISPVTK,1,none,757.4818168,actin:y7+1,-13300.4896,,,
+A_AcOx,3,y7,LISPVTK,2,none,379.2445466,actin:y3+1,-114.9097,,,
+A_AcOx,4,b4,MQSL,1,none,518.2279107,actin:y10+2,-2771.7062,,,
+A_AcOx,4,b4,MQSL,2,none,259.6175936,other:b5+2,15591.4211,,,
+A_AcOx,4,b4,MQSL,1,CH3SOH,454.2296248,other:y8+2,13249.2300,,,
+A_AcOx,4,b4,MQSL,2,CH3SOH,227.6184506,actin:y4+2,26367.3074,,,
+A_AcOx,4,y6,ISPVTK,1,none,644.3977528,other:y5+1,-12568.3023,,,
+A_AcOx,4,y6,ISPVTK,2,none,322.7025146,other:y5+2,-12548.6871,,,
+A_AcOx,5,b5,MQSLI,1,none,631.3119747,actin:y6+1,4769.2728,,,
+A_AcOx,5,b5,MQSLI,2,none,316.1596256,actin:y6+2,4761.6754,,,
+A_AcOx,5,b5,MQSLI,1,CH3SOH,567.3136888,actin:y5+1,-7100.0029,,,
+A_AcOx,5,b5,MQSLI,2,CH3SOH,284.1604826,actin:y5+2,-7087.4190,,,
+A_AcOx,5,y5,SPVTK,1,none,531.3136888,actin:b5+1,-5666.8953,,,
+A_AcOx,5,y5,SPVTK,2,none,266.1604826,actin:b5+2,-5656.1722,,,
+A_AcOx,6,b6,MQSLIS,1,none,718.3440031,other:y6+1,23697.8074,,other:y6+1-NH3,other:y6+1-NH3
+A_AcOx,6,b6,MQSLIS,2,none,359.6756398,other:b3+1,-9613.2234,,other:y6+2-NH3,other:y6+2-NH3
+A_AcOx,6,b6,MQSLIS,1,CH3SOH,654.3457172,other:y5+1,-27580.1457,,,
+A_AcOx,6,b6,MQSLIS,2,CH3SOH,327.6764968,other:y5+2,-27537.7550,,,
+A_AcOx,6,y4,PVTK,1,none,444.2816604,actin:b9+2,-3470.3999,,,
+A_AcOx,6,y4,PVTK,2,none,222.6444684,other:b4+2,-38237.0809,,,
+A_AcOx,7,b7,MQSLISP,1,none,815.3967670,actin:y8+1,3737.1801,,,
+A_AcOx,7,b7,MQSLISP,2,none,408.2020217,actin:y8+2,3732.5691,,,
+A_AcOx,7,b7,MQSLISP,1,CH3SOH,751.3984811,actin:y7+1,-5312.1525,,,
+A_AcOx,7,b7,MQSLISP,2,CH3SOH,376.2028788,actin:y7+2,-5305.0409,,,
+A_AcOx,7,y3,VTK,1,none,347.2288965,actin:b7+2,4236.6157,,,
+A_AcOx,7,y3,VTK,2,none,174.1180865,actin:b3+2,-8750.6261,,,
+A_AcOx,8,b8,MQSLISPV,1,none,914.4651809,other:y8+1,5493.0225,,,
+A_AcOx,8,b8,MQSLISPV,2,none,457.7362287,other:y8+2,5486.9786,,,
+A_AcOx,8,b8,MQSLISPV,1,CH3SOH,850.4668950,other:b8+1,2327.2682,,,
+A_AcOx,8,b8,MQSLISPV,2,CH3SOH,425.7370857,other:b8+2,2324.5151,,,
+A_AcOx,8,y2,TK,1,none,248.1604826,actin:b2+1,-20255.2358,,,
+A_AcOx,8,y2,TK,2,none,124.5838796,actin:b2+2,-20173.3528,,,
+A_AcOx,9,b9,MQSLISPVT,1,none,1015.5128594,actin:b10+1,0.0000,actin:b10+1 other:b9+1,actin:b10+1 other:b9+1,actin:y10+1-NH3 actin:b10+1 other:y9+1-NH3 other:b9+1
+A_AcOx,9,b9,MQSLISPVT,2,none,508.2600679,actin:b10+2,0.0000,actin:b10+2 other:b9+2,actin:b10+2 other:b9+2,actin:y10+2-NH3 actin:b10+2 other:y9+2-NH3 other:b9+2
+A_AcOx,9,b9,MQSLISPVT,1,CH3SOH,951.5145734,actin:y9+1,-33654.6011,,,
+A_AcOx,9,b9,MQSLISPVT,2,CH3SOH,476.2609250,actin:y4+1,-21055.5355,,,
+A_AcOx,9,y1,K,1,none,147.1128042,actin:y1+1,0.0000,actin:y1+1 other:y1+1,actin:y1+1 other:y1+1,actin:y1+1 other:y1+1
+A_AcOx,9,y1,K,2,none,74.0600403,actin:y1+2,0.0000,actin:y1+2 other:y1+2,actin:y1+2 other:y1+2,actin:y1+2 other:y1+2
+actin,1,b1,E,1,none,130.0498696,other:b1+1,0.0000,other:b1+1,other:b1+1,other:b1+1
+actin,1,b1,E,2,none,65.5285730,other:b1+2,0.0000,other:b1+2,other:b1+2,other:b1+2
+actin,1,y10,ITALAPSTMK,1,none,1032.5757940,other:y9+1,-3.2649,other:y9+1,other:y9+1,other:y9+1
+actin,1,y10,ITALAPSTMK,2,none,516.7915352,other:y9+2,-3.2618,other:y9+2,other:y9+2,other:y9+2
+actin,2,b2,EI,1,none,243.1339335,other:b2+1,0.0000,other:b2+1,other:b2+1,other:b2+1
+actin,2,b2,EI,2,none,122.0706050,other:b2+2,0.0000,other:b2+2,other:b2+2,other:b2+2
+actin,2,y9,TALAPSTMK,1,none,919.4917300,other:y8+1,-3.6665,other:y8+1,other:y8+1,other:y8+1
+actin,2,y9,TALAPSTMK,2,none,460.2495032,other:y8+2,-3.6625,other:y8+2,other:y8+2,other:y8+2
+actin,3,b3,EIT,1,none,344.1816120,A_AcOx:y3+1,8853.7111,,,
+actin,3,b3,EIT,2,none,172.5944442,A_AcOx:y3+2,8827.8755,,,
+actin,3,y8,ALAPSTMK,1,none,818.4440515,A_AcOx:b7+1,-3723.2656,,,
+actin,3,y8,ALAPSTMK,2,none,409.7256640,A_AcOx:b7+2,-3718.6889,,,
+actin,4,b4,EITA,1,none,415.2187258,A_AcOx:b7+2,-16898.8141,,,
+actin,4,b4,EITA,2,none,208.1130011,other:y3+2,21623.6715,,,
+actin,4,y7,LAPSTMK,1,none,747.4069377,other:b7+1,-12046.5910,,,
+actin,4,y7,LAPSTMK,2,none,374.2071071,other:b7+2,-12030.3777,,,
+actin,5,b5,EITAL,1,none,528.3027898,other:b5+1,-3746.4586,,,
+actin,5,b5,EITAL,2,none,264.6550331,other:b5+2,-3739.3291,,,
+actin,5,y6,APSTMK,1,none,634.3228738,other:y5+1,3114.9645,,,
+actin,5,y6,APSTMK,2,none,317.6650751,A_AcOx:b2+1,1406.3342,,,
+actin,6,b6,EITALA,1,none,599.3399036,other:b6+1,40104.7642,,,
+actin,6,b6,EITALA,2,none,300.1735900,other:y2+1,33322.5274,,,
+actin,6,y5,PSTMK,1,none,563.2857600,other:y4+1,-42677.7286,,,
+actin,6,y5,PSTMK,2,none,282.1465182,other:y4+2,-42601.5479,,,
+actin,7,b7,EITALAP,1,none,696.3926674,A_AcOx:b6+1,31521.4918,,,
+actin,7,b7,EITALAP,2,none,348.6999719,A_AcOx:y3+1,-4218.7425,,,
+actin,7,y4,STMK,1,none,466.2329961,other:y8+2,-12837.3122,,,
+actin,7,y4,STMK,2,none,233.6201363,other:b2+1,40723.3614,,,
+actin,8,b8,EITALAPS,1,none,783.4246958,other:y7+1,29332.2371,,,
+actin,8,b8,EITALAPS,2,none,392.2159861,other:y7+2,29294.5720,,,
+actin,8,y3,TMK,1,none,379.2009677,A_AcOx:y7+2,114.9229,,,
+actin,8,y3,TMK,2,none,190.1041221,A_AcOx:b1+1,-267.6493,,,
+actin,9,b9,EITALAPST,1,none,884.4723743,A_AcOx:b8+1,33910.3939,,,
+actin,9,b9,EITALAPST,2,none,442.7398254,A_AcOx:y4+1,3482.4855,,,
+actin,9,y2,MK,1,none,278.1532893,other:y4+2,-28856.9280,,,
+actin,9,y2,MK,2,none,139.5802829,A_AcOx:y1+1,53965.5111,,,
+actin,10,b10,EITALAPSTM,1,none,1015.5128594,A_AcOx:b9+1,0.0000,A_AcOx:b9+1 other:b9+1,A_AcOx:b9+1 other:b9+1,A_AcOx:b9+1 other:y9+1-NH3 other:b9+1
+actin,10,b10,EITALAPSTM,2,none,508.2600679,A_AcOx:b9+2,0.0000,A_AcOx:b9+2 other:b9+2,A_AcOx:b9+2 other:b9+2,A_AcOx:b9+2 other:y9+2-NH3 other:b9+2
+actin,10,y1,K,1,none,147.1128042,A_AcOx:y1+1,0.0000,A_AcOx:y1+1 other:y1+1,A_AcOx:y1+1 other:y1+1,A_AcOx:y1+1 other:y1+1
+actin,10,y1,K,2,none,74.0600403,A_AcOx:y1+2,0.0000,A_AcOx:y1+2 other:y1+2,A_AcOx:y1+2 other:y1+2,A_AcOx:y1+2 other:y1+2
+other,1,b1,E,1,none,130.0498696,actin:b1+1,0.0000,actin:b1+1,actin:b1+1,actin:b1+1
+other,1,b1,E,2,none,65.5285730,actin:b1+2,0.0000,actin:b1+2,actin:b1+2,actin:b1+2
+other,1,y9,LLAVPDNYK,1,none,1032.5724227,actin:y10+1,3.2650,actin:y10+1,actin:y10+1,actin:y10+1
+other,1,y9,LLAVPDNYK,2,none,516.7898496,actin:y10+2,3.2618,actin:y10+2,actin:y10+2,actin:y10+2
+other,2,b2,EL,1,none,243.1339335,actin:b2+1,0.0000,actin:b2+1,actin:b2+1,actin:b2+1
+other,2,b2,EL,2,none,122.0706050,actin:b2+2,0.0000,actin:b2+2,actin:b2+2,actin:b2+2
+other,2,y8,LAVPDNYK,1,none,919.4883587,actin:y9+1,3.6665,actin:y9+1,actin:y9+1,actin:y9+1
+other,2,y8,LAVPDNYK,2,none,460.2478176,actin:y9+2,3.6625,actin:y9+2,actin:y9+2,actin:y9+2
+other,3,b3,ELL,1,none,356.2179975,A_AcOx:b6+2,9706.5345,,,
+other,3,b3,ELL,2,none,178.6126370,A_AcOx:y3+2,-25163.6757,,,
+other,3,y7,AVPDNYK,1,none,806.4042947,A_AcOx:b7+1,11151.3199,,,
+other,3,y7,AVPDNYK,2,none,403.7057856,A_AcOx:b3+1,3562.1515,,,
+other,4,b4,ELLA,1,none,427.2551113,A_AcOx:y8+2,-10519.5944,,A_AcOx:y4+1-NH3,A_AcOx:y4+1-NH3
+other,4,b4,ELLA,2,none,214.1311939,actin:b4+2,-28105.1660,,A_AcOx:y4+2-NH3,A_AcOx:y4+2-NH3
+other,4,y6,VPDNYK,1,none,735.3671809,actin:y7+1,16372.4424,,,
+other,4,y6,VPDNYK,2,none,368.1872287,actin:y7+2,16350.0468,,,
+other,5,b5,ELLAV,1,none,526.3235252,actin:b5+1,3760.5474,,,
+other,5,b5,ELLAV,2,none,263.6654008,actin:b5+2,3753.3642,,,
+other,5,y5,PDNYK,1,none,636.2987670,actin:y6+1,-3105.2917,,,
+other,5,y5,PDNYK,2,none,318.6530217,A_AcOx:b2+1,-1698.4097,,,
+other,6,b6,ELLAVP,1,none,623.3762891,A_AcOx:b5+1,12730.1692,,,
+other,6,b6,ELLAVP,2,none,312.1917828,A_AcOx:b5+2,12709.6325,,,
+other,6,y4,DNYK,1,none,539.2460032,A_AcOx:y5+1,-14710.0105,,,
+other,6,y4,DNYK,2,none,270.1266398,A_AcOx:y5+2,-14682.5844,,,
+other,7,b7,ELLAVPD,1,none,738.4032321,actin:y7+1,12193.4808,,,
+other,7,b7,ELLAVPD,2,none,369.7052543,actin:y7+2,12176.8700,,,
+other,7,y3,NYK,1,none,424.2190601,A_AcOx:y8+2,-3438.0806,,,
+other,7,y3,NYK,2,none,212.6131683,actin:b4+2,-21165.9852,,,
+other,8,b8,ELLAVPDN,1,none,852.4461595,A_AcOx:y8+1,-9305.3553,,,
+other,8,b8,ELLAVPDN,2,none,426.7267180,A_AcOx:y8+2,-9294.3728,,,
+other,8,y2,YK,1,none,310.1761327,A_AcOx:b5+2,19290.6296,,,
+other,8,y2,YK,2,none,155.5917046,A_AcOx:b2+2,25501.6348,,,
+other,9,b9,ELLAVPDNY,1,none,1015.5094881,A_AcOx:b9+1,3.3198,A_AcOx:b9+1 actin:b10+1,A_AcOx:b9+1 actin:b10+1,A_AcOx:b9+1 actin:y10+1-NH3 actin:b10+1
+other,9,b9,ELLAVPDNY,2,none,508.2583823,A_AcOx:b9+2,3.3165,A_AcOx:b9+2 actin:b10+2,A_AcOx:b9+2 actin:b10+2,A_AcOx:b9+2 actin:y10+2-NH3 actin:b10+2
+other,9,y1,K,1,none,147.1128042,A_AcOx:y1+1,0.0000,A_AcOx:y1+1 actin:y1+1,A_AcOx:y1+1 actin:y1+1,A_AcOx:y1+1 actin:y1+1
+other,9,y1,K,2,none,74.0600403,A_AcOx:y1+2,0.0000,A_AcOx:y1+2 actin:y1+2,A_AcOx:y1+2 actin:y1+2,A_AcOx:y1+2 actin:y1+2

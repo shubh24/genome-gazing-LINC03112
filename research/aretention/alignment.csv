@@ -1,0 +1,2 @@
+runs,training_peptides,min_per_run,median_per_run,max_per_run,held_peptides,held_run_medians,raw_median_min,raw_p95_min,aligned_median_min,aligned_p95_min,T_min
+70,4736,2105,3890.000000,4278,1173,64988,0.542000,1.758000,0.070750,0.387500,0.500000

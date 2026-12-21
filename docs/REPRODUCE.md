@@ -185,3 +185,11 @@ The [published protein tables](../research/aintact/METHODS.md) and [direct spect
 - [E103](../research/aintactdev/METHODS.md) uses PXD008795 neural peak lists. Its adult supplement covers assignments only. [E109](../research/abond/README.md) reuses the two hypothalamic files. Keep the settings for cysteine separate.
 - [E104](../research/aextension/METHODS.md) requires the earlier RNA and ribosome inputs for a full run. The structure scan uses Infernal 1.1.5 and five Rfam models. [E105](../research/adeep/METHODS.md) uses a C++17 compiler and two new fish assemblies. The offline checks use the saved tables.
 - [E108](../research/apumps/README.md) uses the same GSE67528 data as E014 and E045. The original calculation uses Python 3.12 or later.
+
+## Actin and the modified start of A
+
+[E110](../research/aformula/README.md) uses the saved forms and counts from E102 and E106. Its formula check needs no downloads. The brain study calls the modified start form 18. The motor neuron test calls it form 5. Both use a mass window of five parts per million. Keep the original assignments separate from the new scores.
+
+The earlier [brain fragment table](../research/afractions/proxi_scores.csv) has 29 distinct spectra for this form. The [motor neuron table](../research/aneuralfractions/scores.csv) has 73. Each table repeats spectra under two scoring rules. The repository check verifies the overlap counts using the original primary rule.
+
+The [brain selection](../research/aactin/METHODS.md) specifies how to obtain the recorded 82 spectra from the 299 scan entries. The [mixture test](../research/amixture/METHODS.md) uses those same 82. The [time comparison](../research/aretention/METHODS.md) requires the 299 scan entries only. The [motor neuron comparison](../research/amotoractin/README.md) uses the first 24 runs and a saved selection of 66 spectra. The timing of an interrupted transfer cannot reproduce a sample. Use the saved selections. The [reference comparison](../research/atwins/README.md) gives the source and release of the protein list. All six offline checks use only saved tables.

@@ -388,5 +388,25 @@
     "test": "First check for A and each candidate pump in the same cells and membrane. Then test whether transport changes with A while accounting for the amount of each pump.",
     "weakens": "Unchanged transport in a sensitive test with A and the proposed pump in the same membrane would weaken that interaction.",
     "alternative": "Many proteins can increase as neurons develop. A could act elsewhere or affect no calcium pump."
+  },
+  {
+    "id": "H040",
+    "topic": "Protein",
+    "status": "open",
+    "question": "Could a spectrum assigned to actin also contain the beginning of A?",
+    "assessment": "The main mixture test found no separate signal for the modified start of A in 64 brain spectra with consistent mass and charge. The test often missed a weaker peptide in control mixtures. Coverage was partial. The question remains open and this search is on hold.",
+    "test": "Reopen the search if a new measurement identifies fragments specific to A. Check whether controls can detect a weak second peptide. Seek a separate part of A or both ends of the intact chain.",
+    "weakens": "Failure to find a second signal when controls show that a small amount of A would be visible would weaken this explanation for the tested spectra.",
+    "alternative": "Actin or a different peptide can explain the observed fragments. Other peaks can come from noise or unrelated molecules."
+  },
+  {
+    "id": "H041",
+    "topic": "Protein",
+    "status": "weakened",
+    "question": "Is a match to another human peptide by formula unusual for a modified start like A?",
+    "assessment": "After the same two chemical changes, 507 of 668 comparable starting pieces had an exact formula match to another human peptide. Six distinct sequences in the main comparison matched the modified start of A. One occurred in six actins.",
+    "test": "Compare the frequency of matching a named protein in a reference panel defined before the search. Account for the abundance of the protein and the way the samples were prepared.",
+    "weakens": "Frequent exact matches in the same comparison group weaken the claim that matching at least one known peptide is unusual.",
+    "alternative": "Many short sequences have the same elemental composition. A formula match by itself gives no evidence of a shared biological function."
   }
 ]
