@@ -97,3 +97,7 @@ A short match could not distinguish two join positions. We added a longer join t
 ## 20 December 2026 — Research guide
 
 We indexed the existing reports, including failed controls and calculations on shared data. [Stable question IDs](../hypotheses/README.md) link to [analysis IDs](../experiments/README.md) and [source groups](REFERENCES.md). The [technical overview](../RESEARCH.md) preserves the previous front page. This change adds navigation and verification. It adds no biological observations.
+
+## 20 December 2026 — Table audit and sample overlap
+
+We added [E057](../experiments/E057.md) for the earlier check of 24 GSE180240 count tables. We also [matched all 24](../research/synthesis/overlap.csv) to the SRP328685 records used in [E006](../experiments/E006.md). [E007](../experiments/E007.md) sampled parts of two zero-hour ribosome files from this study. Neither came from the six-hour treatment or its solvent control. The summaries lack fragment positions. The preference for A or B remains open. This is a metadata check. We added no independent biological samples.

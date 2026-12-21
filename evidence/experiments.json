@@ -1108,5 +1108,28 @@
       "research/synthesis/atlas_totals.csv",
       "research/synthesis/model.csv"
     ]
+  },
+  {
+    "id": "E057",
+    "topic": "Reading",
+    "kind": "review",
+    "question": "Can the GSE180240 tables locate the start of reading?",
+    "method": "Check all 24 count tables for fragment positions. Match the public sample labels to SRP328685 and compare the runs with the early human screen.",
+    "result": "All 12 RNA and 12 ribosome tables give totals without fragment positions. All 24 match the study indexed in E006. E007 sampled parts of two zero-hour ribosome files.",
+    "limit": "The same study has a second archive name. This audit adds no independent biological observations. The treatment and control reads still need a position check.",
+    "datasets": [
+      "original",
+      "primate"
+    ],
+    "reports": [
+      "research/synthesis/METHODS.md",
+      "research/synthesis/README.md"
+    ],
+    "artifacts": [
+      "research/synthesis/availability.py",
+      "research/synthesis/tables.csv",
+      "research/synthesis/overlap.py",
+      "research/synthesis/overlap.csv"
+    ]
   }
 ]

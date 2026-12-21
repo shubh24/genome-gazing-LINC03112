@@ -110,7 +110,7 @@ A is a proposed sequence of 42 amino acids. Its 129 DNA letters include the stop
 
 ## Questions from this review
 
-First check [where ribosomes start in human neurons](research/synthesis/README.md#what-could-change-our-conclusion). Check the original reads from GSE180240 for A and B separately. The published tables lack positions. Verify that each start has enough data before comparing them.
+First check [where ribosomes start in human neurons](research/synthesis/README.md#what-could-change-our-conclusion). Check the original reads from GSE180240 for A and B separately. The [24 published tables](experiments/E057.md) lack positions. All match samples in SRP328685. The early human screen sampled parts of two zero-hour files. Verify that each start has enough data before comparing them.
 
 In parallel, look for complete RNA molecules from matched stages in additional donors. Require the beginning, all 129 letters and the join to the final section. Retain the [natural loss tests](research/copyloss/README.md) for cases with verified genotypes and outcomes. Further partner simulations have lower priority until a known interaction passes the control.
 

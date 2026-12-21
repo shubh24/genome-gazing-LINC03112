@@ -50,3 +50,19 @@ git diff -- '*.csv'
 ```
 
 [availability.py](availability.py) verifies both file hashes. It checks all 19,972 transcript entries and all listed exons on X and Y for overlap with 2,584,026 to 2,584,154. It checks all 24 count tables in the second archive. Each has 79,885 feature rows and five summary rows. Each row has a label and a count. Neither table set can identify which translation start is active. We did not process new raw ribosome reads in this analysis.
+
+## Check which public tables reuse earlier data
+
+Can the summary tables locate the start of reading? We would need positions for the ribosome fragments. The file audit above found counts for whole features only. A label and a count do not give the location of each fragment.
+
+We also checked whether the 24 tables belong to a study already used here. A shared public sample accession would identify overlap. We used the [earlier ENA metadata fields](../history/early.md) and the archived GSE180240 table names. No genome alignment is necessary for this test. Use the same shell and temporary directory as above.
+
+```sh
+curl -fsSL 'https://www.ebi.ac.uk/ena/portal/api/filereport?accession=SRP328685&result=read_run&fields=run_accession,study_accession,sample_accession,experiment_title,sample_title,sample_alias,library_strategy,scientific_name&format=tsv' -o "$work/SRP328685.tsv"
+python3 overlap.py "$work/SRP328685.tsv"
+python3 check.py
+```
+
+[overlap.py](overlap.py) compares the public sample accessions and assay labels in [tables.csv](tables.csv) with the [ENA study](https://www.ebi.ac.uk/ena/browser/view/SRP328685). It requires unique run accessions and one match per table. All 24 matched. We excluded none. The SHA-256 digest of the sorted run, project, sample alias and title fields was `e9f8c4519546df5ebabc9d2b64cc1435cdad272df3b798509ff00406528c4f3c`. The script uses tab separators and one newline per row.
+
+The [eight groups](overlap.csv) each contain three runs. The [earlier run index](../../human71/report.md) used this study. The [early pause screen](../../rawcheck/runs.csv) sampled parts of two human files. Both came from the zero-hour ribosome group. Neither came from the six-hour treatment or its solvent control. The labels in the table preserve the archive spelling. They describe treatments and sampling times. They do not represent developmental stages or independent donors. We inspected no new raw reads. This check cannot establish or exclude translation of A or B.

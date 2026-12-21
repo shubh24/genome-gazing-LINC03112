@@ -718,5 +718,20 @@
     "experiment": "E056",
     "hypothesis": "H014",
     "direction": "inconclusive"
+  },
+  {
+    "experiment": "E057",
+    "hypothesis": "H014",
+    "direction": "inconclusive"
+  },
+  {
+    "experiment": "E057",
+    "hypothesis": "H023",
+    "direction": "context"
+  },
+  {
+    "experiment": "E057",
+    "hypothesis": "H017",
+    "direction": "context"
   }
 ]

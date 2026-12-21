@@ -36,6 +36,8 @@ The upstream start could divert ribosomes from A. It could also produce a second
 
 The [start comparison](../research/synthesis/starts.csv) gives a further prediction. A complete RNA that starts between B and A can supply A without the B start. Neither robust RNA start in this first section lies between B and A. The shortest organoid model could be incomplete. The longest model also contains a possible earlier start for a 26 amino acid sequence. No data here show that a ribosome uses it.
 
+The [GSE180240 audit](../experiments/E057.md) leaves the human comparison open. Its 24 summary tables lack individual positions. The study also appears as SRP328685 in the earlier screen. An analysis of the original treatment and control reads would reuse the study.
+
 Seek data that distinguish initiation at each start and show the three-letter spacing of ribosomes in the overlap. Compare A translation per RNA molecule with and without the B start. A separate B product requires evidence specific to B. The conservation test must account for constraints on A and shared ancestry.
 
 ## 6. The RNA itself or nearby DNA has a function

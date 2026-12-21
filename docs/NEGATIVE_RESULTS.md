@@ -20,6 +20,7 @@ A failed control limits what a method can tell us. A comparison with too few obs
 |---|---|
 | [Break down 71 studies](../experiments/E006.md) and [assign reading frames](../experiments/E010.md) | No study-level breakdown. Only five distinct sequences passed the separate human check. |
 | [Repeat the 3% to 79% change](../experiments/E013.md) | No informative neuron reads in the matched ENCODE files. The [short join](../experiments/E015.md) can miss a change in the beginning. |
+| [Locate the start of reading](../experiments/E057.md) | The 24 summary tables lack positions. Two earlier partial files came from the same study. The original treatment and control reads remain to be checked. |
 | [Compare RNA removal](../experiments/E026.md) | No screened sample supplied enough marker reads to measure an effect. |
 | [Identify an animal loss](../experiments/E039.md) | A newer reference resolved the zebra finch stop. A search near the correct gene recovered the chicken sequence. |
 | [Identify a person missing both copies](../experiments/E036.md) | Two overlapping calls might describe one sample. Neither establishes a verified loss with an outcome. |

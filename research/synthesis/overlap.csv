@@ -1,0 +1,9 @@
+type,condition_as_listed,tables_matched_to_runs,earlier_partial_files
+RNA,0h_KCl,3,0
+RNA,6h_KCl,3,0
+RNA,6h_KCl_DMSO,3,0
+RNA,6h_KCl_Harringtonin,3,0
+Ribo,0h_KCl,3,2
+Ribo,6h_KCl,3,0
+Ribo,6h_KCl_DMSO,3,0
+Ribo,6h_KCl_Harringtonin,3,0

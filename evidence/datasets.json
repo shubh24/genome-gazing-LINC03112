@@ -35,9 +35,11 @@
   },
   {
     "id": "primate",
-    "name": "Small human and macaque file samples",
+    "name": "Human neuron study and early macaque file sample",
     "accessions": [
       "SRP328685",
+      "GSE180240",
+      "PRJNA747247",
       "ERP111066"
     ],
     "source": "research/history/early.md"

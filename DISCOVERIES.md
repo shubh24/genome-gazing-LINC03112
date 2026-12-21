@@ -36,4 +36,4 @@ A sarcolipin model came near almost 16 of 18 positions on a pump. On average, it
 
 A study of [48 samples from four cell lines](experiments/E054.md) had enough measurements in one line to compare the two main RNA starts. Between days 6 and 12, all three repeats shifted towards the start linked to the recipe. We selected this interval after seeing the data.
 
-In [two other studies](experiments/E055.md), the signal over A increased by about the same amount as the next 169 letters. The cell may change its use of an entire first section. A measurement of the beginning cannot establish [where the ribosome begins reading](experiments/E056.md).
+In [two other studies](experiments/E055.md), the signal over A increased by about the same amount as the next 169 letters. The cell may change its use of an entire first section. A measurement of the beginning cannot establish [where the ribosome begins reading](experiments/E056.md). The [GSE180240 summary tables](experiments/E057.md) also lack these positions.

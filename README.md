@@ -16,7 +16,7 @@ One human study found two versions of the RNA message from LINC03112. One contai
 
 **The large change comes from one donor.** In [12 other donors](experiments/E014.md), neurons had more RNA over the 129 letters. They also had more RNA over the part that both versions share. Those short reads cannot tell us how much the share of complete versions changed. [See the replication tests](research/replication_summary.md).
 
-**A clue about the mechanism.** A [study of RNA beginnings](experiments/E054.md) found a shift towards the start linked to the recipe. Only one of four cell lines had enough data. We still need to learn [where the ribosome starts reading](experiments/E056.md).
+**A clue about the mechanism.** A [study of RNA beginnings](experiments/E054.md) found a shift towards the start linked to the recipe. Only one of four cell lines had enough data. We still need to learn [where the ribosome starts reading](experiments/E056.md). [The 24 public count tables](experiments/E057.md) lack the positions needed for that test.
 
 ## What does the evidence support?
 

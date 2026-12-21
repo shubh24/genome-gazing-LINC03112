@@ -134,8 +134,8 @@
     "topic": "Reading",
     "status": "open",
     "question": "Do ribosomes prefer A over B in human cells?",
-    "assessment": "There are too few reliable observations to compare the two readings by cell type.",
-    "test": "Check starting positions and the three-letter spacing in independent samples with enough reads.",
+    "assessment": "There are too few reliable observations to compare the two readings by cell type. The GSE180240 tables do not give fragment positions.",
+    "test": "Compare the original treatment and control reads at both starts. Check the three-letter spacing and the number of usable reads. Confirm any difference in an independent study.",
     "weakens": "Clear initiation and consistent spacing for B alone would weaken a preference for A.",
     "alternative": "A and B could be read at different stages."
   },

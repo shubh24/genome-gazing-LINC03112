@@ -63,3 +63,14 @@ for row in widths:
             assert a<b and c>d
 assert [int(r['X_tags'])+int(r['Y_tags']) for r in read('atlas_totals')]==[358,571,94,4]
 print('RNA coverage, candidate starts and FANTOM5 checks passed')
+
+overlap=read('overlap')
+assert len(overlap)==len({(r['type'],r['condition_as_listed']) for r in overlap})==8
+assert all(int(r['tables_matched_to_runs'])==3 for r in overlap)
+for kind in ['RNA','Ribo']:
+    assert sum(int(r['tables_matched_to_runs']) for r in overlap if r['type']==kind)==sum(t['type']==kind for t in tables)
+with open('../../rawcheck/runs.csv') as f:
+    early=[r for r in csv.DictReader(f) if r['species']=='Homo sapiens' and int(r['bytes'])<int(r['expected_bytes'])]
+assert sum(int(r['earlier_partial_files']) for r in overlap)==len(early)==2
+assert [(r['type'],r['condition_as_listed']) for r in overlap if int(r['earlier_partial_files'])]==[('Ribo','0h_KCl')]
+print('GSE180240 study overlap check passed')

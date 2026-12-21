@@ -241,7 +241,7 @@ PMC10842930
 
 Genome-Gazing-25 · SRP048825 · SRP071232 · SRP071235 · SRP109126 · SRP328685 · SRP524765
 
-[E001](../experiments/E001.md) · [E005](../experiments/E005.md) · [E006](../experiments/E006.md)
+[E001](../experiments/E001.md) · [E005](../experiments/E005.md) · [E006](../experiments/E006.md) · [E057](../experiments/E057.md)
 
 ## other
 
@@ -269,11 +269,11 @@ ENCSR676IWT · ENCSR257JBF · GSE245324
 
 ## primate
 
-**[Small human and macaque file samples](../research/history/early.md)**
+**[Human neuron study and early macaque file sample](../research/history/early.md)**
 
-SRP328685 · ERP111066
+SRP328685 · GSE180240 · PRJNA747247 · ERP111066
 
-[E007](../experiments/E007.md)
+[E007](../experiments/E007.md) · [E057](../experiments/E057.md)
 
 ## pump
 
