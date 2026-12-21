@@ -1,0 +1,6 @@
+source,bytes,sha256,url
+short.tsv.gz,36870,07bd369e43cf212d5b4884e02cec4e3fa25e35f3c276be9ff48192cff9a42952,"https://rest.uniprot.org/uniprotkb/stream?format=tsv&compressed=true&fields=accession,gene_primary,length,protein_existence,ft_transmem,cc_subcellular_location,sequence&query=%28proteome%3AUP000005640%29%20AND%20%28reviewed%3Atrue%29%20AND%20%28length%3A%5B30%20TO%2090%5D%29"
+human.fasta.gz,12830535,4d15a4f2c5ed0eba1fa20b82ed4dcbcb7891510ff22bb874cbf51204311e1ece,https://rest.uniprot.org/uniprotkb/stream?format=fasta&compressed=true&query=proteome%3AUP000005640%20AND%20reviewed%3Atrue&includeIsoform=true
+gencode.fa.gz,10215114,7f7a3806158652fb0650e8db30f6b3c9d1361fb470e646397cfb84ca87d4580f,https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_21/gencode.v21.pc_translations.fa.gz
+tissue.zip,5293680,b001903da23f802c8dfbd1b6b3a8c20b831fedd4932f4bb721b06622d83ae60b,https://v25.proteinatlas.org/download/tsv/rna_tissue_consensus.tsv.zip
+txt/peptides.txt,250344403,c9abb02d45eb2d512fc3c7ed4f49a2eb9a23143a5ce4f5fbf9a1361c2f1fd284,https://ftp.pride.ebi.ac.uk/pride/data/archive/2018/01/PXD005445/MaxQuant_Output.zip

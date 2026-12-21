@@ -46,6 +46,8 @@ We checked that idea in computer models. The answer changed when we rotated the 
 
 ## 5. What would settle the question?
 
-First, look for the complete RNA versions in additional people at matching stages. Next, find evidence that cells produce the finished peptide. Finally, separate any effect of the peptide from the effect of reading the RNA. These are three different questions.
+A ribosome can release a chain inside the cell. The chain could stay in a membrane there. In a [human brain study](research/aprotein/README.md), 100 measurements matched the expected mass of A. None had enough matching pieces to identify it.
+
+We want to check developing neurons next. First we need to see whether the test can detect other tiny membrane proteins. If we find [the complete chain](hypotheses/H032.md), we still need to check whether it has [a function after release](hypotheses/H003.md).
 
 [Explore the evidence](MAP.md) · [See the open tests](ROADMAP.md)

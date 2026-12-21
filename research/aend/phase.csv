@@ -1,0 +1,4 @@
+run,prefix_records,group,anchor,genes,unique_inserts,unique_in_genes,ambiguous,p0,p1,p2,collapsed0,collapsed1,collapsed2
+SRR5680918,625507,other_autosomes,28,15144,8069,1407,93,449,317,539,447,317,538
+SRR5680918,625507,other_autosomes,21,15144,8069,1425,127,482,331,539,453,325,538
+SRR5680918,625507,chr19,28,1187,8069,81,1,25,22,27,25,22,27

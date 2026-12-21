@@ -201,3 +201,5 @@ for module in ('initiation','initiation/audit','startfactors','turnover','animal
     subprocess.run([sys.executable,'check.py'],cwd=root/'research'/module,check=True)
 for module in ('kozak_mammals','kozak_apes','kozak_outgroups','kozak_measure','kozak'):
     subprocess.run([sys.executable,'check.py'],cwd=root/'research'/module,check=True)
+for module in ('aend','acontrols','aidentity','aintact','amembrane','aneural','aprotein','framepost'):
+    subprocess.run([sys.executable,'check.py'],cwd=root/'research'/module,check=True)

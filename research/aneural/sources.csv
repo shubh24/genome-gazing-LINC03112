@@ -1,0 +1,8 @@
+file,bytes,sha256,url
+stable2.xlsx,5240682,4eba791f42657416acf02d62eedb9e0fbdc2e59d77118333c5f5fd04907f6c43,https://static-content.springer.com/esm/art%3A10.1038%2Fs41593-022-01164-9/MediaObjects/41593_2022_1164_MOESM3_ESM.xlsx
+prenatal_cortex_mqpar.xml,24386,9a4100d2a03e3ea001da0fa6cacae5805981df2e6f06e15e999a20822db1bb23,https://ftp.pride.ebi.ac.uk/pride/data/archive/2022/09/PXD035950/prenatal_cortex_mqpar.xml
+prenatal_cortex_reference_ORFs.fa,46580641,30120aee7ce2f0a8944700a3027bd8427f06dbf47602be38fe5cc60b0eab197f,https://ftp.pride.ebi.ac.uk/pride/data/archive/2022/09/PXD035950/prenatal_cortex_reference_ORFs.fa
+adult_cortex_mqpar.xml,24782,008a7397fcbf6fa5c3a984c94509546c5301fd0daa668c1aee0d310c26cb43cc,https://ftp.pride.ebi.ac.uk/pride/data/archive/2022/09/PXD035950/adult_cortex_mqpar.xml
+adult_cortex_reference_ORFs.fa,35471709,d56530d371be3451e7c8ad06c9611cb38fc0794712c807473e97017446f5880a,https://ftp.pride.ebi.ac.uk/pride/data/archive/2022/09/PXD035950/adult_cortex_reference_ORFs.fa
+NGN2_mqpar.xml,24979,4ec91cebae75001ff05cbdb85244d54766bbefc262aaf565271605577bbb5669,https://ftp.pride.ebi.ac.uk/pride/data/archive/2022/09/PXD035950/NGN2_mqpar.xml
+NGN2_reference_ORFs.fa,38933926,8e9a0f4c3c5e635959f7f8d37873075c79591c688153815968ed0ea272529a74,https://ftp.pride.ebi.ac.uk/pride/data/archive/2022/09/PXD035950/NGN2_reference_ORFs.fa

@@ -1,0 +1,9 @@
+# Does an intact form of A appear in published human brain protein measurements?
+
+20 December 2026. Exploratory. We know the previous catalog and spectrum results (E040–E047). We have read the new study methods and inspected its table headings.
+
+- Use the two published protein tables in [PMC12173667](https://pmc.ncbi.nlm.nih.gov/articles/PMC12173667/). These are alternative summaries from the same human brain study. Do not add the counts as independent samples. Only use the protein and mass fields. Do not retain participant information.
+- Compare the 42-amino-acid A prediction with each reported form. Report an exact full-length row separately from a longer row containing the sequence. Compare with and without distinguishing isoleucine from leucine. Check both ends separately and any shared run of eight residues. Verify the recovered sequence lengths against the annotated coordinates.
+- Use the expected neutral mass of unmodified A, and a window of 15 parts per million on each side, the precursor tolerance in the paper. As secondary checks include addition of an acetyl group, one oxygen or both, and loss of the first methionine with or without acetylation. These are mass alternatives. They do not predict that any particular form occurs. A similar mass alone does not identify A.
+- As controls, search for the known 40- and 42-amino-acid amyloid beta sequences from the APP protein. Check simulated A entries, including modifications and a longer protein. Count short forms and membrane-like segments similar to A. Check whether the authors' search library can be verified to include A.
+- If a candidate matches the complete sequence, verify competition and spectra before interpreting it. Absence from the reported tables cannot exclude A in a sample. Avoid claims about secretion, function or neural development.

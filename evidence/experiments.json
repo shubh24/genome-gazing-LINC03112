@@ -1747,5 +1747,401 @@
     "artifacts": [
       "research/kozak/birds_fish.csv"
     ]
+  },
+  {
+    "id": "E082",
+    "topic": "Protein",
+    "kind": "reanalysis",
+    "question": "Does the longer prediction establish a start before A?",
+    "method": "Map the E040 prediction to GRCh38. Check possible starts in the A reading frame in three RNA models from E056.",
+    "result": "The 60-amino-acid prediction begins with CCG. Its first ATG is at A. None of the three models has an earlier ATG or a start one letter from ATG in the same uninterrupted frame.",
+    "limit": "The entry may have an incomplete beginning. These records cannot establish the start used by a ribosome.",
+    "datasets": [
+      "ref",
+      "cao",
+      "atlas",
+      "orglong"
+    ],
+    "reports": [
+      "research/aidentity/README.md",
+      "research/aidentity/METHODS.md",
+      "research/aidentity/PLAN.md"
+    ],
+    "artifacts": [
+      "research/aidentity/mapping.csv",
+      "research/aidentity/models.csv",
+      "research/aidentity/sources.csv",
+      "research/aidentity/identity.py",
+      "research/aidentity/check.py"
+    ]
+  },
+  {
+    "id": "E083",
+    "topic": "Protein",
+    "kind": "comparison",
+    "question": "Which predicted fragments could distinguish the start and end of A?",
+    "method": "Compare the two predicted chains after cutting with trypsin. Reuse E040 protein lists and check all 455 human reference sequences.",
+    "result": "Only the 42-amino-acid prediction gives the separate ten-letter first fragment. Both chains share the final eight letters. Each A fragment mapped only to the corresponding X and Y positions in genomic DNA.",
+    "limit": "This checks possible sources of a future measurement. RNA joins and protein processing could change the interpretation. No peptide was detected in this test.",
+    "datasets": [
+      "ref",
+      "cao",
+      "humanproteins"
+    ],
+    "reports": [
+      "research/aidentity/README.md",
+      "research/aidentity/METHODS.md",
+      "research/aidentity/PLAN.md"
+    ],
+    "artifacts": [
+      "research/aidentity/boundaries.csv",
+      "research/aidentity/catalogs.csv",
+      "research/aidentity/genome.csv",
+      "research/aidentity/totals.csv",
+      "research/aidentity/targets.txt",
+      "research/aidentity/sources.csv",
+      "research/aidentity/identity.py",
+      "research/aidentity/genome.cpp",
+      "research/aidentity/check.py"
+    ]
+  },
+  {
+    "id": "E084",
+    "topic": "Protein",
+    "kind": "control",
+    "question": "How often did a separate human brain study detect known short membrane proteins?",
+    "method": "Check 111,456 published peptides in seven regional pools against GENCODE and UniProt. Require protein evidence, an independent brain RNA signal and a specific fragment.",
+    "result": "Six of 14 proteins of 30 to 60 amino acids with one membrane segment had a specific fragment. Four had at least two. Five of 14 proteins without an annotated segment had a specific fragment.",
+    "limit": "The study library omitted A and pTUNAR. Protein amounts in these samples are unknown. The counts cannot estimate sensitivity for A or validate the E042 and E043 searches.",
+    "datasets": [
+      "brainpools",
+      "humanproteins",
+      "gencode21",
+      "hpatissue",
+      "ref"
+    ],
+    "reports": [
+      "research/acontrols/README.md",
+      "research/acontrols/METHODS.md",
+      "research/acontrols/PLAN.md"
+    ],
+    "artifacts": [
+      "research/acontrols/summary.csv",
+      "research/acontrols/controls.csv",
+      "research/acontrols/matches.csv",
+      "research/acontrols/target.csv",
+      "research/acontrols/counts.csv",
+      "research/acontrols/inputs.csv",
+      "research/acontrols/analyse.py",
+      "research/acontrols/check.py"
+    ]
+  },
+  {
+    "id": "E085",
+    "topic": "Protein",
+    "kind": "screen",
+    "question": "Do brain fractions contain reported fragments of A or other short membrane proteins?",
+    "method": "Search assignments in six pellets and a final liquid from ten brains. Check specific fragments of 149 membrane proteins. Compare a separate protein summary.",
+    "result": "No A fragment matched 42,108 usable rows. Pellets contained specific fragments for 27 controls. One control appeared in the liquid. The shortest positive membrane reference had 55 amino acids.",
+    "limit": "The current reviewed reference lacks A. The second study reports protein totals. These comparisons do not establish release, enrichment or the location of A.",
+    "datasets": [
+      "brainfractions",
+      "brainpellets",
+      "humanproteins",
+      "ref"
+    ],
+    "reports": [
+      "research/amembrane/README.md",
+      "research/amembrane/METHODS.md",
+      "research/amembrane/PLAN.md"
+    ],
+    "artifacts": [
+      "research/amembrane/counts.csv",
+      "research/amembrane/controls.csv",
+      "research/amembrane/span.csv",
+      "research/amembrane/sources.csv",
+      "research/amembrane/scan.py",
+      "research/amembrane/fetch.py",
+      "research/amembrane/check.py"
+    ]
+  },
+  {
+    "id": "E086",
+    "topic": "Protein",
+    "kind": "review",
+    "question": "Could protein searches in developing brain and cultured neurons identify A?",
+    "method": "Check three search libraries and the published assignments from the study that also supplied the E058 ribosome data. Test exact sequences and equivalent masses for isoleucine and leucine.",
+    "result": "All 2,927 reported assignments matched entries in their respective search lists. Among 236,186 list entries, none contained A or a complete expected fragment. No listed sequence of 32 to 52 amino acids had a segment as strongly water-repelling as the proposed anchor of A.",
+    "limit": "A was missing from the candidate lists. We did not reprocess the spectra. A partial match in a separate table of 3,331 assignments came from a different gene.",
+    "datasets": [
+      "duffyms",
+      "ref"
+    ],
+    "reports": [
+      "research/aneural/README.md",
+      "research/aneural/METHODS.md",
+      "research/aneural/PLAN.md"
+    ],
+    "artifacts": [
+      "research/aneural/matches.csv",
+      "research/aneural/controls.csv",
+      "research/aneural/searches.csv",
+      "research/aneural/short_match.csv",
+      "research/aneural/loci.csv",
+      "research/aneural/TUNAR.csv",
+      "research/aneural/sources.csv",
+      "research/aneural/screen.py",
+      "research/aneural/fetch.py",
+      "research/aneural/check.py"
+    ]
+  },
+  {
+    "id": "E087",
+    "topic": "Reading",
+    "kind": "reanalysis",
+    "question": "Do the human neuron reads place a ribosome beyond the B stop in A?",
+    "method": "Reanalyse six GSE180240 libraries from E058 to E060. Check the estimated reading position at A codons 40 to 42 under two length rules. Test recovery of ideal fragments.",
+    "result": "Neither length rule placed a ribosome at those three codons in any frame. The main processing rules retained 70 of 72 ideal fragments there.",
+    "limit": "One longer treated fragment near the boundary depended on the assumed position. The few observations cannot rule out completion or show a specific pause.",
+    "datasets": [
+      "primate",
+      "ref"
+    ],
+    "reports": [
+      "research/aend/README.md",
+      "research/aend/METHODS.md",
+      "research/aend/PLAN.md"
+    ],
+    "artifacts": [
+      "research/aend/neurons.csv",
+      "research/aend/windows.csv",
+      "research/aend/recovery.csv",
+      "research/aend/inputs.csv",
+      "research/aend/ends.py",
+      "research/aend/check.py"
+    ]
+  },
+  {
+    "id": "E088",
+    "topic": "Reading",
+    "kind": "reanalysis",
+    "question": "Do the earlier human stem cell and neural samples show reading at the end of A?",
+    "method": "Extend the E010 GSE100007 search in two libraries per stage. Check complete matching fragments and count distinct marker groups under the earlier calibration.",
+    "result": "One group in the second precursor sample could fit codons 40 to 42 under the earlier rule. No other sample repeated this result. Four similar copies added no independent support.",
+    "limit": "The position calibration failed additional checks in E089. The group cannot verify reading at the end of A or a finished product.",
+    "datasets": [
+      "hesc",
+      "ref"
+    ],
+    "reports": [
+      "research/aend/README.md",
+      "research/aend/METHODS.md",
+      "research/aend/PLAN.md"
+    ],
+    "artifacts": [
+      "research/aend/development.csv",
+      "research/aend/stages.csv",
+      "research/aend/anchors.csv",
+      "research/aend/copies.csv",
+      "research/aend/inputs.csv",
+      "research/aend/ends.py",
+      "research/aend/check.py"
+    ]
+  },
+  {
+    "id": "E089",
+    "topic": "Reading",
+    "kind": "control",
+    "question": "Can known genes verify the precursor position estimate?",
+    "method": "Audit the E010 control for 28-base inserts in the same precursor file as E088. Count distinct positions and check 15,144 known genes outside chromosome 19.",
+    "result": "One CAPNS1 site supplied 74 of 112 reads in the leading frame. None matched all 28 letters there. Counting distinct sites gave 39 of 90. The additional comparison gave 539 of 1,305.",
+    "limit": "Both checks failed. This limits one position estimate in one sample. It cannot establish whether a ribosome reached the end of A.",
+    "datasets": [
+      "hesc",
+      "ref"
+    ],
+    "reports": [
+      "research/aend/README.md",
+      "research/aend/METHODS.md",
+      "research/aend/PLAN.md"
+    ],
+    "artifacts": [
+      "research/aend/phase.csv",
+      "research/aend/influence.csv",
+      "research/aend/known.csv",
+      "research/aend/controls_sha.csv",
+      "research/aend/control.py",
+      "research/aend/check.py"
+    ]
+  },
+  {
+    "id": "E090",
+    "topic": "Protein",
+    "kind": "screen",
+    "question": "Do two published tables of intact human brain protein forms identify A?",
+    "method": "Search overlapping tables from 103 brains. Compare sequences, intact masses, additional possible forms and controls for length and the membrane segment predicted in E004.",
+    "result": "None of 8,302 distinct forms matched A. Both amyloid beta controls matched. A close mass under an additional assumption belonged to a different MAP2 sequence.",
+    "limit": "The tables omit 3,480 other study forms. Library inclusion of A is unknown. E091 checks processed spectra from this study with A explicitly included.",
+    "datasets": [
+      "cortexforms",
+      "ref",
+      "humanproteins"
+    ],
+    "reports": [
+      "research/aintact/README.md",
+      "research/aintact/METHODS.md",
+      "research/aintact/PLAN.md"
+    ],
+    "artifacts": [
+      "research/aintact/summary.csv",
+      "research/aintact/controls.csv",
+      "research/aintact/matches.csv",
+      "research/aintact/masses.csv",
+      "research/aintact/windows.csv",
+      "research/aintact/inventory.csv",
+      "research/aintact/review.py",
+      "research/aintact/fetch.py",
+      "research/aintact/check.py"
+    ]
+  },
+  {
+    "id": "E091",
+    "topic": "Protein",
+    "kind": "screen",
+    "question": "Do the processed brain spectra identify intact A when we include it in the search?",
+    "method": "Search all 2,059,870 spectra in the 204 TopRepo files for this study. Include 1,088,886 spectra without a protein assignment. Require the intact mass, at least six distinct cuts and evidence from both ends.",
+    "result": "100 spectra matched the mass of unmodified A. An acetyl group, added oxygen and both changes gave 75, 53 and 36 mass matches respectively. The four forms gave 264 matches in total. No spectrum passed the fragment test. The highest score was three cuts.",
+    "limit": "The deposit lists 206 instrument files. TopRepo supplies 204 processed files. The same material underlies E090. The search could miss a rare chain or one with different changes.",
+    "datasets": [
+      "cortexforms",
+      "toprepo",
+      "ref"
+    ],
+    "reports": [
+      "research/aprotein/README.md",
+      "research/aprotein/PLAN.md",
+      "research/aprotein/METHODS.md"
+    ],
+    "artifacts": [
+      "research/aprotein/source.csv",
+      "research/aprotein/chunks.csv",
+      "research/aprotein/summary.csv",
+      "research/aprotein/cut_counts.csv",
+      "research/aprotein/best.csv",
+      "research/aprotein/fetch.py",
+      "research/aprotein/screen.py",
+      "research/aprotein/check.py"
+    ]
+  },
+  {
+    "id": "E092",
+    "topic": "Protein",
+    "kind": "control",
+    "question": "How often does the fragment test recover two known short chains?",
+    "method": "Reuse E091 spectra in each mass window. Check records assigned to the exact unmodified amyloid beta 40 and 42 sequences against the original fragment rule.",
+    "result": "The rule recovered 392 of 2,935 exact assignments for amyloid beta 40 and 868 of 9,372 for amyloid beta 42.",
+    "limit": "These counts describe spectra within the mass windows. The controls differ from A in physical properties. They cannot estimate the chance of detecting A.",
+    "datasets": [
+      "cortexforms",
+      "toprepo",
+      "humanproteins"
+    ],
+    "reports": [
+      "research/aprotein/CONTROL.md",
+      "research/aprotein/METHODS.md"
+    ],
+    "artifacts": [
+      "research/aprotein/control_eval.csv",
+      "research/aprotein/control_eval.py",
+      "research/aprotein/summary.csv",
+      "research/aprotein/check.py"
+    ]
+  },
+  {
+    "id": "E093",
+    "topic": "Protein",
+    "kind": "comparison",
+    "question": "Can other proteins explain the strongest fragment matches for A?",
+    "method": "Compare every E091 spectrum with at least two matching cuts for a form of A against the reported assignment. Check precursor intensities and shared peaks.",
+    "result": "Neurogranin matched six and eight cuts where A matched three and two. An amyloid precursor fragment matched ten where the oxygen form of A matched two.",
+    "limit": "This exploratory check reuses the same three spectra. Multiple molecules can contribute to one spectrum. A stronger alternative cannot rule out a smaller contribution from A.",
+    "datasets": [
+      "cortexforms",
+      "toprepo",
+      "ref"
+    ],
+    "reports": [
+      "research/aprotein/COMPETITION.md",
+      "research/aprotein/METHODS.md"
+    ],
+    "artifacts": [
+      "research/aprotein/competition.csv",
+      "research/aprotein/competition.py",
+      "research/aprotein/best.csv",
+      "research/aprotein/check.py"
+    ]
+  },
+  {
+    "id": "E094",
+    "topic": "Protein",
+    "kind": "control",
+    "question": "Could chance matches or a different mass tolerance change the result?",
+    "method": "Reuse E091. Vary the fragment tolerance and reduce the minimum to four cuts with evidence from both directions. Test 999 internal shuffles per form across all its compatible spectra.",
+    "result": "No form passed either rule at 10, 15 or 25 parts per million. For unmodified A, 168 of 999 shuffles matched at least three cuts somewhere in the same 100 spectra.",
+    "limit": "The check accounts for selection of the best spectrum for each form. It cannot estimate protein abundance or establish an error rate across all possible proteins.",
+    "datasets": [
+      "cortexforms",
+      "toprepo",
+      "ref"
+    ],
+    "reports": [
+      "research/aprotein/SENSITIVITY.md",
+      "research/aprotein/METHODS.md"
+    ],
+    "artifacts": [
+      "research/aprotein/sensitivity.csv",
+      "research/aprotein/sensitivity.py",
+      "research/aprotein/permutation.csv",
+      "research/aprotein/permutation.py",
+      "research/aprotein/check.py"
+    ]
+  },
+  {
+    "id": "E095",
+    "topic": "Evolution",
+    "kind": "comparison",
+    "question": "Did earlier PhyloCSF predictions cover the reading frame of A?",
+    "method": "Check 73,812 and 51,479 rows in two GRCh38 prediction tables. Count complete groups of three on the matching strand and in the matching reading frame.",
+    "result": "Both tables include regions covering all 42 amino acid instructions of A in frame. The best matching rank was 15,033. One B match covered its first 23 groups before the overlap.",
+    "limit": "The X and Y copies share sequence. The table versions reuse data. This cannot establish exact boundaries, earlier manual review, actual translation or the B stop.",
+    "datasets": [
+      "ref",
+      "phylocsf"
+    ],
+    "reports": [
+      "research/framepost/README.md"
+    ],
+    "artifacts": [
+      "research/framepost/regions.csv",
+      "research/framepost/sources.csv",
+      "research/framepost/scan.py",
+      "research/framepost/check.py"
+    ]
+  },
+  {
+    "id": "E096",
+    "topic": "Evolution",
+    "kind": "review",
+    "question": "Can the reported Relome pattern establish how cells read A?",
+    "method": "Review the project description and preprint metadata to interpret a public report about model predictions near the A stop.",
+    "result": "The model predicts dependencies between DNA positions. We did not reproduce the reported map or verify the claim that 150 of 333 strong links in one region began at the stop.",
+    "limit": "The exact browser view, reference coordinates, filters and link threshold remain necessary. Model predictions cannot establish physical contact, translation or a finished peptide.",
+    "datasets": [
+      "relome"
+    ],
+    "reports": [
+      "research/framepost/RELOME.md"
+    ],
+    "artifacts": []
   }
 ]

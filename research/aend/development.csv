@@ -1,0 +1,13 @@
+run,stage,threshold,reads,full_tag_reads,passing,possible_late_A,possible_end_A,all_end_A
+SRR5680913,stem,60,0,0,0,0,0,0
+SRR5680913,stem,50,0,0,0,0,0,0
+SRR5680914,stem,60,0,0,0,0,0,0
+SRR5680914,stem,50,0,0,0,0,0,0
+SRR5680917,precursor,60,16,12,0,0,0,0
+SRR5680917,precursor,50,16,12,3,1,0,0
+SRR5680918,precursor,60,17,7,2,2,1,1
+SRR5680918,precursor,50,17,7,5,5,1,1
+SRR5680921,neuron,60,2,2,0,0,0,0
+SRR5680921,neuron,50,2,2,0,0,0,0
+SRR5680922,neuron,60,30,26,0,0,0,0
+SRR5680922,neuron,50,30,26,2,0,0,0

@@ -1,0 +1,4 @@
+source,reference_ORFs,table_rows,exact_id_sequence_matches,min_peptide_length,max_peptide_mass_Da
+prenatal_cortex,98410,1007,1007,7,4600
+adult_cortex,53326,912,912,7,4600
+NGN2,84450,1008,1008,7,4600

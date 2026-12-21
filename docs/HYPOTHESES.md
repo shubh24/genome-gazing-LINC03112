@@ -103,3 +103,9 @@ A [developmental change in whole zebrafish](../hypotheses/H026.md) is compatible
 - [H028](../hypotheses/H028.md) weakened. Exact matches in monkeys contradict a start sequence unique to apes. In [H030](../hypotheses/H030.md) the two local checks favor A. They cannot settle [which reading human cells use](../hypotheses/H014.md).
 - [H029](../hypotheses/H029.md) has support for a specific sequence pattern at the human spacing. The first B stop distinguishes these apes and monkeys. The stop also occurs in five other mammals. Keep the function of [B](../hypotheses/H005.md) open to several explanations.
 - [H031](../hypotheses/H031.md) separates a universal explanation through DHRSX from a possible effect on that gene in some cells. The first is weaker. The second remains open. [Chicken and zebrafish](../experiments/E080.md) help check the conservation of A independently of a human B start.
+
+## Does the complete chain exist in human cells?
+
+[H032](../hypotheses/H032.md) asks whether we can identify intact A. [H003](../hypotheses/H003.md) asks whether the released chain has a function. Both remain open. The [direct brain search](../research/aprotein/README.md) found no convincing match. The rule also missed most spectra assigned to [known controls](../research/aprotein/CONTROL.md).
+
+If developing neurons make A, a direct search that includes its sequence could find evidence at both ends. A [shared end fragment](../experiments/E083.md) alone cannot identify the whole chain. For [H004](../hypotheses/H004.md), an effect while the ribosome reads A remains possible even if a complete product also exists.

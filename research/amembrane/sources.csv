@@ -1,0 +1,6 @@
+input,bytes,sha256,source
+results.zip,47370908,ca21878dd7bc22da2980181ea0572d3b6c116107730569498ce889b6df0b5fbf,https://ftp.pride.ebi.ac.uk/pride/data/archive/2022/05/PXD027456/txt.zip
+mq.xml,39428,7ef76cc0c9cd9a9d77cbffcc22c11f74f8c39e7827944b198e4880d424e11227,https://ftp.pride.ebi.ac.uk/pride/data/archive/2022/05/PXD027456/mqpar_txt.txt
+hig.xlsx,999602,8a2d71371cf957990c81815a035e5bd8e124e4dbab30b7093ba0a645527808cc,https://ftp.pride.ebi.ac.uk/pride/data/archive/2019/09/PXD014376/Higginbotham2019-idsum.dquan.xlsx
+ref.gz,7505116,97e06262e2679f9541d1b10245f480f1cd82e00a79e2c99db032e6669dd5b48d,https://rest.uniprot.org/uniprotkb/stream?query=%28proteome%3AUP000005640%29%20AND%20%28reviewed%3Atrue%29&format=fasta&compressed=true
+short.tsv,90190,73ad501c7b5b4cd40be145aa94e7e912a5400f50c4076ca442c2300d75744f95,"https://rest.uniprot.org/uniprotkb/stream?query=%28proteome%3AUP000005640%29%20AND%20%28reviewed%3Atrue%29%20AND%20%28length%3A%5B1%20TO%20100%5D%29&fields=accession,gene_primary,length,ft_transmem,protein_name&format=tsv"

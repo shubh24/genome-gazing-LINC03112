@@ -1,0 +1,4 @@
+model,chr,bases_before_A,previous_stop_A_offset,in_frame_triplets,ATG,near_ATG,minus54_triplet,translated_extension,contains_full_extension
+PB.107472.768,chrX,457,-60,19,0,0,CCG,APRPAPPRAPRPPARPAGA,1
+PB.145791.1,chrX,225,-60,19,0,0,CCG,APRPAPPRAPRPPARPAGA,1
+PB.152461.1,chrY,33,outside_model,11,0,0,outside_model,APRPPARPAGA,0

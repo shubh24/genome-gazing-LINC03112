@@ -1,0 +1,13 @@
+table,size,forms,scorable,at_least_A,max_KD_mean,example_max
+S1,all,6124,6115,0,2.0842,PET117_2
+S1,length42,142,142,0,1.5474,APP_88
+S1,30_to_55,2786,2786,0,1.6526,HSPD1_2
+S2,all,7510,7505,0,2.3105,NDUFA3_1
+S2,length42,180,180,0,1.5474,APP_88
+S2,30_to_55,3392,3392,0,1.6526,HSPD1_2
+shared,all,5332,5328,0,2.0842,PET117_2
+shared,length42,122,122,0,1.5474,APP_88
+shared,30_to_55,2379,2379,0,1.6526,HSPD1_2
+union,all,8302,8292,0,2.3105,NDUFA3_1
+union,length42,200,200,0,1.5474,APP_88
+union,30_to_55,3799,3799,0,1.6526,HSPD1_2

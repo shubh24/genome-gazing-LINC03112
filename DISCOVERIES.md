@@ -2,6 +2,10 @@
 
 [Home](README.md) · [All analyses](experiments/README.md) · [Detailed log](docs/LOG.md)
 
+## A matching mass can come from another protein
+
+The strongest match for unchanged A in the [brain search](research/aprotein/README.md) had fragments consistent with three cuts along A. The same measurement supported six cuts along a known brain protein, [neurogranin](research/aprotein/COMPETITION.md). Only one possible cut in A remained after removing shared peaks. No spectrum identified the complete A chain. The [control check](research/aprotein/CONTROL.md) showed how easily the rule could miss a real peptide.
+
 ## Mammals can share both starts and differ at the B stop
 
 In [195 complete comparisons](research/kozak/README.md), 94 monkey references matched the human 17 letters at both starts. None of the 117 monkeys had the same predicted B stop. All 17 apes did. Five other mammals did too. The [diagram](research/kozak/overlap.svg) shows how one DNA letter can preserve A and change B. [Bird and fish DNA](experiments/E080.md) preserves A to a high degree without the exact human B start.

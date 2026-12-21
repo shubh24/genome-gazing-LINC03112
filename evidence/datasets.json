@@ -577,5 +577,104 @@
       "10.1038/s41598-020-73307-6"
     ],
     "source": "research/kozak/README.md"
+  },
+  {
+    "id": "humanproteins",
+    "name": "Reviewed human proteins and alternative forms in UniProt",
+    "accessions": [
+      "UP000005640",
+      "UniProt-2026_04"
+    ],
+    "source": "research/acontrols/METHODS.md"
+  },
+  {
+    "id": "gencode21",
+    "name": "Protein sequences used for the adult brain pool study",
+    "accessions": [
+      "GENCODE-v21"
+    ],
+    "source": "research/acontrols/METHODS.md"
+  },
+  {
+    "id": "hpatissue",
+    "name": "Human Protein Atlas tissue RNA reference",
+    "accessions": [
+      "HPA-v25.1"
+    ],
+    "source": "research/acontrols/METHODS.md"
+  },
+  {
+    "id": "brainpools",
+    "name": "Carlyle and colleagues, seven adult human brain region pools",
+    "accessions": [
+      "PXD005445",
+      "PMC5894337"
+    ],
+    "source": "research/acontrols/METHODS.md"
+  },
+  {
+    "id": "brainfractions",
+    "name": "Human brain pellets and soluble fractions from ten brains",
+    "accessions": [
+      "PXD027456",
+      "10.1093/braincomms/fcac103"
+    ],
+    "source": "research/amembrane/METHODS.md"
+  },
+  {
+    "id": "brainpellets",
+    "name": "Higginbotham and colleagues, human brain protein summaries",
+    "accessions": [
+      "PXD014376",
+      "10.3390/proteomes7030030"
+    ],
+    "source": "research/amembrane/METHODS.md"
+  },
+  {
+    "id": "duffyms",
+    "name": "Duffy and colleagues, prenatal brain, adult brain and neuron protein searches",
+    "accessions": [
+      "PXD035950",
+      "PMC10198132",
+      "10.1038/s41593-022-01164-9"
+    ],
+    "source": "research/aneural/METHODS.md"
+  },
+  {
+    "id": "cortexforms",
+    "name": "Fulcher and colleagues, intact protein forms from 103 human brains",
+    "accessions": [
+      "MSV000093728",
+      "PMC12173667",
+      "10.1016/j.mcpro.2025.100983"
+    ],
+    "source": "research/aintact/METHODS.md"
+  },
+  {
+    "id": "toprepo",
+    "name": "TopRepo Human processed spectra for the same brain study as cortexforms",
+    "accessions": [
+      "TopRepo-Human-v1.2.0",
+      "333b1d6d5ba66c84053be8c598f42caca053bf6a"
+    ],
+    "source": "research/aprotein/METHODS.md"
+  },
+  {
+    "id": "phylocsf",
+    "name": "Broad Institute human PhyloCSF candidate coding regions",
+    "accessions": [
+      "PCCRs.H_sapiens.hg38.GENCODE23",
+      "PCCRs.H_sapiens.hg38.GENCODE27"
+    ],
+    "source": "research/framepost/README.md"
+  },
+  {
+    "id": "relome",
+    "name": "Relome Browser and preprint metadata for a reported model prediction",
+    "accessions": [
+      "relome.org",
+      "10.64898/2026.10.15.759350"
+    ],
+    "source": "research/framepost/RELOME.md"
   }
 ]

@@ -1,0 +1,5 @@
+source,rows,unique_ORF_ID,X_or_Y,A_overlap,short32_52
+Prenatal Brain,1007,1007,41,0,13
+Adult Brain,912,912,26,0,6
+NGN2 Neurons,1008,1008,43,0,32
+Re-analysis of Johnson et al.,3331,3331,120,0,10

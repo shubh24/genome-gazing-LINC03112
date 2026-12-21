@@ -1,0 +1,4 @@
+feature,chrom,strand,start1,end1,phase
+exon,chrX,-,2583843,2584210,.
+CDS,chrX,-,2584026,2584208,0
+three_prime_UTR,chrX,-,2583843,2584025,.

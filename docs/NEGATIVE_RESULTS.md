@@ -35,3 +35,7 @@ A failed control limits what a method can tell us. A comparison with too few obs
 | [Detect a peptide](../experiments/E042.md) | Known proteins explained the initial candidates better. The [brain search](../experiments/E046.md) could miss a tiny peptide. |
 | [Use pTUNAR as a positive control](../experiments/E043.md) | The samples lack an independent confirmed measurement. [One control hit](../experiments/E047.md) failed a tighter check. |
 | [Fit the pump in a computer](../experiments/E048.md) | Two online attempts gave no model. Local scores depended on the selected structure. |
+| [Place the ribosome near the end of A](../experiments/E088.md) | One precursor fragment passed the first check. The [additional frame controls](../experiments/E089.md) failed. |
+| [Check neural protein lists](../experiments/E086.md) | All three lists omitted the predicted A sequence and its expected fragments. Published assignments cannot exclude A. |
+| [Identify intact A](../experiments/E091.md) | No spectrum passed. Within the expected mass ranges the rule recovered only [392 of 2,935 and 868 of 9,372](../experiments/E092.md) spectra assigned to the two unmodified control peptides. |
+| [Explain the closest matches](../experiments/E093.md) | Other proteins explained more cuts. [168 of 999 rearranged sequences](../experiments/E094.md) also matched at least three cuts somewhere in the 100 spectra. |

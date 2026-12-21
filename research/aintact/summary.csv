@@ -1,0 +1,5 @@
+table,forms,genes,accessions,distinct_chains,SwissProt,VarSplic,TrEMBL,APP_beta40,APP_beta42
+S1,6124,836,884,4719,5437,447,240,3,5
+S2,7510,952,1003,5854,6649,572,289,4,6
+shared,5332,783,825,4240,4732,391,209,2,5
+union,8302,995,1052,6317,7354,628,320,5,6

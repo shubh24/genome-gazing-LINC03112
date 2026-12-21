@@ -1,0 +1,3 @@
+gencode,rows,bytes,sha256,source
+23,73812,29569546,a7305bd4dc9fddb0d335dafbeb22b1cb8261eae851adf5433dbca0c270cc84b0,https://data.broadinstitute.org/compbio1/PhyloCSF_Candidate_Coding_Regions/PCCRs.H_sapiens.hg38.GENCODE23.txt.gz
+27,51479,18149258,a9098553ba442d1191fd4c130f1ad22af67dddb5e67581ee8a2bbcdaf43c1c6c,https://data.broadinstitute.org/compbio1/PhyloCSF_Candidate_Coding_Regions/PCCRs.H_sapiens.hg38.GENCODE27.txt.gz

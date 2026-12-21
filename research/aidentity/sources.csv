@@ -1,0 +1,6 @@
+source,url,bytes,sha256
+reviewed,https://rest.uniprot.org/uniprotkb/stream?format=fasta&compressed=true&query=proteome%3AUP000005640%20AND%20reviewed%3Atrue&includeIsoform=true,12830535,4d15a4f2c5ed0eba1fa20b82ed4dcbcb7891510ff22bb874cbf51204311e1ece
+GTEx,https://zenodo.org/records/10417233/files/GTEx_StringTie_proteins_dedup.fa.gz?download=1,225290960,71accd8bf40a1b597c5b5d7574a6914f8a93a6170f999e7e4b2ef6886b55dc79
+hg38,https://hgdownload.soe.ucsc.edu/goldenPath/hg38/bigZips/hg38.2bit,835393456,1f67aaa17a77b327738fe750ab37430a85dddf73c7d9189385ad1839259acec0
+relaxed,https://zenodo.org/records/10417233/files/GTEx_StringTie_proteins_dedup.1MSrelaxedPep.fa.gz?download=1,33776902,e0834ff34fb3c88451a2e7ba7dcdfa86723017da96cd077cbc071289211278fa
+map,https://zenodo.org/records/10417233/files/GTEx_StringTie_proteins_dedup.protein_in_genome.gff3.gz?download=1,281939085,1ec9d1ed22c8189d092ed1d51f73d1feeaf9fc8fa22285e76b80f4b16484c969

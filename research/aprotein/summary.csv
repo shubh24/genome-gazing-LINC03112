@@ -1,0 +1,7 @@
+target,mass_Da,mass_compatible,unassigned,max_cuts,passed,files_with_pass,annotated_same,passed_same
+A,4790.638533,100,65,3,0,0,0,0
+A_acetyl,4832.649098,75,50,1,0,0,0,0
+A_oxygen,4806.633448,53,34,2,0,0,0,0
+A_both,4848.644013,36,18,1,0,0,0,0
+Abeta40,4327.148429,5210,1614,27,438,67,2947,397
+Abeta42,4511.269607,13417,2930,36,954,138,9482,878

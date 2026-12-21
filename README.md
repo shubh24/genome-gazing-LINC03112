@@ -6,9 +6,15 @@
 
 This is an independent investigation of [Genome Gazing conjecture 25](https://conjectures.claude.com/genome-gazing/25). We analysed public data and ran computer simulations. We did no laboratory experiments. The results are exploratory and have not had independent peer review.
 
-## What changed as the cells became neurons?
+## Do human brain cells make the complete peptide?
 
-The 129 letters could specify a peptide, a short chain of 42 amino acids. We call this proposed recipe **A**.
+The 129 letters could specify a peptide, a short chain of 42 amino acids. We call this proposed recipe **A**. If the ribosome finishes reading A, it can release the chain inside the cell.
+
+**We found no convincing match for the complete chain.** We searched [2,059,870 mass spectra from 204 processed human brain files](research/aprotein/README.md). Each spectrum records a pattern of peaks. The mass matched the prediction for A in 100 spectra. None had enough matching fragments to identify A.
+
+The same rule [missed most individual spectra assigned to two known peptides](research/aprotein/CONTROL.md). We cannot rule out A. Our next priority is to search measurements from developing human neurons. We will include A in the search list and check that the method can detect other short membrane proteins in those samples. [Detecting A](hypotheses/H032.md) and [showing what A does](hypotheses/H003.md) are separate questions.
+
+## What changed as the cells became neurons?
 
 One human study found two versions of the RNA message from LINC03112. One contains the full 129 letters. The other leaves them out. As the cells developed, the version with the sequence became much more common.
 
@@ -42,7 +48,7 @@ The clearer difference is the predicted **stop** for B. All 17 apes and none of 
 |---|---|---|
 | **30 of 38** animal sequences predicted exactly the same 42 amino acids as humans. | Even when the DNA changes, it often preserves the protein instructions. | [Compare genomes](experiments/E001.md) · [Check the final seven amino acids](experiments/E003.md) |
 | Only **12 of 10,000** rearrangements of the proposed peptide had an equally strong or stronger water-repelling section. | Part of the peptide could hold it in a membrane. Its location in living cells is unknown. | [Membrane prediction](hypotheses/H015.md) |
-| **No convincing detection** of the finished peptide in our searches. | The methods could miss a short, rare peptide. We cannot infer that the peptide is absent. | [Neuronal measurements](experiments/E042.md) · [Brain measurements](experiments/E046.md) · [Control test](experiments/E043.md) |
+| **No convincing detection** of the finished peptide in our searches. | The methods could miss a short, rare peptide. We cannot infer that the peptide is absent. | [Intact peptide](experiments/E091.md) · [Control results](experiments/E092.md) · [Neural search lists](experiments/E086.md) |
 | **0 of 4** starting angles passed a test with a known pump partner. | The simulation could not reliably recover known contacts. We stopped before repeating the human test. | [Decision rule](research/sarcolipin/PLAN.md) · [Result](experiments/E051.md) · [Why the distinction matters](experiments/E053.md) |
 
 ## Explore the investigation

@@ -1,0 +1,13 @@
+source,peak_KD19,distinct_32_52_residues,in_table,max_KDsum_database,max_KDsum_in_table
+prenatal_cortex,all,9826,13,627,231
+prenatal_cortex,at_least_2,103,0,627,
+prenatal_cortex,at_or_above_A,0,0,,
+prenatal_cortex,below_A,9826,13,627,231
+adult_cortex,all,1690,6,607,254
+adult_cortex,at_least_2,34,0,607,
+adult_cortex,at_or_above_A,0,0,,
+adult_cortex,below_A,1690,6,607,254
+NGN2,all,8430,32,589,210
+NGN2,at_least_2,100,0,589,
+NGN2,at_or_above_A,0,0,,
+NGN2,below_A,8430,32,589,210

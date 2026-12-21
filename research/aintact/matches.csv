@@ -1,0 +1,9 @@
+table,rule,exact,contained_in_longer,first8,last8,any8,longest
+S1,literal,0,0,0,0,0,5
+S1,merge_I_L,0,0,0,0,0,5
+S2,literal,0,0,0,0,0,5
+S2,merge_I_L,0,0,0,0,0,5
+shared,literal,0,0,0,0,0,5
+shared,merge_I_L,0,0,0,0,0,5
+union,literal,0,0,0,0,0,5
+union,merge_I_L,0,0,0,0,0,5

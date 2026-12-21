@@ -24,7 +24,7 @@
     "topic": "Protein",
     "status": "open",
     "question": "Does a finished peptide A perform a function?",
-    "assessment": "The amino acid sequence looks important. We do not have a verified measurement of a stable product or its action.",
+    "assessment": "Evolution preserves the predicted amino acids. The brain searches have yet to identify intact A. Even a confirmed intact molecule would need separate evidence that it performs a function after release.",
     "test": "Find a unique fragment of A and evidence that supplying A separately restores a lost function.",
     "weakens": "If stopping A has no effect in the relevant cells despite a sensitive test, that specific function becomes less likely.",
     "alternative": "The act of reading the RNA could matter even if the peptide disappears."
@@ -124,7 +124,7 @@
     "topic": "Evolution",
     "status": "supported",
     "question": "Does evolution preserve the amino acid sequence of A?",
-    "assessment": "Changes in DNA tend to preserve the amino acids of A. All 29 changed groups in one zebrafish copy preserve the amino acid. This supports sequence conservation without establishing a stable product.",
+    "assessment": "All 29 changed groups in one zebrafish copy preserve the amino acid. Two earlier PhyloCSF tables also cover all 42 groups in the A reading frame. This supports preservation of the sequence. It cannot establish release of a peptide.",
     "test": "Check the same genomic location in additional lineages and account for common ancestry.",
     "weakens": "Frequent disruptions in high quality genomes would weaken the claim.",
     "alternative": "Shared ancestry and overlapping sequence constraints can inflate apparent agreement."
@@ -134,7 +134,7 @@
     "topic": "Reading",
     "status": "open",
     "question": "Do ribosomes prefer A over B in human cells?",
-    "assessment": "An isolated sequence model favors A. In human neurons B is first on the long RNA and the signal near B was clearer. Few fragments resolved the reading frame. Preference remains open.",
+    "assessment": "A model of isolated starts favors A. In human neurons the signal near B was clearer. Few fragments resolved the frame. The additional tests after the B stop did not establish which reading human cells prefer.",
     "test": "Use an independent human neural study. Check the start and the three-letter spacing for each recipe in the same samples. Measure the RNA versions.",
     "weakens": "Clear initiation and consistent spacing for B alone would weaken a preference for A.",
     "alternative": "A and B could be read at different stages."
@@ -144,7 +144,7 @@
     "topic": "Protein",
     "status": "partial",
     "question": "Could part of A anchor it in a membrane?",
-    "assessment": "The middle of A has a strong tendency to avoid water. This is a prediction about its sequence.",
+    "assessment": "The middle of A strongly repels water in a sequence calculation. The brain studies recovered some membrane proteins. They could not establish where A occurs or whether it crosses a membrane.",
     "test": "Find direct evidence that the full product enters a membrane and identify which membrane.",
     "weakens": "A verified soluble product without membrane association would weaken this model.",
     "alternative": "Hydrophobic residues can also form other structures."
@@ -308,5 +308,15 @@
     "test": "Verify the reported fish gene losses in newer complete genomes and check the matching RNA molecules.",
     "weakens": "Conserved A after well established loss of the local downstream gene would weaken this explanation.",
     "alternative": "A can have a role during translation or after release, with an additional effect on DHRSX in some species."
+  },
+  {
+    "id": "H032",
+    "topic": "Protein",
+    "status": "open",
+    "question": "Can we identify the intact 42-amino-acid chain of A in human material?",
+    "assessment": "Some published searches omitted A. A direct search of over two million processed brain spectra included A and three possible modified forms. No candidate passed. The search also missed many spectra assigned to known controls.",
+    "test": "Check developing human neural samples that contain the relevant RNA. First recover known short membrane proteins. Look for the mass of the whole chain and matching fragments from both ends. Compare other possible sequences and repeat in separate samples.",
+    "weakens": "Repeated absence in relevant samples with demonstrated sensitivity to similarly scarce short membrane proteins would weaken the case for a detectable intact chain.",
+    "alternative": "The chain could act during translation, break down quickly or occur in a different form. An intact chain alone would leave its function open."
   }
 ]

@@ -167,3 +167,9 @@ The [human neuron protocol](../research/initiation/METHODS.md) gives commands fo
 ## Mammal start regions and bird and fish comparisons
 
 See the [combined commands and inclusion rules](../research/kozak/METHODS.md), [mammal alignments](../research/kozak_mammals/METHODS.md), [direct primate references](../research/kozak_apes/METHODS.md), [other mammal references](../research/kozak_outgroups/README.md) and [published model files](../research/kozak_measure/METHODS.md). Run `python3 scripts/check.py` at the repository root for all offline checks.
+
+## Search for intact A in human tissue
+
+Use the [identity tests](../research/aidentity/METHODS.md), [short protein controls](../research/acontrols/METHODS.md), [brain fractions](../research/amembrane/METHODS.md) and [neural protein lists](../research/aneural/METHODS.md) for the sequence comparisons. The [last codon check](../research/aend/METHODS.md) reuses the E010 and E058–E060 files.
+
+The [published protein tables](../research/aintact/METHODS.md) and [direct spectrum search](../research/aprotein/METHODS.md) cover overlapping material from one study. The direct search downloads about 12.16 GB plus small probes. Keep its temporary files for the [control](../research/aprotein/CONTROL.md), [competing sequences](../research/aprotein/COMPETITION.md) and [sensitivity checks](../research/aprotein/SENSITIVITY.md). The [PhyloCSF comparison](../research/framepost/README.md) has separate commands. The [Relome review](../research/framepost/RELOME.md) has no independent map calculation.

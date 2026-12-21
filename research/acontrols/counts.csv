@@ -1,0 +1,11 @@
+metric,count
+rows,147941
+clean,146914
+two_scans,115797
+direct_before_check,111457
+direct,111456
+unique_IL,111456
+short_reviewed,509
+protein_evidence,354
+gencode_records,93139
+uniprot_records,42545

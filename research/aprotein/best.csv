@@ -1,0 +1,7 @@
+target,mass_error_ppm,peaks,cuts,b_cut_positions,y_cut_positions,passed,original_accession,same_sequence,max_shuffle_cuts,shuffles_at_least_as_high
+A,4.0030,170,3,,13 22 23,0,sp|Q92686|NEUG_HUMAN,0,2,0
+A_acetyl,8.3706,301,1,,24,0,,0,3,196
+A_oxygen,7.4152,240,2,,8 15,0,sp|P05067|A4_HUMAN,0,5,56
+A_both,-0.7204,80,1,,10,0,sp|P06307|CCKN_HUMAN,0,4,275
+Abeta40,4.0422,129,27,7 11 12 13 16 17 18 19 20 21 22 23 24 25 27 28 29 30 31 32 33 34 35 36 37 38 39,24 28 30 31 33 34 35,1,sp|P05067|A4_HUMAN,1,7,0
+Abeta42,1.0558,175,36,5 6 7 8 10 11 12 14 15 16 17 18 19 20 21 22 23 24 25 26 28 29 30 31 32 33 34 35 36 37 38 39 40 41,1 7 11 13 22 23 24,1,sp|P05067|A4_HUMAN,0,8,0

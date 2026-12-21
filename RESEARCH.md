@@ -8,6 +8,16 @@ This page includes the RNA start analysis and the subsequent tests. Follow the l
 
 [Genome Gazing conjecture 25](https://conjectures.claude.com/genome-gazing/25) asks whether a conserved sequence in LINC03112 encodes a functional small protein. This repository records independent calculations on public data. Some tests reuse the original studies. We did no laboratory experiments.
 
+## Evidence for the complete chain
+
+A [human precursor fragment](research/aend/README.md) could place a ribosome near the last three instructions of A. Other known genes [failed to confirm that position estimate](experiments/E089.md). [PhyloCSF](research/framepost/README.md) detected a region with the same grouping of three letters as A. It cannot establish the exact ends or confirm a peptide. We did not reproduce the [Relome prediction](research/framepost/RELOME.md).
+
+We first checked [8,302 protein forms in two published tables](research/aintact/README.md). We then searched [2,059,870 spectra](research/aprotein/README.md) from the same adult brain study. The latter test included 1,088,886 spectra without a protein assignment. The 204 processed files can include repeated measurements from one person.
+
+We found 100 spectra with a mass compatible with unchanged A. Three possible chemical changes gave 75, 53 and 36 compatible spectra. None passed the fragment rule. [Known proteins](research/aprotein/COMPETITION.md) explained the strongest candidates better. A [less strict rule](research/aprotein/SENSITIVITY.md) also gave no match. The main rule recovered only 392 of 2,935 and 868 of 9,372 spectra assigned to two unmodified [control peptides](research/aprotein/CONTROL.md) within their mass ranges. These proportions cannot estimate sensitivity for A.
+
+The [three neural protein lists](research/aneural/README.md) lacked A. Direct analysis of those measurements could include the [predicted first and last fragments](research/aidentity/README.md). Check recovery of [short membrane proteins](research/acontrols/README.md) in the same samples. Detection of fragments would guide a separate test of the intact chain.
+
 ## Reading starts and the end of B
 
 [New sequence comparisons](research/kozak/README.md) extend E002 and E067. The short regions around the A and B starts are shared across primates. A reporter model gives A the higher score in 195 pairs. On an RNA with both sites, B comes first. The model cannot measure the choice in a cell.
