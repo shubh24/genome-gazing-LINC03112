@@ -1,0 +1,13 @@
+method,locus,rule,sites,reads,in_frame_sites,in_frame_reads,first_third,middle_third,last_third,pass
+primary,chr1,ordinal,5,29,2,13,0,1,1,0
+primary,chr1,calibrated,0,0,0,0,0,0,0,0
+primary,chr9,ordinal,2,9,0,0,0,0,0,0
+primary,chr9,calibrated,0,0,0,0,0,0,0,0
+strict,chr1,ordinal,5,29,2,13,0,1,1,0
+strict,chr1,calibrated,0,0,0,0,0,0,0,0
+strict,chr9,ordinal,2,9,0,0,0,0,0,0
+strict,chr9,calibrated,0,0,0,0,0,0,0,0
+relaxed,chr1,ordinal,6,30,3,14,0,2,1,0
+relaxed,chr1,calibrated,0,0,0,0,0,0,0,0
+relaxed,chr9,ordinal,2,9,0,0,0,0,0,0
+relaxed,chr9,calibrated,0,0,0,0,0,0,0,0

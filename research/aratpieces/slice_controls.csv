@@ -1,0 +1,13 @@
+source,gene,assigned_scans,runs
+MQ_MP,Actb,995,16
+MQ_MP,Gapdh,488,16
+MQ_MP,Uqcr11,7,7
+MQ_MP,Tomm7,0,0
+MQ_MP,Atp5me,56,16
+MQ_MP,Atp5mf,45,16
+MQ_NM,Actb,1419,16
+MQ_NM,Gapdh,726,16
+MQ_NM,Uqcr11,10,10
+MQ_NM,Tomm7,0,0
+MQ_NM,Atp5me,62,16
+MQ_NM,Atp5mf,76,16

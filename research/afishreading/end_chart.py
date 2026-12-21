@@ -17,6 +17,10 @@ def chart():
         r={int(x['relative_to_A']):float(x['signal']) for x in csv.DictReader(f)
             if x['stage']=='5dpf' and x['strand']=='fwd' and x['chrom']=='chr1' and 0<=int(x['relative_to_A'])<126}
     assert r=={62:4,66:2,118:6,123:11,124:6}
+    with (HERE.parent/'afishraw'/'inserts.csv').open() as f:
+        end=[(int(x['first']),int(x['length']),int(x['reads'])) for x in csv.DictReader(f)
+             if x['method']=='primary' and x['locus']=='chr1' and x['p_ordinal'] in ('123','124')]
+    assert sorted(end)==[(112,27,11),(112,30,6)]
     codons=Counter()
     for pos,val in r.items():
         codons[1+pos//3]+=int(val)
@@ -32,7 +36,13 @@ def chart():
     text(34,76,'Zebrafish on day 5   /   Chromosome 1   /   Whole animal   /   One sample from GSE46512',19,MUTED)
     box(26,99,1108,280,'white',12)
     text(50,134,'Signal in each group of three RNA letters',22,DARK,700)
-    text(50,161,'Five positions gave 29 signal units. Two positions in the last group gave 11 and 6 units.',18,MUTED)
+    text(50,161,'Five positions gave 29 signal units. Two estimated positions in the last group gave 11 and 6 units.',18,MUTED)
+    box(51,182,439,109,'#FFF3E8',8)
+    text(65,208,'All 17 reads start at the same RNA letter',19,ORANGE,700)
+    for row,(pos,n,count) in enumerate(sorted(end)):
+        y=225+row*29
+        box(68,y,n*6,12,ORANGE,3)
+        text(266,y+11,f'{count} reads of {n} letters',17,DARK)
     for i in range(1,43):
         x=62+(i-1)*24
         box(x,309,19,7,'#CCD9E1',2)
@@ -45,7 +55,7 @@ def chart():
             text(x+9,302-n*7,n,18,col,700,'middle')
     text(562,366,'Group number in A',16,MUTED,400,'middle')
     box(1082,183,3,133,ORANGE)
-    text(1102,296,'Stop',16,ORANGE,700,'middle')
+    text(1109,296,'Stop',16,ORANGE,700,'middle')
     box(26,395,1108,190,'white',12)
     text(50,431,'Two possible starts lead to the same stop',22,DARK,700)
     text(50,464,'A alone',18,DARK,600)

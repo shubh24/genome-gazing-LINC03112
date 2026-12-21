@@ -1,0 +1,12 @@
+stage,category,n
+all,coding_records,73715
+filter,internal_stop,69
+filter,not_NP,53141
+filter,not_nuclear_chromosome,8
+filter,partial,6
+filter,short,159
+filter,start_stop_length,31
+filter,suitable,20301
+selected,one_per_gene,17746
+selected,bases,28577511
+selected,chromosomes,22

@@ -4,6 +4,8 @@
 
 [Plan](PLAN.md) · [48-hour plan](g11_plan.md) · [Methods and reproduction](METHODS.md) · [48-hour data preparation](g11.md) · [Offline check](check.py)
 
+**Follow-up.** The [original reads](../afishraw/README.md) show that the two estimates at the end come from fragments of different lengths with the same left edge. See E121 for the checks. This reuses the same sample.
+
 ## What did we measure?
 
 A ribosome reads RNA in groups of three letters. Each group is a codon. A ribosome protects a short piece of RNA, called a footprint. The studies used footprints to estimate a position on the ribosome called the P site. Counts below refer to different positions in public data. Repeated signal at one position can come from copies of the same original fragment.

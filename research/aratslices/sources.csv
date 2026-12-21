@@ -1,0 +1,5 @@
+file,member,method,compressed_bytes,uncompressed_bytes,CRC32,sha256
+tdf,analysis.tdf,8,22237821,69394432,0xbba54ba2,a96ca81729aaec426d7eec3975384e70a8d45b4d965215e28b0a0af3d9f62e2a
+tdf,analysis.tdf_bin,8,2468776211,2502270976,0x671d4983,
+MQ_NM,accumulatedMsmsScans.txt,8,53041204,154986906,0xf643563e,b441e886e0722df8a742613988e9caf3750aeafcb64908404b017f08f29e01b2
+MQ_MP,accumulatedMsmsScans.txt,8,57128166,170629906,0xd9c3434c,3499d3b116b1e68ab35f036f14bfff37f922bb84c88001eb4525a42e27fc6169

@@ -1,0 +1,10 @@
+source,run,kind,http,status,exit_code,result
+PXD088924,2,control,200,READABLE,0,plausible
+MQ_NM,1,_index,200,READABLE,0,mismatch
+MQ_NM,1,_scan,000,unknown,28,unavailable
+MQ_NM,1,.d_index,200,READABLE,0,mismatch
+MQ_NM,1,.d_scan,000,unknown,28,unavailable
+MQ_MP,1,_index,000,unknown,28,unavailable
+MQ_MP,1,_scan,000,unknown,28,unavailable
+MQ_MP,1,.d_index,000,unknown,28,unavailable
+MQ_MP,1,.d_scan,000,unknown,28,unavailable

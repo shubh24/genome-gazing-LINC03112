@@ -55,3 +55,13 @@ A failed control limits what a method can tell us. A comparison with too few obs
 ## Limits of the fish and mammal results
 
 The [day 5 fish control](../experiments/E116.md) failed to locate enough sites in the correct groups of three letters. The 48-hour sample passed this control but contained only one position in A. The [helix comparison](../experiments/E117.md) had differences at only five positions in 11–29. A single-sided contact remains possible.
+
+## Rat tests
+
+A mass close to A is insufficient. The [intact protein test](../experiments/E118.md) found much closer alternatives for two reported masses. The [neuron fragment test](../experiments/E119.md) missed four of 15 selected controls. The 158 unnamed slice scans remain unresolved. In the [single-cell study](../experiments/E120.md), only 14 of 165 named targets also had a matching mass in the other analysis at ten parts per million. A negative result from one procedure cannot establish absence.
+
+The [original day 5 fish reads](../experiments/E121.md) showed a single starting letter for the two peak estimates. The same sample cannot supply a replication.
+
+The [slice follow-up](../experiments/E123.md) obtained one instrument reading for one unknown. It had no matching cut. The two known comparison readings failed the intensity test. A second test of signal timing missed about two thirds of known repeats.
+
+[The related protein study](../experiments/E124.md) used a maximum mass below the mass of intact A. Its fragment table contains assigned sequences. We checked two of 115 candidate spectra. Untested spectra have no new result. [The position test](../experiments/E125.md) could not check the original peak in full. [The pair comparison](../experiments/E126.md) had insufficient information for the exact sequence. [Mouse calibration](../experiments/E127.md) failed in all three runs.

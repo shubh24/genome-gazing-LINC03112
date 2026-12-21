@@ -1,0 +1,3 @@
+id,bytes,md5,sha256,url
+SRR9596299,627786997,c5ee6b8bdcbb234068c1e04683830b1c,9b947a43d488d75aad6bc8ede16ea952fafe0db0e54b1e6e88eb0e5d3e746858,https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR959/009/SRR9596299/SRR9596299.fastq.gz
+GCF_015227675.2-RS_2023_06,22041752,cf62f12cd7cdc7465d63bdec545e204f,dc10ce51b04c2526c932134570a99622918c2da0e826ecc7e420d5b5a7d13371,https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/015/227/675/GCF_015227675.2_mRatBN7.2/GCF_015227675.2_mRatBN7.2_cds_from_genomic.fna.gz

@@ -240,3 +240,20 @@ print('Original brain and motor neuron subsets for the modified A start agree')
 for module in ('afishreading','acoremap'):
     subprocess.run([sys.executable,'check.py'],cwd=root/'research'/module,check=True)
 subprocess.run([sys.executable,'end_chart.py','--check'],cwd=root/'research/afishreading',check=True)
+
+# The rat protein screens use the same E067 prediction.
+rn,=[r for r in rows('animalstarts/sequences') if r['assembly']=='rn7']
+hm,=[r for r in rows('animalstarts/sequences') if r['assembly']=='hg38']
+ref,=rows('aratintact/reference')
+assert ref['protein']+'*'==rn['prediction']
+assert len(ref['protein'])==42 and ref['context_sha256']==rn['context_sha256']
+assert [i for i,(x,y) in enumerate(zip(rn['prediction'],hm['prediction']),1) if x!=y]==[3,5,12,18,36,42]
+base=[float(r['neutral_da']) for r in rows('aratintact/targets') if r['form']=='base']
+assert len(base)==3 and all(abs(x-float(rows('aratcell/mass')[0]['prediction_Da']))<0.00001 for x in base)
+pieces={r['piece']:r['sequence'] for r in rows('aratpieces/masses')}
+assert ref['protein']==pieces['start']+pieces['middle']+pieces['end']
+print('Rat sequence and predicted intact masses agree')
+for module in ('aratintact','aratpieces','aratcell','arattarget','aratslices','aratbiever','apause35','adapairs','amouse35'):
+    subprocess.run([sys.executable,'check.py'],cwd=root/'research'/module,check=True)
+subprocess.run([sys.executable,'check.py'],cwd=root/'research/afishraw',check=True)
+subprocess.run([sys.executable,'rat_reading.py','--check'],cwd=root/'research/arattarget',check=True)

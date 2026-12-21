@@ -1,0 +1,6 @@
+file,source,bytes,PRIDE_sha1,sha256
+files.json,https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD016552/files,27004,,ac88786706c03e3cf59354713c8ca50e8e9926020568ae71593ff9e1404d06e7
+metadata.json,https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD016552,10003,,48d2004c8e6143339ede7e6079cd60a60d3a37593f6c18875bac1c77984d1c63
+mqpar.xml,https://ftp.pride.ebi.ac.uk/pride/data/archive/2020/01/PXD016552/mqpar.xml,19619,c4ad8356f43a7f2d1dbe7523a5c2f271c4d9e535,d8c77a2a1f6fc49a20918e4a330be98e9a8cf6e13376c01e02304764a24b22a3
+PXD016552_community_annotated.sdrf.tsv,https://ftp.pride.ebi.ac.uk/pride/data/archive/2020/01/PXD016552/PXD016552_community_annotated.sdrf.tsv,15445,,ce04436031dde7170c7a86188b11c3ebd6ece7af58dba571c34e62360f86b3f6
+evidence.txt,https://ftp.pride.ebi.ac.uk/pride/data/archive/2020/01/PXD016552/MaxQuant_Output.zip,495874030,,b678f3e3b29f5140a3634c641a0fea7893ac7ad5a9c0085a600fc92f11cc8add

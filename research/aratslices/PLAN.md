@@ -1,0 +1,18 @@
+# E123 · Can a slice spectrum be recovered from E119?
+
+We knew the 158 unassigned mass matches and the failed index checks in [E119](../aratpieces/README.md). We had removed the temporary files. This follow-up reuses the same samples. It adds no animals.
+
+1. Use the first NM run from the E119 access test. That run had a readable but mismatched spectrum and includes at least one unassigned mass. Inspect its ZIP directory. Get analysis.tdf if small enough. If the binary measurement file has an independent address per frame, try reading a few relevant frames without the full file. Verify byte ranges and data before scoring.
+2. Compare the instrument's precursor identifier, frame, mass, charge and time with the reported precursor in MaxQuant. A combined scan index alone is insufficient. Select at least one known assignment from the same run to check the mapping. If a public PROXI index can be deduced, check the known assignment before accepting a target. Reject mappings with an unexplained charge discrepancy or disagreement in time or mass. Require identity of the original instrument precursor and evidence that the procedure recovers a known sequence before interpreting fragments. Use the E119 fragment rule if spectra can be verified. Compare single and multiple precursor combinations separately.
+3. If a reliable mapping is unavailable, obtain the combined scan table for the same set. Add the other set if transfers allow. Compare each unassigned signal to the nearest accepted one for the same form and charge in the same run. Require agreement within five parts per million and five seconds for a possible repeated feature. Show looser windows separately. Record shared precursor identifiers, different identifiers and comparisons among unassigned signals. Check agreement among known duplicate assignments as a control. If possible, compare unrelated assignments matched on initial mass. Do not infer an identity from timing. Report gaps and any adjustment.
+4. Limit additional downloads to 160 MB with at most two network connections. Stop after about twelve minutes. Keep no raw sample files.
+
+## Mapping rule after inspecting the TDF directory
+
+The E119 mismatched PROXI record at index 5733 has time 99.580515 seconds. The instrument index at this time is frame 574. The candidate at the measured mass is precursor 1441. There are 5,630 earlier PASEF fragments and 97 earlier survey frames. Six lower scan positions precede precursor 1441 in that frame. Their sum is 5733.
+
+Before checking further spectra we will use this zero-based ordering by frame and scan. Accept a public spectrum only if it reproduces the exact expected original frame time within 0.01 second, charge and instrument mass within 0.001 mass unit per charge. A matching MaxQuant precursor identifier in the same run is necessary. Check the MaxQuant mass within 10 parts per million separately. Its chromatographic time can be the peak center, rather than the individual frame time. Report the difference. First use known high scoring assignment 5734 from the same run. Test all three unassigned combined scans in this run, with their different fragment frames. Include the other named comparisons as transfers permit. Report missing frames separately. Require the control check before interpreting target results.
+
+## Additional time controls
+
+The 317 signals contain no pair with the same accepted sequence, modification, charge and run within five parts per million. Use all accepted rows for the same control and compare them with different assigned sequences. Include any accepted sequence just outside the E119 mass cutoff when looking for a repeat of an unassigned signal. These are additional checks after the first timing analysis.

@@ -8,11 +8,41 @@ This page includes the RNA start analysis and the subsequent tests. Follow the l
 
 [Genome Gazing conjecture 25](https://conjectures.claude.com/genome-gazing/25) asks whether a conserved sequence in LINC03112 encodes a functional small protein. This repository records independent calculations on public data. Some tests reuse the original studies. We did no laboratory experiments.
 
+## From rat ribosomes to rat proteins
+
+**[Rat work is on hold.](docs/RAT_PAUSE.md)** The new analyses do not identify the intact chain or establish a delay at codon 35.
+
+The [partial rat analysis](experiments/E072.md) motivated a search for the chain in the same tissue. The protein studies have no confirmed sample match. We cannot use one to measure how often a ribosome in the other study released A.
+
+[The full analysis](research/arattarget/README.md) reuses SRR9596299 from E008 and E072. It recovered 124 earlier matches among 31,248,323 reads. Hiding each tested codon during the search gave support for the six changes from human A. A codon is a group of three RNA letters. Short reads establish local sequence only.
+
+For codons 2 through 34, [the original rule](research/arattarget/windows.csv) gave 11 of 22 different reads in A in the first part and 18 of 36 in the full file. With the full set of calibration genes, two lengths passed the same selection rule. In this subset the three groupings had 7, 2 and 11 different reads. Both rules keep the same position estimates for those two lengths. They change which reads qualify. The last group is insufficient evidence for the human B start. The earlier rat comparison found no equivalent start at that location.
+
+The rn7 prediction at chromosome 20, bases 54,423,437 through 54,423,565, specifies 42 amino acids and a stop. Positions 3, 5, 12, 18, 36 and 42 differ from human A. The calculated neutral mass is 4,744.5967 daltons before chemical changes. [E118](research/aratintact/README.md) used four masses and the two hippocampal extraction methods of PXD005424. No published assignment matched A. The closest masses in each hippocampus workbook fit possible shorter forms of thymosin beta-4. We selected this comparison after observing the assignments.
+
+The [two original files](research/aratintact/README.md) contained 10,970 surveys and 11,051 fragment scans. A survey measures ions before fragmentation. We found 23 fragment scans with a compatible selection interval and a matching pattern in the preceding survey. One close mass had no charge assignment. The nine matching cuts at the tighter tolerance fell to zero among the strongest peaks per mass interval. At most two cuts remained for A in any of these 23 scans. One known 47-residue membrane protein gave nine cuts in this test. The check also missed some known chains.
+
+[E119](research/aratpieces/README.md) searched 11 forms of three short pieces and two longer combinations. In 141,225 usable scans from four neuron runs, 39 masses fit the first piece. None had sufficient fragment evidence for A. The strongest match had three of the six required cuts. In the 32 slice runs, 317 of 1,247,306 usable combined scans fit a predicted mass. Of 158 without an accepted sequence, 58 combined multiple precursor identifiers. In [E123](research/aratslices/README.md), we reconstructed the instrument numbering for one of the 32 runs. We recovered one measurement for one of the unknowns. No cut matched A. Both measurements of a known peptide failed the intensity threshold. A separate check by mass, charge and time detected 32.5% of known repeats. All 158 identities remain unresolved.
+
+[E120](research/aratcell/README.md) compared eight forms with 566 measured masses in the first set of 5,272 cells. The closest mass differed by 30.76 parts per million. The tolerance was ten. The remaining 5,537 cells used scores for the original 165 targets. The two sets cannot supply independent identification of a missing sequence.
+
+[E124](research/aratbiever/README.md) found the protein deposit from the same paper as the rat run. This corrects the initial search in E119. The settings capped peptide mass at 4,600 daltons. Intact A exceeds that limit. The assigned table had 58,504 different sequences with linked scans. None contained eight consecutive amino acids of A. Of 115 mass matches for the first piece, we obtained two spectra before the pause. Both supported other sequences more strongly. We cannot interpret the remaining 113 as either positive or negative.
+
+### Could the amino acid at 36 explain a delay at 35?
+
+The [position check](research/apause35/README.md) and [comparison in other genes](research/adapairs/README.md) reuse the E122 sample. With the full calibration, 34 exact reads had positions in codons 27–41. Only one estimate was at +102, the start of 35. Five were at +104. They shared one insert. The original report concerned a different experiment. We had 0.69% of the reads from the six untreated Glock runs.
+
+In 6,664 matched genes, aspartate followed by alanine gave 0.79 times the signal for aspartate followed by valine. The interval from resampling genes was 0.70–0.89. The more specific three-amino-acid comparison had only 22 genes with a central read. Only two genes had both exact rat and mouse DNA spellings. Neither had a central read at these sites. The [three mouse neuron runs](research/amouse35/README.md) had RNA matches but no reliable position estimates. These comparisons cannot identify what causes a delay.
+
 ## Reading the zebrafish sequence
 
 [E116](research/afishreading/README.md) used eight stages in GSE46512 and a separate measurement at 48 hours in GSE53693. At day 5, five positions on chromosome 1 had signal. Only two of the five positions had the expected grouping. Neither copy reached six. The two day 5 control sets gave 37.4% and 36.9% in the expected grouping. We required 50%. The 48-hour estimates passed calibration but had only one occupied position in A.
 
 An extra comparison tested the two peaks at the end. They contained at least half the signal in 48 of 2,016 final windows versus one preceding window. With 1–10 occupied positions and 15–58 signal units, the counts were ten and zero in 240 pairs. With 22–36 units, neither group had a hit in 42 pairs. This exploratory comparison cannot establish whether reading started 180 letters before A or at A.
+
+### Check of the original day 5 reads
+
+[E121](research/afishraw/README.md) recovered all 38 signal units on the two copies from SRR836199. Eleven fragments of length 27 and six of length 30 began at +112 on chromosome 1. The 12th and 13th letters in those fragments give +123 and +124. Those estimates count from zero at the beginning of A. They have a common starting letter. No length met the original calibration threshold. We cannot determine the number of independent molecules. The sample is the same as in E116.
 
 ## Conservation and the proposed chemical roles
 

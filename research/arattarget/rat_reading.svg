@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 680" width="1160" height="680" role="img" aria-labelledby="title desc">
+<title id="title">Rat A and the ribosome measurements in rat hippocampus</title>
+<desc id="desc">Rat A differs at positions 3, 5, 12, 18, 36 and 42. In the first part of the file 11 of 22 different reads fit A. In the full file 18 of 36 fit A. The second calibration kept 20 reads. Seven of those fit A.</desc>
+<rect x="0" y="0" width="1160" height="680" rx="0" fill="#F3F6F9"/>
+<text x="34" y="44" font-family="Arial, Helvetica, sans-serif" font-size="33" font-weight="700" text-anchor="start" fill="#15314A">What does the rat RNA tell us about A?</text>
+<text x="34" y="77" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#475F74">Hippocampus  /  One sample  /  Three checks of the same file  /  SRR9596299</text>
+<rect x="26" y="98" width="1108" height="217" rx="14" fill="white"/>
+<text x="50" y="133" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#15314A">The predicted chains differ at six positions</text>
+<text x="50" y="162" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#475F74">Each letter represents one amino acid. The numbers mark differences that the rat RNA supports.</text>
+<rect x="147" y="271" width="226" height="30" rx="5" fill="#DCE7EF"/>
+<text x="261" y="292" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#15314A">Piece 1–10</text>
+<rect x="377" y="271" width="548" height="30" rx="5" fill="#DCE7EF"/>
+<text x="652" y="292" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#15314A">Piece 11–34</text>
+<rect x="929" y="271" width="180" height="30" rx="5" fill="#DCE7EF"/>
+<text x="1020" y="292" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#15314A">Piece 35–42</text>
+<text x="157" y="224" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">M</text>
+<text x="157" y="254" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">M</text>
+<text x="180" y="224" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">Q</text>
+<text x="180" y="254" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">Q</text>
+<rect x="192" y="199" width="22" height="65" rx="4" fill="#FFE8D5"/>
+<text x="203" y="193" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#A8440C">3</text>
+<text x="203" y="224" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#A8440C">S</text>
+<text x="203" y="254" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#A8440C">P</text>
+<text x="226" y="224" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">L</text>
+<text x="226" y="254" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">L</text>
+<rect x="238" y="199" width="22" height="65" rx="4" fill="#FFE8D5"/>
+<text x="249" y="193" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#A8440C">5</text>
+<text x="249" y="224" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#A8440C">I</text>
+<text x="249" y="254" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#A8440C">V</text>
+<text x="272" y="224" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">S</text>
+<text x="272" y="254" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">S</text>
+<text x="295" y="224" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">P</text>
+<text x="295" y="254" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">P</text>
+<text x="318" y="224" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">V</text>
+<text x="318" y="254" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">V</text>
+<text x="341" y="224" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">T</text>
+<text x="341" y="254" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">T</text>
+<text x="364" y="224" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">K</text>
+<text x="364" y="254" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">K</text>
+<text x="387" y="224" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">A</text>
+<text x="387" y="254" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">A</text>
+<rect x="399" y="199" width="22" height="65" rx="4" fill="#FFE8D5"/>
+<text x="410" y="193" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#A8440C">12</text>
+<text x="410" y="224" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#A8440C">I</text>
+<text x="410" y="254" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#A8440C">L</text>
+<text x="433" y="224" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">L</text>
+<text x="433" y="254" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">L</text>
+<text x="456" y="224" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">V</text>
+<text x="456" y="254" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">V</text>
+<text x="479" y="224" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">A</text>
+<text x="479" y="254" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">A</text>
+<text x="502" y="224" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">L</text>
+<text x="502" y="254" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">L</text>
+<text x="525" y="224" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">F</text>
+<text x="525" y="254" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">F</text>
+<rect x="537" y="199" width="22" height="65" rx="4" fill="#FFE8D5"/>
+<text x="548" y="193" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#A8440C">18</text>
+<text x="548" y="224" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#A8440C">I</text>
+<text x="548" y="254" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#A8440C">V</text>
+<text x="571" y="224" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">F</text>
+<text x="571" y="254" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">F</text>
+<text x="594" y="224" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">A</text>
+<text x="594" y="254" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">A</text>
+<text x="617" y="224" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">I</text>
+<text x="617" y="254" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">I</text>
+<text x="640" y="224" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">L</text>
+<text x="640" y="254" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">L</text>
+<text x="663" y="224" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">L</text>
+<text x="663" y="254" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">L</text>
+<text x="686" y="224" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">I</text>
+<text x="686" y="254" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">I</text>
+<text x="709" y="224" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">L</text>
+<text x="709" y="254" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">L</text>
+<text x="732" y="224" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">Y</text>
+<text x="732" y="254" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">Y</text>
+<text x="755" y="224" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">V</text>
+<text x="755" y="254" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">V</text>
+<text x="778" y="224" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">I</text>
+<text x="778" y="254" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">I</text>
+<text x="801" y="224" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">L</text>
+<text x="801" y="254" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">L</text>
+<text x="824" y="224" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">W</text>
+<text x="824" y="254" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">W</text>
+<text x="847" y="224" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">Y</text>
+<text x="847" y="254" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">Y</text>
+<text x="870" y="224" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">I</text>
+<text x="870" y="254" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">I</text>
+<text x="893" y="224" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">C</text>
+<text x="893" y="254" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">C</text>
+<text x="916" y="224" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">R</text>
+<text x="916" y="254" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">R</text>
+<text x="939" y="224" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">D</text>
+<text x="939" y="254" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">D</text>
+<rect x="951" y="199" width="22" height="65" rx="4" fill="#FFE8D5"/>
+<text x="962" y="193" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#A8440C">36</text>
+<text x="962" y="224" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#A8440C">V</text>
+<text x="962" y="254" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#A8440C">A</text>
+<text x="985" y="224" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">D</text>
+<text x="985" y="254" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">D</text>
+<text x="1008" y="224" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">C</text>
+<text x="1008" y="254" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">C</text>
+<text x="1031" y="224" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">D</text>
+<text x="1031" y="254" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">D</text>
+<text x="1054" y="224" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">H</text>
+<text x="1054" y="254" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">H</text>
+<text x="1077" y="224" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">G</text>
+<text x="1077" y="254" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#15314A">G</text>
+<rect x="1089" y="199" width="22" height="65" rx="4" fill="#FFE8D5"/>
+<text x="1100" y="193" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#A8440C">42</text>
+<text x="1100" y="224" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#A8440C">I</text>
+<text x="1100" y="254" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#A8440C">L</text>
+<text x="50" y="224" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#15314A">Human</text>
+<text x="50" y="254" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#15314A">Rat</text>
+<rect x="26" y="330" width="1108" height="286" rx="14" fill="white"/>
+<text x="50" y="367" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#15314A">Which grouping of three RNA letters fits the ribosome positions?</text>
+<text x="50" y="397" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#475F74">Each bar counts different read sequences for codons 2–34. The last check uses only two fragment lengths.</text>
+<rect x="366" y="418" width="17" height="17" rx="3" fill="#006D64"/>
+<text x="391" y="433" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#006D64">Recipe A</text>
+<rect x="590" y="418" width="17" height="17" rx="3" fill="#396399"/>
+<text x="615" y="433" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#396399">Shift by 1 letter</text>
+<rect x="817" y="418" width="17" height="17" rx="3" fill="#695587"/>
+<text x="842" y="433" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#695587">Shift by 2 letters</text>
+<text x="50" y="474" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#15314A">First part, original rule</text>
+<rect x="337" y="449" width="185" height="35" rx="3" fill="#006D64"/>
+<text x="429" y="474" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="white">11</text>
+<rect x="524" y="449" width="66" height="35" rx="3" fill="#396399"/>
+<text x="557" y="474" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="white">4</text>
+<rect x="592" y="449" width="117" height="35" rx="3" fill="#695587"/>
+<text x="650" y="474" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="white">7</text>
+<text x="1107" y="474" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="end" fill="#006D64">11 of 22 fit A</text>
+<text x="50" y="528" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#15314A">Full file, original rule</text>
+<rect x="337" y="503" width="304" height="35" rx="3" fill="#006D64"/>
+<text x="489" y="528" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="white">18</text>
+<rect x="643" y="503" width="100" height="35" rx="3" fill="#396399"/>
+<text x="693" y="528" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="white">6</text>
+<rect x="745" y="503" width="202" height="35" rx="3" fill="#695587"/>
+<text x="846" y="528" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="white">12</text>
+<text x="1107" y="528" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="end" fill="#006D64">18 of 36 fit A</text>
+<text x="50" y="582" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#15314A">Full file, second check</text>
+<rect x="337" y="557" width="117" height="35" rx="3" fill="#006D64"/>
+<text x="395" y="582" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="white">7</text>
+<rect x="456" y="557" width="32" height="35" rx="3" fill="#396399"/>
+<text x="472" y="582" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="white">2</text>
+<rect x="490" y="557" width="185" height="35" rx="3" fill="#695587"/>
+<text x="582" y="582" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="white">11</text>
+<text x="1107" y="582" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="end" fill="#006D64">7 of 20 fit A</text>
+<text x="34" y="654" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#15314A">The RNA supports the rat sequence. These data cannot show that a cell released the complete peptide.</text>
+</svg>

@@ -1,0 +1,4 @@
+source,url,hash_input,hashed_bytes,sha256
+official.xlsx,https://static-content.springer.com/esm/art%3A10.1038%2Fs41587-025-02669-x/MediaObjects/41587_2025_2669_MOESM3_ESM.xlsx,file,63291468,7e06067fe1dcf7993795e46f46e0e83ed16e070bbd89e25a96ac6c70c0c11350
+MSV000096472,https://massive.ucsd.edu/ProteoSAFe/dataset_files.jsp?task=1414496353314110b391a9356119ad5d,sorted_name_size_pairs,1297,dac0fb5f2a7467f2d2af1c81b154c8c5a54482ea92c1e5e8287f031b11de3f8c
+MSV000092360,https://massive.ucsd.edu/ProteoSAFe/dataset_files.jsp?task=3440b50ceb9940c28ed90d48393c2439,sorted_name_size_pairs,2955,91533d13e69948d1e11c9281114b1ec2223689ca57c4c27ab07206b6727f928a

@@ -1,0 +1,13 @@
+method,offsets,subset,hits,different_reads,assigned,different_assigned_reads,different_assigned_inserts,occupied_positions
+legacy,E008,prefix,73,59,46,40,30,24
+legacy,E008,remaining,51,45,32,28,25,21
+legacy,E008,full,124,91,78,62,47,33
+legacy,refit,prefix,73,59,26,22,15,13
+legacy,refit,remaining,51,45,21,17,14,13
+legacy,refit,full,124,91,47,35,24,19
+one_mm,E008,prefix,65,52,46,40,30,23
+one_mm,E008,remaining,45,40,33,29,26,21
+one_mm,E008,full,110,81,79,63,48,32
+one_mm,refit,prefix,65,52,27,23,16,13
+one_mm,refit,remaining,45,40,22,18,15,14
+one_mm,refit,full,110,81,49,37,26,20

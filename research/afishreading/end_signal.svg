@@ -6,7 +6,13 @@
 <text x="34" y="76" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#486176">Zebrafish on day 5   /   Chromosome 1   /   Whole animal   /   One sample from GSE46512</text>
 <rect x="26" y="99" width="1108" height="280" rx="12" fill="white"/>
 <text x="50" y="134" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#16304A">Signal in each group of three RNA letters</text>
-<text x="50" y="161" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#486176">Five positions gave 29 signal units. Two positions in the last group gave 11 and 6 units.</text>
+<text x="50" y="161" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#486176">Five positions gave 29 signal units. Two estimated positions in the last group gave 11 and 6 units.</text>
+<rect x="51" y="182" width="439" height="109" rx="8" fill="#FFF3E8"/>
+<text x="65" y="208" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#AC4B12">All 17 reads start at the same RNA letter</text>
+<rect x="68" y="225" width="162" height="12" rx="3" fill="#AC4B12"/>
+<text x="266" y="236" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#16304A">11 reads of 27 letters</text>
+<rect x="68" y="254" width="180" height="12" rx="3" fill="#AC4B12"/>
+<text x="266" y="265" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#16304A">6 reads of 30 letters</text>
 <rect x="62" y="309" width="19" height="7" rx="2" fill="#CCD9E1"/>
 <text x="71" y="338" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#486176">1</text>
 <rect x="86" y="309" width="19" height="7" rx="2" fill="#CCD9E1"/>
@@ -69,7 +75,7 @@
 <text x="1055" y="183" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#AC4B12">17</text>
 <text x="562" y="366" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#486176">Group number in A</text>
 <rect x="1082" y="183" width="3" height="133" rx="0" fill="#AC4B12"/>
-<text x="1102" y="296" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#AC4B12">Stop</text>
+<text x="1109" y="296" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#AC4B12">Stop</text>
 <rect x="26" y="395" width="1108" height="190" rx="12" fill="white"/>
 <text x="50" y="431" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#16304A">Two possible starts lead to the same stop</text>
 <text x="50" y="464" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="600" fill="#16304A">A alone</text>

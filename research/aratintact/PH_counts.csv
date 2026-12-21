@@ -1,0 +1,4 @@
+group,forms,with_survey,with_repeated_survey,with_both,with_both_in_range,surveys,repeated_surveys,nominal_MS2,MS2,selected_charge_mass,pass_fragment,MS2_with_survey,both,both_in_range,both01,max_cuts,max_cuts_with_survey
+A,4,4,3,4,0,174,7,845,845,0,771,20,20,0,17,32,31
+known,24,24,24,24,23,2064,878,6062,6062,142,5409,811,793,362,643,41,39
+thymosin,2,2,2,2,2,119,57,504,504,2,483,12,12,2,5,35,35

@@ -2,6 +2,22 @@
 
 [Home](README.md) · [All analyses](experiments/README.md) · [Detailed log](docs/LOG.md)
 
+## Rat studies are on hold
+
+[The decision record](docs/RAT_PAUSE.md) explains the limits. The [study from the same paper](experiments/E124.md) had a mass limit below the predicted mass of intact A. [The full rat reading check](experiments/E125.md) could not verify the exact position of a delay. In [other genes](experiments/E126.md) the general prediction failed. The [mouse comparison](experiments/E127.md) lacked reliable positions.
+
+## The rat reading result depends on fragment length
+
+[In the full rat file](experiments/E122.md), the original calculation still placed half the different reads from codons 2–34 in the grouping for A. When we checked the rule with more known genes, fewer lengths qualified. Only 7 of 20 reads then fit A. This weakens a claim of preference. The local RNA sequence still supports all six differences from human A.
+
+## The rat sequence changes every expected piece
+
+[The six differences](experiments/E119.md) occur at 3, 5, 12, 18, 36 and 42. A test designed for the three human fragments could miss the corresponding rat fragments. After using the rat sequence, no fragment passed in the neuron cultures. The [single-cell list](experiments/E120.md) did not contain rat A. The [intact protein search](experiments/E118.md) checked individual scans beyond the reported assignments.
+
+## One RNA location explains two estimated ribosome positions
+
+[The original zebrafish reads](experiments/E121.md) gave the same count as the processed signals. All 17 near the last codon of the chromosome 1 copy begin 14 letters before the stop. They come in two lengths. A method that accounts for each length assigns two positions. We cannot count these as independent sites or determine the number of original molecules.
+
 ## Two possible starts share one stop in zebrafish
 
 [The day 5 signal](experiments/E116.md) clusters near the end of the chromosome 1 copy. The two positions account for 17 of 29 units. We checked this pattern after seeing it. Both the 42- and 102-amino-acid predictions end there. The planned test for reading the whole chain failed. [See the two starts](research/afishreading/end_signal.svg).

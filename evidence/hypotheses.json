@@ -24,7 +24,7 @@
     "topic": "Protein",
     "status": "open",
     "question": "Does a finished peptide A perform a function?",
-    "assessment": "Evolution preserves much of the predicted chain. Searches of brain and cultured human neurons have yet to establish its release. A confirmed intact chain would still need separate evidence of a function.",
+    "assessment": "Evolution preserves much of the predicted chain. Searches in human neural material and in rat hippocampus have yet to establish its release. The studies differ in preparation and sensitivity. A confirmed intact chain would still need separate evidence of a function.",
     "test": "Find a unique fragment of A and evidence that supplying A separately restores a lost function.",
     "weakens": "If stopping A has no effect in the relevant cells despite a sensitive test, that specific function becomes less likely.",
     "alternative": "The act of reading the RNA could matter even if the peptide disappears."
@@ -164,7 +164,7 @@
     "topic": "Reading",
     "status": "weakened",
     "question": "Do ribosomes pause specifically at position 35?",
-    "assessment": "A peak appears near this position in some rat data. Its exact location changes with the calculation.",
+    "assessment": "The early Biever result was sensitive to the fragment lengths included. With all calibration reads, only one exact fragment placed the ribosome at the first letter of codon 35. We lack sufficient independent coverage to check the original Glock result.",
     "test": "Calibrate the ribosome location on known genes for each read length. Compare independent samples at aligned positions.",
     "weakens": "A peak that moves with the analysis or disappears in complete samples weakens a fixed pause.",
     "alternative": "Sample preparation can concentrate fragment ends."
@@ -414,7 +414,7 @@
     "topic": "Reading",
     "status": "open",
     "question": "Do zebrafish ribosomes read all 42 codons starting at A?",
-    "assessment": "Two signals cluster at the last codon of the chromosome 1 copy on day 5. Neither copy passed the test across all three parts of A. The data cannot distinguish the 42-amino-acid start from an earlier start.",
+    "assessment": "Seventeen reads near the last codon of the chromosome 1 copy on day 5 share one fragment start. Two lengths explain the two estimated positions. Neither copy passed the test across all three parts of A. The data cannot distinguish the 42-amino-acid start from an earlier start.",
     "test": "Use an independent late sample. Verify both the start of reading and the grouping of three letters at several positions across A. Check the earlier start 180 bases upstream.",
     "weakens": "Repeated evidence of initiation only at an earlier start with clear coverage across that extension would weaken a separate 42-amino-acid product.",
     "alternative": "An earlier start can give a longer chain with the same end. Position errors can split the signal at a stop."
@@ -438,5 +438,75 @@
     "test": "Compare more independent changes in species with verified copies. Check the proposed helix against a measured structure if one becomes available.",
     "weakens": "With enough independent substitutions and a verified helix, no concentration of changes on one side would weaken this prediction.",
     "alternative": "Most of the helix may face similar constraints. With few changes we cannot identify a binding surface."
+  },
+  {
+    "id": "H045",
+    "topic": "Protein",
+    "status": "open",
+    "question": "Can we identify the intact 42-amino-acid chain predicted for rat A?",
+    "assessment": "Rat A differs from human A at six positions. The published brain assignments and the single-cell measurements did not identify A. We have no confirmed match between the ribosome and protein samples.",
+    "test": "Verify both ends of one chain in cells with evidence of the RNA. Include controls with similar length and water-repelling properties.",
+    "weakens": "A sensitive negative test with adequate recovery would weaken the proposal for those cells.",
+    "alternative": "A short-lived product may break down. A ribosome could also use another reading frame."
+  },
+  {
+    "id": "H046",
+    "topic": "Protein",
+    "status": "open",
+    "question": "Can a protein fragment identify part of rat A?",
+    "assessment": "No candidate in the selected neuron measurements passed the fragment test. In the 158 unassigned slice measurements, one partial check failed with weak controls. The study related to the ribosome data had fragment checks on only two candidate scans before the pause.",
+    "test": "Use the fragment peaks to check competing sequences.",
+    "weakens": "If another peptide explains the peaks and the test can recover a weak second peptide, this would weaken the case for A in those spectra.",
+    "alternative": "The preparation could exclude A. A piece shared with a longer product cannot establish a separate 42-amino-acid chain."
+  },
+  {
+    "id": "H047",
+    "topic": "Reading",
+    "status": "weakened",
+    "question": "Are the two estimated positions at the last zebrafish codon independent signals?",
+    "assessment": "The 17 reads begin at the same RNA letter. Two fragment lengths and the original placement rule account for both estimates. There is no independent measurement of the number of ribosomes.",
+    "test": "Check another preparation with accurate positions for each fragment length. Count separate ends and, where available, distinct molecular tags.",
+    "weakens": "The same starting letter across both estimates weakens an interpretation as two separate positions.",
+    "alternative": "Different lengths of protected RNA may reflect preparation or the state of a ribosome near a shared stop."
+  },
+  {
+    "id": "H048",
+    "topic": "Reading",
+    "status": "mixed",
+    "question": "Do the rat ribosome positions favour the reading frame of A before codon 35?",
+    "assessment": "The first part of the file gave 11 of 22 different reads in A. The complete file gave 18 of 36 with the same rule. After checking the rule on the full set of controls, only two lengths qualified. The A group then had 7 of 20 reads. This one run does not establish a preference.",
+    "test": "Check another rat hippocampus sample. Verify positions with known genes for each fragment length. Require consistent groups across lengths and sites.",
+    "weakens": "A repeatable shift to a different grouping in well calibrated samples would weaken this interpretation.",
+    "alternative": "An error in position, repeated fragments or a different reading frame could give this pattern. The other groupings need no separate peptide."
+  },
+  {
+    "id": "H049",
+    "topic": "RNA",
+    "status": "supported",
+    "question": "Do RNA fragments from this rat hippocampus run support the six predicted differences from human A?",
+    "assessment": "At each of the six positions, 5 to 42 different reads support the rat prediction. We hid the three letters being tested during alignment. These fragments do not connect all six positions on one RNA molecule.",
+    "test": "Verify all six sites in one full RNA from the same sample used for protein measurements.",
+    "weakens": "Reliable sequences from the same sample specifying another amino acid would require a new target for the protein search.",
+    "alternative": "Other RNA copies, sample differences or short matches to other genes can affect these local counts."
+  },
+  {
+    "id": "H050",
+    "topic": "Reading",
+    "status": "open",
+    "question": "Does alanine at position 36 explain the reported rat peak at position 35?",
+    "assessment": "The proposed mechanism needs a ribosome holding the chain at 35 with the next codon at 36. The estimated peak changes with calibration. Other genes show no general excess for aspartate followed by alanine. The exact local comparison has too few observations.",
+    "test": "Compare the same sequence with and without the change in otherwise comparable samples. Check the position convention, length and repeated fragments. Separate amino acid effects from the letters in the codon.",
+    "weakens": "A reproducible peak with valine in otherwise comparable material, or a reliable absence with alanine, would weaken a requirement for alanine.",
+    "alternative": "The neighboring sequence, sample treatment or a shift in the assigned position could explain the reported peak."
+  },
+  {
+    "id": "H051",
+    "topic": "Reading",
+    "status": "weakened",
+    "question": "In other rat genes, do ribosomes accumulate more often before alanine than before valine after aspartate?",
+    "assessment": "Across 6,664 genes with both pairs, the adjusted signal ratio was 0.79. Only 1,803 genes had a central read for either pair. The broad prediction failed. The exact DNA comparison has little power.",
+    "test": "Check the same comparison in a separate sample with reliable positions and enough examples of the same nearby sequence.",
+    "weakens": "A similar or lower count before alanine after matching on the gene and the aspartate codon weakens this general explanation.",
+    "alternative": "Differences in fragment recovery can affect counts. A specific combination of nearby amino acids or RNA letters may behave differently."
   }
 ]

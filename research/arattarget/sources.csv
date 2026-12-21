@@ -1,0 +1,15 @@
+input,unit,algorithm,digest,url
+SRR9596299,627786997 compressed bytes,MD5,c5ee6b8bdcbb234068c1e04683830b1c,https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR959/009/SRR9596299/SRR9596299.fastq.gz
+E008_prefix,first 394909060 compressed bytes,MD5,a4a2165a223568264ba0fb9264f0b277,https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR959/009/SRR9596299/SRR9596299.fastq.gz
+ENA_metadata,TSV bytes,SHA256,0f9f6ea589e10013736ae9746d7b4ad917ea8e69b1edd4b4b6c426e6c9d5e124,"https://www.ebi.ac.uk/ena/portal/api/filereport?accession=SRR9596299&result=read_run&fields=run_accession,experiment_title,sample_title,sample_alias,experiment_alias,fastq_bytes,fastq_md5,read_count,study_accession"
+Biever_et_al,Science 2020,,,https://doi.org/10.1126/science.aay4991
+Biever_supplement,supplement page 36,,,https://fileserver-az.core.ac.uk/download/pdf/387901673.pdf#page=36
+rn7_A,646 uppercase DNA letters,SHA256,eb2844959814a20187b24a94f77840cbd1f904898478b3fddc1f1ccab6b3fbdb,https://api.genome.ucsc.edu/getData/sequence?genome=rn7;chrom=chr20;start=54422979;end=54423625
+hg38_A,129 uppercase DNA letters before strand reversal,SHA256,4c03b0fee0f8d0f206b2bacc9e5d3f3fd4b56e0c59c4ce867bee05e2e786874a,https://api.genome.ucsc.edu/getData/sequence?genome=hg38;chrom=chrX;start=2584025;end=2584154
+rn7_RefSeq,compressed bytes,SHA256,d2a97b3c900fcb55483b8bcc8f4befd120d3fda6fef39de69a9078852673307c,https://hgdownload.soe.ucsc.edu/goldenPath/rn7/database/ncbiRefSeq.txt.gz
+rn7_head,first 120000000 bytes,SHA256,ff2827fac234de611ebaaaa659966ecc423e5063277de20730a4ff9bc972018d,https://hgdownload.soe.ucsc.edu/goldenPath/rn7/bigZips/rn7.2bit
+ctrl.tsv,generated table bytes,SHA256,052a69ac16919ca1b637b8a63c0f60c76ef0cb061c09435c854fbd1da62686ac,../pause/ctrl.py
+rn7_Nnat,2462 uppercase DNA letters,SHA256,3c3c07fc40a78ae569994d7d1dafdee79a6b3a13ea69b6b3064f7e9d9743b298,https://api.genome.ucsc.edu/getData/sequence?genome=rn7;chrom=chr3;start=146226406;end=146228868
+mm39_optional,2bit bytes,SHA256,40b4c36f83e761a40ba6d1b5357435ae56dd4df4db6cbafd7f5b1a4c85c2e360,https://hgdownload.soe.ucsc.edu/goldenPath/mm39/bigZips/mm39.2bit
+hg38_optional,2bit bytes,SHA256,1f67aaa17a77b327738fe750ab37430a85dddf73c7d9189385ad1839259acec0,https://hgdownload.soe.ucsc.edu/goldenPath/hg38/bigZips/hg38.2bit
+hg38_label,RefSeq annotation at matching interval,,,https://api.genome.ucsc.edu/getData/track?genome=hg38;track=ncbiRefSeq;chrom=chr20;start=37521370;end=37521391

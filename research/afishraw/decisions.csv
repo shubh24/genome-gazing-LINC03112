@@ -1,0 +1,7 @@
+length,published_ordinal_offset,train,test,interior_ok,train_sites_mode,train_reads_mode,train_14_sites,train_14_reads,test_sites_mode,test_reads_mode,test_14_sites,test_14_reads,same_phase_end_ok,accepted
+27,11,,,0,-12,-12,17,83,-12,-12,31,98,0,
+28,11,,,0,-14,-14,156,1333,-14,-14,170,1400,0,
+29,12,,,0,-14,-14,304,4000,-14,-14,390,4544,0,
+30,12,,,0,-15,-15,166,1449,-15,-15,181,1481,0,
+31,12,,,0,-15,-15,25,187,-15,-15,28,122,0,
+32,13,,,0,-15,-15,2,9,-15,-15,5,20,0,

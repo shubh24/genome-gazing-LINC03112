@@ -33,7 +33,8 @@
     "name": "Rat neuron and hippocampus profiling",
     "accessions": [
       "SRP211959",
-      "SRP264878"
+      "SRP264878",
+      "SRR9596299"
     ],
     "source": "research/pause/report.md"
   },
@@ -788,7 +789,8 @@
       "GSE46512",
       "GSM1131537",
       "Zv9",
-      "danRer7"
+      "danRer7",
+      "SRR836199"
     ],
     "source": "research/afishreading/METHODS.md"
   },
@@ -826,5 +828,103 @@
       "SAMN50926889"
     ],
     "source": "research/acoremap/HARE.md"
+  },
+  {
+    "id": "rathipp",
+    "name": "Intact proteins from rat hippocampus and other brain regions",
+    "accessions": [
+      "PXD005424",
+      "PMC5795397"
+    ],
+    "source": "research/aratintact/METHODS.md"
+  },
+  {
+    "id": "ratpepslices",
+    "name": "Rat hippocampal slices and the study protein reference",
+    "accessions": [
+      "PXD040890",
+      "UP000002494, 2021-06-17",
+      "PMC10135248"
+    ],
+    "source": "research/aratpieces/METHODS.md"
+  },
+  {
+    "id": "ratpepneuron",
+    "name": "Rat hippocampal neuron protein measurements after selection for PRG1 and controls",
+    "accessions": [
+      "PXD088924"
+    ],
+    "source": "research/aratpieces/METHODS.md"
+  },
+  {
+    "id": "ratcell",
+    "name": "Single-cell rat hippocampus protein masses and reported forms",
+    "accessions": [
+      "PMC12404177",
+      "10.1038/s41587-025-02669-x",
+      "MSV000096472",
+      "MSV000092360"
+    ],
+    "source": "research/aratcell/METHODS.md"
+  },
+  {
+    "id": "ratmem",
+    "name": "Reviewed rat proteins from 30 through 60 amino acids",
+    "accessions": [
+      "UniProt-2026_04",
+      "Taxon 10116"
+    ],
+    "source": "research/aratintact/METHODS.md"
+  },
+  {
+    "id": "ratnnat",
+    "name": "Rat neuronatin transcripts as a check on short matches",
+    "accessions": [
+      "NM_001270867.1",
+      "NM_053601.2",
+      "NM_181687.2",
+      "rn7"
+    ],
+    "source": "research/arattarget/METHODS.md"
+  },
+  {
+    "id": "bieverms",
+    "name": "Rat neuropil proteins from the paper that reported SRR9596299",
+    "accessions": [
+      "PXD016552",
+      "PMID 32001627",
+      "10.1126/science.aay4991"
+    ],
+    "source": "research/aratbiever/METHODS.md"
+  },
+  {
+    "id": "ratcds",
+    "name": "Rat coding sequences from NCBI RefSeq",
+    "accessions": [
+      "GCF_015227675.2-RS_2023_06"
+    ],
+    "source": "research/adapairs/METHODS.md"
+  },
+  {
+    "id": "mouseribo",
+    "name": "Resting mouse cortical neurons, input from Pan-TurboID cultures",
+    "accessions": [
+      "GSE213023",
+      "PRJNA878797",
+      "SRR21503384",
+      "SRR21503376",
+      "SRR21503369",
+      "PMID 38589584"
+    ],
+    "source": "research/amouse35/METHODS.md"
+  },
+  {
+    "id": "mm39start",
+    "name": "Mouse reference and gene starts for position controls",
+    "accessions": [
+      "mm39",
+      "UCSC ncbiRefSeq"
+    ],
+    "source": "research/amouse35/METHODS.md"
   }
 ]

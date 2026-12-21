@@ -1,0 +1,8 @@
+role,partition,retained_regions,candidate_starts
+chr1,target,1,440
+chr9,target,1,440
+dhrsx,target,1,989
+end,test,2957,118280
+end,train,2487,99480
+inside,test,2205,651943
+inside,train,1893,652487

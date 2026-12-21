@@ -20,3 +20,9 @@ These analyses have no independent peer review. They do not establish a diagnosi
 ## Fish and mammal comparisons
 
 Signals in the same [fish track](../experiments/E116.md) can come from repeated fragments. The analysis of the last two positions followed inspection of the peaks. The 48-hour profile uses different samples and processing. The [mammal panel](../experiments/E117.md) includes only intact predictions in the alignments. The direct mouse and rat sequences illustrate omissions. The species share ancestors. Neither conservation nor a helical model establishes the presence of a protein.
+
+## Rat samples and protein recovery
+
+The [rat protein](../experiments/E118.md), [fragment](../experiments/E119.md) and [single-cell](../experiments/E120.md) measurements use different samples from the earlier ribosome studies. Tissue similarity does not establish the presence of RNA containing A in any of the preparations. Controls of similar length can differ greatly in how well they dissolve. Missing A from a study protein library limits that search. It does not prevent a new comparison with all available mass measurements.
+
+[The later search](../experiments/E124.md) located a protein deposit from the same paper as the rat run. There is no verified pairing by animal. The mass limit excluded intact A. The [position check](../experiments/E125.md) and [sequence pair comparison](../experiments/E126.md) reuse SRR9596299 from E122. A change in read counts can reflect how the instrument recovers different fragments. The [mouse cultures](../experiments/E127.md) differ in tissue and preparation.

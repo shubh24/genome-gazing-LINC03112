@@ -1,0 +1,7 @@
+run,trim,exact_reads,different_reads,inserts,accepted_lengths,read_lengths
+SRR21503369,0,0,0,0,0,
+SRR21503369,5,67,43,29,0,
+SRR21503376,0,0,0,0,0,
+SRR21503376,5,102,29,23,0,
+SRR21503384,0,0,0,0,0,
+SRR21503384,5,150,62,40,0,

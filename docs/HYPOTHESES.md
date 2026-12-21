@@ -138,3 +138,19 @@ The [brain comparison](../experiments/E111.md) and [motor neuron comparison](../
 - [H042](../hypotheses/H042.md) remains open. Neither copy passed the [zebrafish test](../experiments/E116.md). The signal at the last codon could occur with either of two starts.
 - [H043](../hypotheses/H043.md) addresses the proposed boundaries of positions 19–37. The evidence supports a broad area of conservation. The claim that this particular window stands out weakened after comparison with all equal-length windows.
 - [H044](../hypotheses/H044.md) concerns one side of a predicted helix. The [mammal comparison](../experiments/E117.md) lacks enough changes to locate a binding surface. All 323 main predictions match three possible zinc sites. Many other amino acids also stayed the same.
+
+## One fragment start in the day 5 fish sample
+
+[H047](../hypotheses/H047.md) asks whether two estimated positions give independent evidence. [E121](../experiments/E121.md) traced them to a single starting letter in fragments of two lengths. We retain [E116](../experiments/E116.md) as the initial comparison. The follow-up weakens an interpretation based on counting two separate positions. It cannot identify the start of translation.
+
+## Rat peptide and fragments, 20 December 2026
+
+[H045](../hypotheses/H045.md) asks whether one 42-amino-acid rat chain can be identified. [H046](../hypotheses/H046.md) asks whether any expected piece occurs. A fragment could support translation without establishing release or the exact ends. The proposed rat chain differs from the human chain in all three expected digestion products. [The brain search](../experiments/E118.md), [fragment study](../experiments/E119.md) and [single-cell table](../experiments/E120.md) address different preparations. The ribosome data come from different material.
+
+[H048](../hypotheses/H048.md) asks whether the grouping of letters for A is preferred. [H049](../hypotheses/H049.md) asks whether the RNA supports the six rat sequence differences. [E122](../experiments/E122.md) supports those six differences. Evidence for the grouping depends on the allowed lengths. We need another sample with reliable positions in several lengths to establish a preference.
+
+## A possible effect of the next amino acid
+
+[H050](../hypotheses/H050.md) asks whether V36A explains the proposed delay at 35. V36A means alanine in the rat prediction in place of human valine. If 35 refers to the next codon to read, this would put the growing chain at 34. [The position check](../experiments/E125.md) tests a necessary condition. It gives no stable assignment to 35 in the complete Biever file. We cannot resolve the published observation from Glock cultures.
+
+[H051](../hypotheses/H051.md) predicts a general increase with alanine after aspartate. The [control genes](../experiments/E126.md) give a lower count. A specific effect in A could still depend on the surrounding amino acids. The [mouse data](../experiments/E127.md) are from a separate preparation and cannot isolate the change at 36.

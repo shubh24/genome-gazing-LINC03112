@@ -21,9 +21,40 @@ An [earlier search of 2,059,870 human brain spectra](experiments/E091.md) also f
 | Could a ribosome read past the stop signal? | [Three RNA models](experiments/E104.md) could specify 133 amino acids if this happens. The ribosome data do not establish it. |
 | Could A affect calcium pumps? | RNA for [three pump genes](experiments/E108.md) rose with RNA over A in all 12 donors. Many other genes showed the same change. This cannot identify a partner. A [simulation control](experiments/E051.md) failed to recover a known interaction. |
 
+## What about rat brain?
+
+**[Rat studies are on hold.](docs/RAT_PAUSE.md)** We stopped new downloads and tests. The existing measurements do not establish that cells release the complete chain or that it stays in a membrane.
+
+The earlier [rat ribosome signal](experiments/E072.md) came from the hippocampus, a brain region. In the [complete file](research/arattarget/README.md), the RNA supported all six predicted differences between rat and human A. The differences affect all three pieces that we expected after an enzyme cut the chain. We used the rat prediction for the protein searches.
+
+A ribosome reads groups of three RNA letters. We estimated its position on each RNA fragment. The original rule placed 18 of 36 different reads in the grouping for A before position 35. When we checked the rule against more known genes, only two fragment lengths passed. Then 7 of 20 reads fit A. The sample cannot show a clear preference. We cannot rank the species.
+
+[![The six differences in A and the effect of two rules for counting rat reads.](research/arattarget/rat_reading.svg)](experiments/E122.md)
+
+We could not confirm a match between the samples in the protein studies and the ribosome study.
+
+| Rat measurement | Result |
+|---|---|
+| [Intact proteins in the hippocampus](research/aratintact/README.md) | We checked 10,970 initial scans and 11,051 fragment scans. None of the 23 possible matches gave convincing evidence for A. The search recovered seven of seven and 23 of 24 known forms. |
+| [Fragments in neurons](research/aratpieces/README.md) | All 39 mass matches were for the first piece. A different sequence scored higher in every scan. No scan passed for A. |
+| [Tissue slices](research/aratpieces/README.md#hippocampal-slices) | Of 317 mass matches, 158 lacked an accepted sequence. [One recovered measurement](research/aratslices/README.md) showed no matching cuts. The control also failed. |
+| [Protein data from the same paper as the ribosome run](research/aratbiever/README.md) | The study excluded chains above 4,600 daltons. Rat A would weigh about 4,745. Of 115 matches to the mass of a piece, two had a new fragment check. Both fit other sequences better. We paused with 113 still unchecked. |
+| [Individual cells](research/aratcell/README.md) | None of 566 reported masses from 5,272 cells matched any of eight predictions. The study scored another 5,537 cells against a list that lacked A. |
+
+The tests leave [the complete rat peptide](hypotheses/H045.md) open. A short peptide that repels water could be lost during sample preparation. We have no measurement of A in a membrane.
+
+## Could position 36 explain a delay at 35?
+
+Rat A predicts alanine at 36. Mouse and human A predict valine. If a ribosome holds the chain at 35, it takes the next amino acid at 36. Two results weaken this explanation for the [proposed pause](hypotheses/H050.md).
+
+- In [one complete rat file](research/apause35/README.md), the peak moved from 35 to 30 when we checked positions against more known genes. Of 34 readings near the proposed pause, only one placed the ribosome at the expected first letter of codon 35. The [original report](https://conjectures.claude.com/genome-gazing/25) concerns a different study. We have checked only 0.69% of the reads in its six untreated runs.
+- In [6,664 other rat genes](research/adapairs/README.md), the signal after aspartate was about 21% lower when alanine came next than when valine came next. This is a count of RNA fragments. It cannot measure the time an individual ribosome waits. There were too few examples with the exact neighboring letters to decide the case for A.
+
+In [three mouse neuron samples](research/amouse35/README.md), the control tests could not establish reliable positions. This comparison cannot tell us if the change at 36 affects reading.
+
 ## Do fish ribosomes read A?
 
-In [one day 5 zebrafish sample](research/afishreading/README.md), two positions in the last group of three letters carried **17 of 29 signal units** on chromosome 1. The pattern resembles signals at the ends of known genes. We chose this comparison after seeing the signals. Neither copy passed our planned test for reading the whole sequence.
+In [one day 5 zebrafish sample](research/afishreading/README.md), two estimated positions in the last codon carried **17 of 29 signal units** on chromosome 1. We then checked [all 121,349,883 original reads](research/afishraw/README.md). The 17 fragments started at **one RNA letter**. Eleven were 27 letters long and six were 30 letters long. The placement rule for the two lengths accounts for both peaks. Neither copy passed our planned test for reading the whole sequence.
 
 An earlier start could give **102 amino acids with the same last 42**. Both predictions have the same stop. We cannot tell which start the cell used. At 48 hours, [a separate study](research/afishreading/g11.md) showed signal at only one position. The samples contain whole animals.
 

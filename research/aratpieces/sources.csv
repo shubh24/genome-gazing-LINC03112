@@ -1,0 +1,17 @@
+file,source,bytes,archive_member,sha256
+rat.fasta,https://ftp.pride.ebi.ac.uk/pride/data/archive/2023/05/PXD040890/uniprot-proteome_UP000002494_17_06_2021.fasta,20913215,,5a8c4a43a5b4d858130e925e06f8f34f7e14de5defd4e67a231c5b6e879ee636
+settings,https://ftp.pride.ebi.ac.uk/pride/data/archive/2026/12/PXD088924/mqpar.xml,29549,,4868be13e748ba06cf7e52a6aafee622c9262b81ce0cd743ad8ec6de81ce4036
+samples,https://ftp.pride.ebi.ac.uk/pride/data/archive/2023/05/PXD040890/sample_list.txt,513,,0eaabdcde6bc8c9fb0c1f5135d8bf3efca902ae1a75c7777f873c31ba6efcbd6
+rn7.json,https://api.genome.ucsc.edu/getData/sequence?genome=rn7;chrom=chr20;start=54419500;end=54427000,7657,,607f4d2039b2c3f97c1ec78631257e8bc0a00187d2abd49a2c6134a940dd5aea
+combined_msmsScans.txt,https://ftp.pride.ebi.ac.uk/pride/data/archive/2026/12/PXD088924/combined.zip,64151751,combined/txt/msmsScans.txt,a0f3eff79db5660ba290f56fb5301dbf98b5987ea3b5a934fd65c310c7c41d3c
+combined_parameters.txt,https://ftp.pride.ebi.ac.uk/pride/data/archive/2026/12/PXD088924/combined.zip,3878,combined/txt/parameters.txt,3eec2c1e3c78be92805badb96c094104e9c61de976351403cde9e4f450e260ce
+combined_peptides.txt,https://ftp.pride.ebi.ac.uk/pride/data/archive/2026/12/PXD088924/combined.zip,6729707,combined/txt/peptides.txt,6c7a07a5f8621d5450b505e756f392a083d283ab49a4a53b146de11e544262db
+combined_summary.txt,https://ftp.pride.ebi.ac.uk/pride/data/archive/2026/12/PXD088924/combined.zip,2718,combined/txt/summary.txt,3057c51fe28bb1e48601d5bddd6565ff4057bd200de9790331cbe17262bb8dbb
+MQ_MP_accumulatedMsmsScans.txt,https://ftp.pride.ebi.ac.uk/pride/data/archive/2023/05/PXD040890/MQ_MP.zip,170629906,MQ_MP/txt/accumulatedMsmsScans.txt,3499d3b116b1e68ab35f036f14bfff37f922bb84c88001eb4525a42e27fc6169
+MQ_MP_parameters.txt,https://ftp.pride.ebi.ac.uk/pride/data/archive/2023/05/PXD040890/MQ_MP.zip,3526,MQ_MP/txt/parameters.txt,0d591448334fd231181836c1c8710b795e796933055853b321c71a0afb5ac1ea
+MQ_MP_peptides.txt,https://ftp.pride.ebi.ac.uk/pride/data/archive/2023/05/PXD040890/MQ_MP.zip,14267274,MQ_MP/txt/peptides.txt,480153eeb15c46fcf32b72ac76b086eacdc7491ffba2611279039c156407fe9b
+MQ_MP_summary.txt,https://ftp.pride.ebi.ac.uk/pride/data/archive/2023/05/PXD040890/MQ_MP.zip,5701,MQ_MP/txt/summary.txt,43c3ec2d6ba1ad92f254d44855d308bb70d2d395621549c8a153c024603debee
+MQ_NM_accumulatedMsmsScans.txt,https://ftp.pride.ebi.ac.uk/pride/data/archive/2023/05/PXD040890/MQ_NM.zip,154986906,MQ_NM/txt/accumulatedMsmsScans.txt,b441e886e0722df8a742613988e9caf3750aeafcb64908404b017f08f29e01b2
+MQ_NM_parameters.txt,https://ftp.pride.ebi.ac.uk/pride/data/archive/2023/05/PXD040890/MQ_NM.zip,3526,MQ_NM/txt/parameters.txt,7a4b5aa21c42af9e0bfa3db1b8c39510d04e8803a810c4db9e37011805dc5e69
+MQ_NM_peptides.txt,https://ftp.pride.ebi.ac.uk/pride/data/archive/2023/05/PXD040890/MQ_NM.zip,19796990,MQ_NM/txt/peptides.txt,17ab74e606f8bf44aaa257da46b1174fb55bfc95992ccd7c6edbb2abcd0bd90a
+MQ_NM_summary.txt,https://ftp.pride.ebi.ac.uk/pride/data/archive/2023/05/PXD040890/MQ_NM.zip,5730,MQ_NM/txt/summary.txt,4e33885a60dcf27b2b21436dc6a9e8302aa5bb07770f2fc195944980bbe2498f

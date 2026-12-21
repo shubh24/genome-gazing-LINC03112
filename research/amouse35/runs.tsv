@@ -1,0 +1,4 @@
+run_accession	sample_alias	experiment_title	read_count	base_count	fastq_bytes	fastq_md5	fastq_ftp
+SRR21503369	GSM6568770	Illumina NovaSeq 6000 sequencing: GSM6568770: REST_Pan_in_rep_3 [Ribo-Seq] Mus musculus OTHER	31502146	1045834230	446404284	43ee3c5016024a968db75ada78f472fc	ftp.sra.ebi.ac.uk/vol1/fastq/SRR215/069/SRR21503369/SRR21503369.fastq.gz
+SRR21503376	GSM6568762	Illumina NovaSeq 6000 sequencing: GSM6568762: REST_Pan_in_rep_2 [Ribo-Seq] Mus musculus OTHER	29274768	961554771	432814423	5eb4e1a5a9dc29e611509c5ee5440b0e	ftp.sra.ebi.ac.uk/vol1/fastq/SRR215/076/SRR21503376/SRR21503376.fastq.gz
+SRR21503384	GSM6568754	Illumina NovaSeq 6000 sequencing: GSM6568754: REST_Pan_in_rep_1 [Ribo-Seq] Mus musculus OTHER	86236541	2667407222	1141539301	1a2a20bbc159f398d940f616a21491c0	ftp.sra.ebi.ac.uk/vol1/fastq/SRR215/084/SRR21503384/SRR21503384.fastq.gz

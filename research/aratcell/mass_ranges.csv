@@ -1,0 +1,4 @@
+group,count,min_Da,max_Da,below4000,from4000_to_below5000
+features,566,3518.88,62080.12,3,29
+tissue,23,4933.52,49968.6,0,2
+theory,165,4960.49,62149.56,0,1

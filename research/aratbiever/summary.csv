@@ -1,0 +1,10 @@
+top,tolerance_Da,target,model,records,passed,passed_both,max_breaks,flags
+50,0.5,controls,assigned,1,1,1,9,
+50,0.5,A,assigned,2,2,2,8,
+50,0.5,A,A,2,0,0,2,0
+100,0.5,controls,assigned,1,1,1,9,
+100,0.5,A,assigned,2,2,2,8,
+100,0.5,A,A,2,0,0,2,
+50,0.25,controls,assigned,1,1,1,9,
+50,0.25,A,assigned,2,2,2,8,
+50,0.25,A,A,2,0,0,2,

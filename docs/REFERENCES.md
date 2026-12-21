@@ -19,6 +19,14 @@ Zenodo:16897791
 
 [E011](../experiments/E011.md) · [E024](../experiments/E024.md) · [E026](../experiments/E026.md) · [E029](../experiments/E029.md) · [E041](../experiments/E041.md) · [E042](../experiments/E042.md) · [E054](../experiments/E054.md) · [E056](../experiments/E056.md) · [E058](../experiments/E058.md) · [E061](../experiments/E061.md) · [E063](../experiments/E063.md) · [E065](../experiments/E065.md) · [E066](../experiments/E066.md) · [E067](../experiments/E067.md) · [E082](../experiments/E082.md) · [E104](../experiments/E104.md)
 
+## bieverms
+
+**[Rat neuropil proteins from the paper that reported SRR9596299](../research/aratbiever/METHODS.md)**
+
+PXD016552 · PMID 32001627 · 10.1126/science.aay4991
+
+[E124](../experiments/E124.md)
+
 ## binding
 
 **[NGN2 binding and DNA accessibility](../research/switch/README.md)**
@@ -191,9 +199,9 @@ GSE53693 · SRP034750 · PMID:24705786 · GRCz11 · Giraldez v9
 
 **[Zebrafish ribosome profiles from eight developmental stages](../research/afishreading/METHODS.md)**
 
-GSE46512 · GSM1131537 · Zv9 · danRer7
+GSE46512 · GSM1131537 · Zv9 · danRer7 · SRR836199
 
-[E116](../experiments/E116.md)
+[E116](../experiments/E116.md) · [E121](../experiments/E121.md)
 
 ## fishinput
 
@@ -371,6 +379,14 @@ PMID:15359728 · PMC2820399
 
 [E110](../experiments/E110.md) · [E112](../experiments/E112.md)
 
+## mm39start
+
+**[Mouse reference and gene starts for position controls](../research/amouse35/METHODS.md)**
+
+mm39 · UCSC ncbiRefSeq
+
+[E127](../experiments/E127.md)
+
 ## motorfractions
 
 **[Matched lysate and synaptic fractions from 12 human motor neuron lines](../research/aneuralfractions/METHODS.md)**
@@ -385,7 +401,7 @@ PXD041543 · 10.1007/s00401-023-02611-y
 
 GSE96107 · OZ077248.1
 
-[E021](../experiments/E021.md) · [E067](../experiments/E067.md) · [E071](../experiments/E071.md) · [E075](../experiments/E075.md) · [E117](../experiments/E117.md)
+[E021](../experiments/E021.md) · [E067](../experiments/E067.md) · [E071](../experiments/E071.md) · [E075](../experiments/E075.md) · [E117](../experiments/E117.md) · [E126](../experiments/E126.md) · [E127](../experiments/E127.md)
 
 ## mousechange
 
@@ -394,6 +410,14 @@ GSE96107 · OZ077248.1
 GSE222464 · PRJNA922155
 
 [E032](../experiments/E032.md) · [E033](../experiments/E033.md)
+
+## mouseribo
+
+**[Resting mouse cortical neurons, input from Pan-TurboID cultures](../research/amouse35/METHODS.md)**
+
+GSE213023 · PRJNA878797 · SRR21503384 · SRR21503376 · SRR21503369 · PMID 38589584
+
+[E127](../experiments/E127.md)
 
 ## mxireduction
 
@@ -449,7 +473,7 @@ PMC10842930
 
 Genome-Gazing-25 · SRP048825 · SRP071232 · SRP071235 · SRP109126 · SRP328685 · SRP524765
 
-[E001](../experiments/E001.md) · [E005](../experiments/E005.md) · [E006](../experiments/E006.md) · [E057](../experiments/E057.md) · [E080](../experiments/E080.md) · [E081](../experiments/E081.md)
+[E001](../experiments/E001.md) · [E005](../experiments/E005.md) · [E006](../experiments/E006.md) · [E057](../experiments/E057.md) · [E080](../experiments/E080.md) · [E081](../experiments/E081.md) · [E125](../experiments/E125.md)
 
 ## other
 
@@ -519,9 +543,25 @@ SRP328685 · GSE180240 · PRJNA747247 · ERP111066
 
 **[Rat neuron and hippocampus profiling](../research/pause/report.md)**
 
-SRP211959 · SRP264878
+SRP211959 · SRP264878 · SRR9596299
 
-[E007](../experiments/E007.md) · [E008](../experiments/E008.md) · [E067](../experiments/E067.md) · [E072](../experiments/E072.md)
+[E007](../experiments/E007.md) · [E008](../experiments/E008.md) · [E067](../experiments/E067.md) · [E072](../experiments/E072.md) · [E122](../experiments/E122.md) · [E124](../experiments/E124.md) · [E125](../experiments/E125.md) · [E126](../experiments/E126.md)
+
+## ratcds
+
+**[Rat coding sequences from NCBI RefSeq](../research/adapairs/METHODS.md)**
+
+GCF_015227675.2-RS_2023_06
+
+[E126](../experiments/E126.md)
+
+## ratcell
+
+**[Single-cell rat hippocampus protein masses and reported forms](../research/aratcell/METHODS.md)**
+
+PMC12404177 · 10.1038/s41587-025-02669-x · MSV000096472 · MSV000092360
+
+[E120](../experiments/E120.md)
 
 ## rates
 
@@ -530,6 +570,46 @@ SRP211959 · SRP264878
 GSE212990 · GSE191168
 
 [E065](../experiments/E065.md)
+
+## rathipp
+
+**[Intact proteins from rat hippocampus and other brain regions](../research/aratintact/METHODS.md)**
+
+PXD005424 · PMC5795397
+
+[E118](../experiments/E118.md)
+
+## ratmem
+
+**[Reviewed rat proteins from 30 through 60 amino acids](../research/aratintact/METHODS.md)**
+
+UniProt-2026_04 · Taxon 10116
+
+[E118](../experiments/E118.md)
+
+## ratnnat
+
+**[Rat neuronatin transcripts as a check on short matches](../research/arattarget/METHODS.md)**
+
+NM_001270867.1 · NM_053601.2 · NM_181687.2 · rn7
+
+[E122](../experiments/E122.md)
+
+## ratpepneuron
+
+**[Rat hippocampal neuron protein measurements after selection for PRG1 and controls](../research/aratpieces/METHODS.md)**
+
+PXD088924
+
+[E119](../experiments/E119.md)
+
+## ratpepslices
+
+**[Rat hippocampal slices and the study protein reference](../research/aratpieces/METHODS.md)**
+
+PXD040890 · UP000002494, 2021-06-17 · PMC10135248
+
+[E119](../experiments/E119.md) · [E123](../experiments/E123.md)
 
 ## rayfish
 
@@ -545,7 +625,7 @@ NC_137366.1 · NW_024704745.1 · NC_140996.1
 
 GRCh38 · UCSC-multiz100way · phyloP · Ensembl-EPO · MANE-1.5 · UCSC-refGene · rn7 · danRer11
 
-[E001](../experiments/E001.md) · [E002](../experiments/E002.md) · [E003](../experiments/E003.md) · [E004](../experiments/E004.md) · [E005](../experiments/E005.md) · [E012](../experiments/E012.md) · [E039](../experiments/E039.md) · [E058](../experiments/E058.md) · [E059](../experiments/E059.md) · [E060](../experiments/E060.md) · [E061](../experiments/E061.md) · [E062](../experiments/E062.md) · [E063](../experiments/E063.md) · [E064](../experiments/E064.md) · [E067](../experiments/E067.md) · [E068](../experiments/E068.md) · [E069](../experiments/E069.md) · [E070](../experiments/E070.md) · [E072](../experiments/E072.md) · [E073](../experiments/E073.md) · [E074](../experiments/E074.md) · [E075](../experiments/E075.md) · [E076](../experiments/E076.md) · [E078](../experiments/E078.md) · [E079](../experiments/E079.md) · [E080](../experiments/E080.md) · [E081](../experiments/E081.md) · [E082](../experiments/E082.md) · [E083](../experiments/E083.md) · [E084](../experiments/E084.md) · [E085](../experiments/E085.md) · [E086](../experiments/E086.md) · [E087](../experiments/E087.md) · [E088](../experiments/E088.md) · [E089](../experiments/E089.md) · [E090](../experiments/E090.md) · [E091](../experiments/E091.md) · [E093](../experiments/E093.md) · [E094](../experiments/E094.md) · [E095](../experiments/E095.md) · [E097](../experiments/E097.md) · [E098](../experiments/E098.md) · [E099](../experiments/E099.md) · [E100](../experiments/E100.md) · [E101](../experiments/E101.md) · [E102](../experiments/E102.md) · [E103](../experiments/E103.md) · [E104](../experiments/E104.md) · [E105](../experiments/E105.md) · [E106](../experiments/E106.md) · [E107](../experiments/E107.md) · [E109](../experiments/E109.md) · [E110](../experiments/E110.md) · [E111](../experiments/E111.md) · [E112](../experiments/E112.md) · [E113](../experiments/E113.md) · [E114](../experiments/E114.md) · [E115](../experiments/E115.md) · [E116](../experiments/E116.md) · [E117](../experiments/E117.md)
+[E001](../experiments/E001.md) · [E002](../experiments/E002.md) · [E003](../experiments/E003.md) · [E004](../experiments/E004.md) · [E005](../experiments/E005.md) · [E012](../experiments/E012.md) · [E039](../experiments/E039.md) · [E058](../experiments/E058.md) · [E059](../experiments/E059.md) · [E060](../experiments/E060.md) · [E061](../experiments/E061.md) · [E062](../experiments/E062.md) · [E063](../experiments/E063.md) · [E064](../experiments/E064.md) · [E067](../experiments/E067.md) · [E068](../experiments/E068.md) · [E069](../experiments/E069.md) · [E070](../experiments/E070.md) · [E072](../experiments/E072.md) · [E073](../experiments/E073.md) · [E074](../experiments/E074.md) · [E075](../experiments/E075.md) · [E076](../experiments/E076.md) · [E078](../experiments/E078.md) · [E079](../experiments/E079.md) · [E080](../experiments/E080.md) · [E081](../experiments/E081.md) · [E082](../experiments/E082.md) · [E083](../experiments/E083.md) · [E084](../experiments/E084.md) · [E085](../experiments/E085.md) · [E086](../experiments/E086.md) · [E087](../experiments/E087.md) · [E088](../experiments/E088.md) · [E089](../experiments/E089.md) · [E090](../experiments/E090.md) · [E091](../experiments/E091.md) · [E093](../experiments/E093.md) · [E094](../experiments/E094.md) · [E095](../experiments/E095.md) · [E097](../experiments/E097.md) · [E098](../experiments/E098.md) · [E099](../experiments/E099.md) · [E100](../experiments/E100.md) · [E101](../experiments/E101.md) · [E102](../experiments/E102.md) · [E103](../experiments/E103.md) · [E104](../experiments/E104.md) · [E105](../experiments/E105.md) · [E106](../experiments/E106.md) · [E107](../experiments/E107.md) · [E109](../experiments/E109.md) · [E110](../experiments/E110.md) · [E111](../experiments/E111.md) · [E112](../experiments/E112.md) · [E113](../experiments/E113.md) · [E114](../experiments/E114.md) · [E115](../experiments/E115.md) · [E116](../experiments/E116.md) · [E117](../experiments/E117.md) · [E118](../experiments/E118.md) · [E119](../experiments/E119.md) · [E120](../experiments/E120.md) · [E121](../experiments/E121.md) · [E122](../experiments/E122.md) · [E123](../experiments/E123.md) · [E124](../experiments/E124.md) · [E125](../experiments/E125.md) · [E126](../experiments/E126.md) · [E127](../experiments/E127.md)
 
 ## relome
 

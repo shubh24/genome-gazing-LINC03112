@@ -197,3 +197,13 @@ The [brain selection](../research/aactin/METHODS.md) specifies how to obtain the
 ## Fish reading and mammal conservation
 
 See the [two fish studies](../research/afishreading/METHODS.md), [48-hour conversion](../research/afishreading/g11.md) and [mammal comparison](../research/acoremap/METHODS.md). The main validator checks the saved outputs offline. To regenerate the day 5 diagram run `python3 research/afishreading/end_chart.py` from the repository root.
+
+## Rat protein data and the original zebrafish reads
+
+Follow the separate methods for [intact rat brain measurements](../research/aratintact/METHODS.md), [rat pieces](../research/aratpieces/METHODS.md) and [individual rat cells](../research/aratcell/METHODS.md). The main offline check also compares the rn7 sequence, the joined fragments and the predicted mass before chemical changes. Follow the [day 5 raw check](../research/afishraw/METHODS.md) to reproduce the original read counts. This is the same library as the day 5 track in E116. The diagram now also uses the saved raw insert counts.
+
+[The complete rat reading check](../research/arattarget/METHODS.md) uses the run from E008 and E072. To rebuild the [rat diagram](../research/arattarget/rat_reading.svg), run `python3 research/arattarget/rat_reading.py`. It reads the rat and human predictions, the three proposed pieces and the full run counts. Add `--check` to compare with the saved file.
+
+The [slice follow-up](../research/aratslices/METHODS.md) reuses E119. It links the public index to instrument scans. Network failures can affect which spectra a later search retrieves.
+
+See the [Biever protein search](../research/aratbiever/METHODS.md), [rat position test](../research/apause35/METHODS.md), [matched coding genes](../research/adapairs/METHODS.md) and [mouse comparison](../research/amouse35/METHODS.md). Use the saved selection and request record for the E124 results at the pause. The guide and repository checks use local files only.
