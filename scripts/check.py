@@ -192,3 +192,4 @@ assert len({(r['run'],r['scan']) for r in target})==1604
 pump=rows('brainserca/calibration')
 assert [sum(r[k]=='True' for r in pump) for k in ('passes','alternate')]==[8,9]
 print('Human brain results verified')
+subprocess.run([sys.executable,'check.py'],cwd=root/'research/sercamodel',check=True)

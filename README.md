@@ -4,6 +4,10 @@
 
 [Genome Gazing conjecture 25](https://conjectures.claude.com/genome-gazing/25) asks whether a conserved sequence in LINC03112 encodes a functional small protein. This repository records independent calculations on public data. Some tests reuse the original studies. We did no laboratory experiments.
 
+## SERCA2 simulations
+
+**The proposed peptide had more contacts than its shuffled control at one starting angle and fewer at the other.** The difference was already present at the end of preparation. The [eight simulations](research/sercamodel/README.md) tested short segments near a proposed site. They do not establish binding or a change in calcium transport. The earlier test with fixed structures also depended on the pump structure. See [methods and checks](research/sercamodel/METHODS.md).
+
 ## Latest human tests
 
 **RING1 and RNF2.** The [human regulator tests](research/ringpair/README.md) did not show a consistent increase specific to the 129 bases. In six human neural precursor samples, we counted 15 matching pairs in controls and seven after RING1 loss. The rate fell by 51%. A section common to both RNA versions fell by 53%. The samples also differed in markers of neural development. In a separate human cell line, loss of both proteins gave different results under different test conditions. The [original stem cell result](research/rnfcheck/README.md) remains unexplained.

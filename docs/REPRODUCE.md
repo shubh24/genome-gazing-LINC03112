@@ -143,3 +143,7 @@ The following checks use the saved tables. Python 3.11 or later is sufficient. T
 ```
 
 The [human RNA methods](../research/ringpair/METHODS.md) include the six H9 raw libraries and controls in other cell lines. The [HeLa protein methods](../research/sercacheck/README.md#repeat-the-analysis) use selected ranges of three Thermo files. The [comparison of RNA levels](../research/sercacheck/context.md#repeat-the-analysis) uses separate HeLa and neural studies. The [human brain search](../research/brainserca/METHODS.md) uses the deposited peak lists. The [extra comparison for scan 3760](../research/sercacheck/brain.md#reproduction) uses the same protein reference and one of those lists. The [TUNAR benchmark](../research/tunar/README.md#repeat-the-checks) separates computer predictions, catalog entries and experimental measurements. Use different temporary directories for these procedures. Keep the large files outside Git.
+
+## SERCA2 models
+
+Run `(cd research/sercamodel && python3 check.py)` to check the saved tables. The [simulation methods](../research/sercamodel/METHODS.md) give separate commands for the fixed structure scores, the archived trajectories and a new dynamics run. Only the latter two require the local audit archive.
