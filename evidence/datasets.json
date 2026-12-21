@@ -676,5 +676,32 @@
       "10.64898/2026.10.15.759350"
     ],
     "source": "research/framepost/RELOME.md"
+  },
+  {
+    "id": "pond",
+    "name": "Sergei L. Kosakovsky Pond, review of conjecture 25",
+    "accessions": [
+      "Pond-2026-12-18"
+    ],
+    "source": "research/pondaudit/README.md"
+  },
+  {
+    "id": "rayfish",
+    "name": "NCBI reference regions for the blonde ray, elephant shark and Greenland shark",
+    "accessions": [
+      "NC_137366.1",
+      "NW_024704745.1",
+      "NC_140996.1"
+    ],
+    "source": "research/pondfish/README.md"
+  },
+  {
+    "id": "secis",
+    "name": "Mammalian machinery for inserting selenocysteine",
+    "accessions": [
+      "PMC1084265",
+      "PMID:11265756"
+    ],
+    "source": "research/pondaudit/TAIL.md"
   }
 ]

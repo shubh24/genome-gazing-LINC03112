@@ -2,6 +2,10 @@
 
 [Home](README.md) · [All analyses](experiments/README.md) · [Detailed log](docs/LOG.md)
 
+## A close match in a ray and two sharks
+
+[The fish check](research/pondfish/README.md) confirms the reported amino acid counts. The three printed intervals end at the first letter of the stop. Two more letters complete each sequence. [The proposed sites near the end of A](research/pondaudit/TAIL.md) are conserved, as are most other positions. No chemical interaction follows from these counts alone.
+
 ## A matching mass can come from another protein
 
 The strongest match for unchanged A in the [brain search](research/aprotein/README.md) had fragments consistent with three cuts along A. The same measurement supported six cuts along a known brain protein, [neurogranin](research/aprotein/COMPETITION.md). Only one possible cut in A remained after removing shared peaks. No spectrum identified the complete A chain. The [control check](research/aprotein/CONTROL.md) showed how easily the rule could miss a real peptide.

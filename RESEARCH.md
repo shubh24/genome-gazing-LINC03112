@@ -8,6 +8,12 @@ This page includes the RNA start analysis and the subsequent tests. Follow the l
 
 [Genome Gazing conjecture 25](https://conjectures.claude.com/genome-gazing/25) asks whether a conserved sequence in LINC03112 encodes a functional small protein. This repository records independent calculations on public data. Some tests reuse the original studies. We did no laboratory experiments.
 
+## Conservation and the proposed chemical roles
+
+[Our review of Pond’s article](research/pondaudit/README.md) separates models of DNA change from measurements of the product. A reported rate ratio of about 57 favors preservation of the amino acids. It gives no probability of a functional peptide.
+
+[The tail check](research/pondaudit/TAIL.md) reuses the same 38 nonhuman references as E001. Positions 33, 38 and 40 matched in all 38. So did 34 other positions. [A direct check of three fish references](research/pondfish/README.md) reproduced the reported amino acid sequences and DNA change counts. These observations leave zinc binding and a sulfur link between cysteines open.
+
 ## Evidence for the complete chain
 
 A [human precursor fragment](research/aend/README.md) could place a ribosome near the last three instructions of A. Other known genes [failed to confirm that position estimate](experiments/E089.md). [PhyloCSF](research/framepost/README.md) detected a region with the same grouping of three letters as A. It cannot establish the exact ends or confirm a peptide. We did not reproduce the [Relome prediction](research/framepost/RELOME.md).

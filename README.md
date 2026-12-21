@@ -14,6 +14,12 @@ The 129 letters could specify a peptide, a short chain of 42 amino acids. We cal
 
 The same rule [missed most individual spectra assigned to two known peptides](research/aprotein/CONTROL.md). We cannot rule out A. Our next priority is to search measurements from developing human neurons. We will include A in the search list and check that the method can detect other short membrane proteins in those samples. [Detecting A](hypotheses/H032.md) and [showing what A does](hypotheses/H003.md) are separate questions.
 
+## What do the ray and shark sequences tell us?
+
+We checked three sites from [Pond’s review](research/pondaudit/README.md). The [blonde ray](research/pondfish/README.md) matches all 42 predicted human amino acids. The elephant shark and Greenland shark each match 41. None has the standard B start at the human distance.
+
+The [three proposed sites near the end of A](research/pondaudit/TAIL.md) match in all 38 references from an earlier comparison. So do 34 of the remaining 39 positions. The sequence alone cannot tell us whether A [binds zinc](hypotheses/H033.md) or [forms a disulfide bond](hypotheses/H034.md).
+
 ## What changed as the cells became neurons?
 
 One human study found two versions of the RNA message from LINC03112. One contains the full 129 letters. The other leaves them out. As the cells developed, the version with the sequence became much more common.

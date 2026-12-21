@@ -318,5 +318,25 @@
     "test": "Check developing human neural samples that contain the relevant RNA. First recover known short membrane proteins. Look for the mass of the whole chain and matching fragments from both ends. Compare other possible sequences and repeat in separate samples.",
     "weakens": "Repeated absence in relevant samples with demonstrated sensitivity to similarly scarce short membrane proteins would weaken the case for a detectable intact chain.",
     "alternative": "The chain could act during translation, break down quickly or occur in a different form. An intact chain alone would leave its function open."
+  },
+  {
+    "id": "H033",
+    "topic": "Protein",
+    "status": "open",
+    "question": "Does the tail of A bind zinc?",
+    "assessment": "Pond proposed a role for cysteines 33 and 38 and histidine 40. All three match in 38 earlier references. Many other positions also match. No measurement establishes zinc binding.",
+    "test": "Look for evidence that an identified form of A binds zinc at a specific site. Check competing explanations and comparison proteins.",
+    "weakens": "Absence of binding in correctly folded A under relevant conditions with successful controls would weaken this proposal.",
+    "alternative": "These positions could matter for folding, another interaction or a role during translation."
+  },
+  {
+    "id": "H034",
+    "topic": "Protein",
+    "status": "open",
+    "question": "Does the tail of A form a disulfide bond?",
+    "assessment": "The two proposed cysteines are conserved in the earlier comparison. Their spacing in a folded molecule and their chemical state remain unknown.",
+    "test": "Look for direct evidence of linked sulfur atoms. Distinguish a link within one chain from a link between chains.",
+    "weakens": "Evidence that both cysteines remain unlinked in the relevant cell compartment would weaken this proposal.",
+    "alternative": "The cysteines could have another role. The sequence would also fit a chain that acts while a ribosome makes it."
   }
 ]

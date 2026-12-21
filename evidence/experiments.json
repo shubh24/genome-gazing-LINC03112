@@ -2143,5 +2143,90 @@
       "research/framepost/RELOME.md"
     ],
     "artifacts": []
+  },
+  {
+    "id": "E097",
+    "topic": "Evolution",
+    "kind": "review",
+    "question": "What does the Pond review add to the case for A?",
+    "method": "Compare the published evolutionary and variant claims with E003, E004, E034, E067, E078 and the E091 brain search. Check the controls and the reading frames.",
+    "result": "The reported ratio of about 57 compares two estimated rates of DNA change. It supports preservation of A. The human B stop did not occur in the 117 monkeys at the same spacing in E078.",
+    "limit": "We did not repeat the selection models. The source reuses some alignments. These predictions cannot establish a finished product, peptide chemistry or health outcomes.",
+    "datasets": [
+      "pond",
+      "ref",
+      "mammalalign",
+      "variants",
+      "cortexforms",
+      "toprepo"
+    ],
+    "reports": [
+      "research/pondaudit/README.md"
+    ],
+    "artifacts": []
+  },
+  {
+    "id": "E098",
+    "topic": "Evolution",
+    "kind": "reanalysis",
+    "question": "Do the three proposed sites stand out from the rest of A?",
+    "method": "Reuse the 38 intact nonhuman references in E001 and E004. Count amino acid matches and changes of DNA triplets at all 42 positions. Check the earlier E034 variant rows.",
+    "result": "All 38 matched cysteines 33 and 38 and histidine 40. The DNA triplet differed in 2, 28 and 7 references respectively. In total, 37 of 42 amino acids matched in every reference. H40Q and H40Y each occurred once outside human B.",
+    "limit": "The proposal identified the sites before this check. Shared ancestry and widespread conservation limit the comparison. No chemical interaction or effect in people was measured.",
+    "datasets": [
+      "ref",
+      "variants",
+      "pond"
+    ],
+    "reports": [
+      "research/pondaudit/TAIL.md"
+    ],
+    "artifacts": [
+      "research/pondaudit/tail.csv",
+      "research/pondaudit/tail.py",
+      "research/pondaudit/check.py"
+    ]
+  },
+  {
+    "id": "E099",
+    "topic": "Evolution",
+    "kind": "comparison",
+    "question": "Do the three reported cartilaginous fish regions preserve A?",
+    "method": "Retrieve the DNA around the reported start on each strand. Compare the full 129 letters including the stop with GRCh38. Check the letters around A and the triplet 106 letters earlier.",
+    "result": "The printed intervals end at the first letter of the stop in reading order. Including all of TGA gives 42 matching amino acids for the blonde ray and 41 for each shark. None has ATG at the exact human B position.",
+    "limit": "These are the same references cited in E097. Checking their sequences cannot show translation, a particular chemical bond or the exact age of A.",
+    "datasets": [
+      "pond",
+      "ref",
+      "rayfish"
+    ],
+    "reports": [
+      "research/pondfish/README.md"
+    ],
+    "artifacts": [
+      "research/pondfish/fish.csv",
+      "research/pondfish/scan.py",
+      "research/pondfish/check.py"
+    ]
+  },
+  {
+    "id": "E100",
+    "topic": "Evolution",
+    "kind": "reanalysis",
+    "question": "Which stop triplet follows the 42 amino acid instructions of A?",
+    "method": "Reuse the E098 alignment and read the three letters immediately after position 42 in each of 38 nonhuman references. The original filter allowed any standard stop.",
+    "result": "All 38 had TGA. The corresponding RNA triplet UGA normally signals a stop.",
+    "limit": "This short sequence cannot establish the insertion of selenocysteine. We did not verify the additional RNA structure or measure reading beyond this stop.",
+    "datasets": [
+      "ref",
+      "secis"
+    ],
+    "reports": [
+      "research/pondaudit/TAIL.md"
+    ],
+    "artifacts": [
+      "research/pondaudit/tail.py",
+      "research/pondaudit/check.py"
+    ]
   }
 ]

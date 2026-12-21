@@ -173,3 +173,7 @@ See the [combined commands and inclusion rules](../research/kozak/METHODS.md), [
 Use the [identity tests](../research/aidentity/METHODS.md), [short protein controls](../research/acontrols/METHODS.md), [brain fractions](../research/amembrane/METHODS.md) and [neural protein lists](../research/aneural/METHODS.md) for the sequence comparisons. The [last codon check](../research/aend/METHODS.md) reuses the E010 and E058–E060 files.
 
 The [published protein tables](../research/aintact/METHODS.md) and [direct spectrum search](../research/aprotein/METHODS.md) cover overlapping material from one study. The direct search downloads about 12.16 GB plus small probes. Keep its temporary files for the [control](../research/aprotein/CONTROL.md), [competing sequences](../research/aprotein/COMPETITION.md) and [sensitivity checks](../research/aprotein/SENSITIVITY.md). The [PhyloCSF comparison](../research/framepost/README.md) has separate commands. The [Relome review](../research/framepost/RELOME.md) has no independent map calculation.
+
+## Review and conservation of the proposed sites
+
+[The source review](../research/pondaudit/README.md) identifies the article and states which models we did not repeat. [The tail comparison](../research/pondaudit/TAIL.md) uses the earlier local alignment and variant table. [The fish comparison](../research/pondfish/README.md) gives the reference accessions, corrected intervals and commands. Both folders include an offline check.

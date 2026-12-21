@@ -113,7 +113,7 @@ galGal6 · rn7 · danRer11 · BX950546.2 · BU371075.1 · BU274803.1 · EB855562
 
 MSV000093728 · PMC12173667 · 10.1016/j.mcpro.2025.100983
 
-[E090](../experiments/E090.md) · [E091](../experiments/E091.md) · [E092](../experiments/E092.md) · [E093](../experiments/E093.md) · [E094](../experiments/E094.md)
+[E090](../experiments/E090.md) · [E091](../experiments/E091.md) · [E092](../experiments/E092.md) · [E093](../experiments/E093.md) · [E094](../experiments/E094.md) · [E097](../experiments/E097.md)
 
 ## decay
 
@@ -305,7 +305,7 @@ gnomAD-v4.1-SV
 
 UCSC-hg38-cactus447way · UCSC-hg38-multiz470way · PVIV010017968.1 · PVHT021183672.1 · CACVBW010002133.1 · BMBI01003580.1 · susScr11
 
-[E073](../experiments/E073.md) · [E074](../experiments/E074.md) · [E078](../experiments/E078.md) · [E079](../experiments/E079.md)
+[E073](../experiments/E073.md) · [E074](../experiments/E074.md) · [E078](../experiments/E078.md) · [E079](../experiments/E079.md) · [E097](../experiments/E097.md)
 
 ## mammalref
 
@@ -419,6 +419,14 @@ PCCRs.H_sapiens.hg38.GENCODE23 · PCCRs.H_sapiens.hg38.GENCODE27
 
 [E095](../experiments/E095.md)
 
+## pond
+
+**[Sergei L. Kosakovsky Pond, review of conjecture 25](../research/pondaudit/README.md)**
+
+Pond-2026-12-18
+
+[E097](../experiments/E097.md) · [E098](../experiments/E098.md) · [E099](../experiments/E099.md)
+
 ## primate
 
 **[Human neuron study and early macaque file sample](../research/history/early.md)**
@@ -451,13 +459,21 @@ GSE212990 · GSE191168
 
 [E065](../experiments/E065.md)
 
+## rayfish
+
+**[NCBI reference regions for the blonde ray, elephant shark and Greenland shark](../research/pondfish/README.md)**
+
+NC_137366.1 · NW_024704745.1 · NC_140996.1
+
+[E099](../experiments/E099.md)
+
 ## ref
 
 **[Human genome and vertebrate alignments](../LINC03112.md)**
 
 GRCh38 · UCSC-multiz100way · phyloP · Ensembl-EPO · MANE-1.5 · UCSC-refGene · rn7 · danRer11
 
-[E001](../experiments/E001.md) · [E002](../experiments/E002.md) · [E003](../experiments/E003.md) · [E004](../experiments/E004.md) · [E005](../experiments/E005.md) · [E012](../experiments/E012.md) · [E039](../experiments/E039.md) · [E058](../experiments/E058.md) · [E059](../experiments/E059.md) · [E060](../experiments/E060.md) · [E061](../experiments/E061.md) · [E062](../experiments/E062.md) · [E063](../experiments/E063.md) · [E064](../experiments/E064.md) · [E067](../experiments/E067.md) · [E068](../experiments/E068.md) · [E069](../experiments/E069.md) · [E070](../experiments/E070.md) · [E072](../experiments/E072.md) · [E073](../experiments/E073.md) · [E074](../experiments/E074.md) · [E075](../experiments/E075.md) · [E076](../experiments/E076.md) · [E078](../experiments/E078.md) · [E079](../experiments/E079.md) · [E080](../experiments/E080.md) · [E081](../experiments/E081.md) · [E082](../experiments/E082.md) · [E083](../experiments/E083.md) · [E084](../experiments/E084.md) · [E085](../experiments/E085.md) · [E086](../experiments/E086.md) · [E087](../experiments/E087.md) · [E088](../experiments/E088.md) · [E089](../experiments/E089.md) · [E090](../experiments/E090.md) · [E091](../experiments/E091.md) · [E093](../experiments/E093.md) · [E094](../experiments/E094.md) · [E095](../experiments/E095.md)
+[E001](../experiments/E001.md) · [E002](../experiments/E002.md) · [E003](../experiments/E003.md) · [E004](../experiments/E004.md) · [E005](../experiments/E005.md) · [E012](../experiments/E012.md) · [E039](../experiments/E039.md) · [E058](../experiments/E058.md) · [E059](../experiments/E059.md) · [E060](../experiments/E060.md) · [E061](../experiments/E061.md) · [E062](../experiments/E062.md) · [E063](../experiments/E063.md) · [E064](../experiments/E064.md) · [E067](../experiments/E067.md) · [E068](../experiments/E068.md) · [E069](../experiments/E069.md) · [E070](../experiments/E070.md) · [E072](../experiments/E072.md) · [E073](../experiments/E073.md) · [E074](../experiments/E074.md) · [E075](../experiments/E075.md) · [E076](../experiments/E076.md) · [E078](../experiments/E078.md) · [E079](../experiments/E079.md) · [E080](../experiments/E080.md) · [E081](../experiments/E081.md) · [E082](../experiments/E082.md) · [E083](../experiments/E083.md) · [E084](../experiments/E084.md) · [E085](../experiments/E085.md) · [E086](../experiments/E086.md) · [E087](../experiments/E087.md) · [E088](../experiments/E088.md) · [E089](../experiments/E089.md) · [E090](../experiments/E090.md) · [E091](../experiments/E091.md) · [E093](../experiments/E093.md) · [E094](../experiments/E094.md) · [E095](../experiments/E095.md) · [E097](../experiments/E097.md) · [E098](../experiments/E098.md) · [E099](../experiments/E099.md) · [E100](../experiments/E100.md)
 
 ## relome
 
@@ -466,6 +482,14 @@ GRCh38 · UCSC-multiz100way · phyloP · Ensembl-EPO · MANE-1.5 · UCSC-refGene
 relome.org · 10.64898/2026.10.15.759350
 
 [E096](../experiments/E096.md)
+
+## secis
+
+**[Mammalian machinery for inserting selenocysteine](../research/pondaudit/TAIL.md)**
+
+PMC1084265 · PMID:11265756
+
+[E100](../experiments/E100.md)
 
 ## sln
 
@@ -505,7 +529,7 @@ GTEx · Snaptron-GTEx-v2
 
 TopRepo-Human-v1.2.0 · 333b1d6d5ba66c84053be8c598f42caca053bf6a
 
-[E091](../experiments/E091.md) · [E092](../experiments/E092.md) · [E093](../experiments/E093.md) · [E094](../experiments/E094.md)
+[E091](../experiments/E091.md) · [E092](../experiments/E092.md) · [E093](../experiments/E093.md) · [E094](../experiments/E094.md) · [E097](../experiments/E097.md)
 
 ## tunar
 
@@ -529,6 +553,6 @@ SRP074715 · SRP150394 · SRP063998
 
 gnomAD-v4.1-genomes
 
-[E034](../experiments/E034.md) · [E035](../experiments/E035.md) · [E037](../experiments/E037.md) · [E038](../experiments/E038.md)
+[E034](../experiments/E034.md) · [E035](../experiments/E035.md) · [E037](../experiments/E037.md) · [E038](../experiments/E038.md) · [E097](../experiments/E097.md) · [E098](../experiments/E098.md)
 
 [Research map](../MAP.md) · [Experiments](../experiments/README.md) · [Hypotheses](../hypotheses/README.md) · [Glossary](../docs/GLOSSARY.md)

@@ -1643,5 +1643,220 @@
     "experiment": "E096",
     "hypothesis": "H032",
     "direction": "context"
+  },
+  {
+    "experiment": "E003",
+    "hypothesis": "H033",
+    "direction": "context"
+  },
+  {
+    "experiment": "E003",
+    "hypothesis": "H034",
+    "direction": "context"
+  },
+  {
+    "experiment": "E004",
+    "hypothesis": "H033",
+    "direction": "context"
+  },
+  {
+    "experiment": "E004",
+    "hypothesis": "H034",
+    "direction": "context"
+  },
+  {
+    "experiment": "E091",
+    "hypothesis": "H033",
+    "direction": "context"
+  },
+  {
+    "experiment": "E091",
+    "hypothesis": "H034",
+    "direction": "context"
+  },
+  {
+    "experiment": "E097",
+    "hypothesis": "H003",
+    "direction": "context"
+  },
+  {
+    "experiment": "E097",
+    "hypothesis": "H004",
+    "direction": "context"
+  },
+  {
+    "experiment": "E097",
+    "hypothesis": "H005",
+    "direction": "context"
+  },
+  {
+    "experiment": "E097",
+    "hypothesis": "H008",
+    "direction": "supports"
+  },
+  {
+    "experiment": "E097",
+    "hypothesis": "H009",
+    "direction": "context"
+  },
+  {
+    "experiment": "E097",
+    "hypothesis": "H012",
+    "direction": "context"
+  },
+  {
+    "experiment": "E097",
+    "hypothesis": "H013",
+    "direction": "supports"
+  },
+  {
+    "experiment": "E097",
+    "hypothesis": "H014",
+    "direction": "context"
+  },
+  {
+    "experiment": "E097",
+    "hypothesis": "H015",
+    "direction": "context"
+  },
+  {
+    "experiment": "E097",
+    "hypothesis": "H018",
+    "direction": "context"
+  },
+  {
+    "experiment": "E097",
+    "hypothesis": "H020",
+    "direction": "inconclusive"
+  },
+  {
+    "experiment": "E097",
+    "hypothesis": "H029",
+    "direction": "context"
+  },
+  {
+    "experiment": "E097",
+    "hypothesis": "H032",
+    "direction": "inconclusive"
+  },
+  {
+    "experiment": "E097",
+    "hypothesis": "H033",
+    "direction": "context"
+  },
+  {
+    "experiment": "E097",
+    "hypothesis": "H034",
+    "direction": "context"
+  },
+  {
+    "experiment": "E098",
+    "hypothesis": "H003",
+    "direction": "context"
+  },
+  {
+    "experiment": "E098",
+    "hypothesis": "H005",
+    "direction": "context"
+  },
+  {
+    "experiment": "E098",
+    "hypothesis": "H008",
+    "direction": "supports"
+  },
+  {
+    "experiment": "E098",
+    "hypothesis": "H009",
+    "direction": "supports"
+  },
+  {
+    "experiment": "E098",
+    "hypothesis": "H013",
+    "direction": "supports"
+  },
+  {
+    "experiment": "E098",
+    "hypothesis": "H020",
+    "direction": "context"
+  },
+  {
+    "experiment": "E098",
+    "hypothesis": "H033",
+    "direction": "context"
+  },
+  {
+    "experiment": "E098",
+    "hypothesis": "H034",
+    "direction": "context"
+  },
+  {
+    "experiment": "E099",
+    "hypothesis": "H003",
+    "direction": "context"
+  },
+  {
+    "experiment": "E099",
+    "hypothesis": "H005",
+    "direction": "context"
+  },
+  {
+    "experiment": "E099",
+    "hypothesis": "H008",
+    "direction": "supports"
+  },
+  {
+    "experiment": "E099",
+    "hypothesis": "H013",
+    "direction": "supports"
+  },
+  {
+    "experiment": "E099",
+    "hypothesis": "H015",
+    "direction": "context"
+  },
+  {
+    "experiment": "E099",
+    "hypothesis": "H028",
+    "direction": "context"
+  },
+  {
+    "experiment": "E099",
+    "hypothesis": "H030",
+    "direction": "context"
+  },
+  {
+    "experiment": "E099",
+    "hypothesis": "H033",
+    "direction": "context"
+  },
+  {
+    "experiment": "E099",
+    "hypothesis": "H034",
+    "direction": "context"
+  },
+  {
+    "experiment": "E100",
+    "hypothesis": "H003",
+    "direction": "context"
+  },
+  {
+    "experiment": "E100",
+    "hypothesis": "H004",
+    "direction": "context"
+  },
+  {
+    "experiment": "E100",
+    "hypothesis": "H008",
+    "direction": "context"
+  },
+  {
+    "experiment": "E100",
+    "hypothesis": "H013",
+    "direction": "context"
+  },
+  {
+    "experiment": "E100",
+    "hypothesis": "H032",
+    "direction": "context"
   }
 ]

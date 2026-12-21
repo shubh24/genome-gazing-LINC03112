@@ -203,3 +203,5 @@ for module in ('kozak_mammals','kozak_apes','kozak_outgroups','kozak_measure','k
     subprocess.run([sys.executable,'check.py'],cwd=root/'research'/module,check=True)
 for module in ('aend','acontrols','aidentity','aintact','amembrane','aneural','aprotein','framepost'):
     subprocess.run([sys.executable,'check.py'],cwd=root/'research'/module,check=True)
+for module in ('pondaudit','pondfish'):
+    subprocess.run([sys.executable,'check.py'],cwd=root/'research'/module,check=True)

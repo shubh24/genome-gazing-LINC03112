@@ -109,3 +109,7 @@ A [developmental change in whole zebrafish](../hypotheses/H026.md) is compatible
 [H032](../hypotheses/H032.md) asks whether we can identify intact A. [H003](../hypotheses/H003.md) asks whether the released chain has a function. Both remain open. The [direct brain search](../research/aprotein/README.md) found no convincing match. The rule also missed most spectra assigned to [known controls](../research/aprotein/CONTROL.md).
 
 If developing neurons make A, a direct search that includes its sequence could find evidence at both ends. A [shared end fragment](../experiments/E083.md) alone cannot identify the whole chain. For [H004](../hypotheses/H004.md), an effect while the ribosome reads A remains possible even if a complete product also exists.
+
+## Chemistry of the end of A, 20 December 2026
+
+[Pond’s article](../research/pondaudit/README.md) suggested two questions. [H033](../hypotheses/H033.md) predicts binding of zinc at a specific site. [H034](../hypotheses/H034.md) predicts a bond linking two cysteines. Both remain open. Preserving those amino acids does not establish the physical structure or the chemical state of the chain. We would first seek evidence of [intact A](../hypotheses/H032.md).

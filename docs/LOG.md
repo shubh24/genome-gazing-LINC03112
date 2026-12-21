@@ -127,3 +127,12 @@ We verified the counts and checksums for all 12 new human archives. We removed t
 - [E095](../experiments/E095.md) found earlier PhyloCSF regions covering A in the correct frame. [E096](../experiments/E096.md) reviewed a report of model predictions without reproducing the map. Neither test measured a peptide.
 
 Prioritize a direct search in developing neurons with A included and short membrane proteins as controls. Keep the MXI1 and cod and eel follow-ups on hold.
+
+## 20 December 2026 · Pond review and sequence checks
+
+- [E097](../experiments/E097.md) compares the public article with the earlier tests. We did not repeat the evolutionary models. A rate ratio cannot establish peptide production. Public variant counts do not identify health outcomes.
+- [E098](../experiments/E098.md) reuses E001, E004 and E034. The three proposed sites matched across 38 references. So did 34 other positions. Two rare human replacements at histidine 40 lie outside B. [Zinc binding](../hypotheses/H033.md) and [a disulfide bond](../hypotheses/H034.md) remain open.
+- [E099](../experiments/E099.md) rechecks the same three fish sites as the article. We included the last two letters of each stop. The ray matches 42 of 42 amino acids. Each shark matches 41 of 42.
+- [E100](../experiments/E100.md) found TGA after the 42 groups in each of the 38 earlier nonhuman references. The triplet alone cannot identify a different reading of that signal.
+
+Next, search the original spectra from developing human neurons in PXD035950, then the brain fractions in PXD027456. Include A, competing sequences and short membrane controls in both searches. These searches are still proposals.
