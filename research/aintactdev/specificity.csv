@@ -1,0 +1,5 @@
+group,tolerance_Da,controls,passed,decoys,decoys_passed,more_than_all,passed_and_more_than_all
+HUES9_hypothalamic,0.01,28,27,2772,16,27,27
+HUES9_hypothalamic,0.05,28,27,2772,705,27,27
+WA09_cortical,0.01,33,33,3267,263,33,33
+WA09_cortical,0.05,33,33,3267,1763,33,33

@@ -1,0 +1,17 @@
+group,target,study_setting,neutral_Da,mass_compatible,assigned,max_cuts,passed
+HUES9_hypothalamic,free_base,1,4790.638533,2,0,2,0
+HUES9_hypothalamic,free_acetyl,1,4832.649098,0,0,0,0
+HUES9_hypothalamic,free_oxygen,1,4806.633448,0,0,0,0
+HUES9_hypothalamic,free_both,1,4848.644013,0,0,0,0
+HUES9_hypothalamic,cam_base,0,4904.681463,0,0,0,0
+HUES9_hypothalamic,cam_acetyl,0,4946.692028,0,0,0,0
+HUES9_hypothalamic,cam_oxygen,0,4920.676378,0,0,0,0
+HUES9_hypothalamic,cam_both,0,4962.686943,0,0,0,0
+WA09_cortical,free_base,0,4790.638533,0,0,0,0
+WA09_cortical,free_acetyl,0,4832.649098,0,0,0,0
+WA09_cortical,free_oxygen,0,4806.633448,1,0,5,0
+WA09_cortical,free_both,0,4848.644013,0,0,0,0
+WA09_cortical,cam_base,1,4904.681463,0,0,0,0
+WA09_cortical,cam_acetyl,1,4946.692028,0,0,0,0
+WA09_cortical,cam_oxygen,1,4920.676378,4,2,4,0
+WA09_cortical,cam_both,1,4962.686943,0,0,0,0

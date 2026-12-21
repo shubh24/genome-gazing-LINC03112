@@ -1,0 +1,13 @@
+{
+  "database": {
+    "enzyme": {"missed_cleavages": 2, "min_len": 7, "max_len": 45, "cleave_at": "KR", "restrict": null, "c_terminal": true},
+    "peptide_min_mass": 500.0, "peptide_max_mass": 5500.0,
+    "static_mods": {"C": 57.021464},
+    "variable_mods": {"M": [15.994915], "[": [42.010565]},
+    "max_variable_mods": 2, "generate_decoys": true, "decoy_tag": "rev_"
+  },
+  "deisotope": false, "chimera": false, "report_psms": 1,
+  "precursor_tol": {"ppm": [-20,20]},
+  "fragment_tol": {"da": [-0.5,0.5]},
+  "isotope_errors": [0,2]
+}

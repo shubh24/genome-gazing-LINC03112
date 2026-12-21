@@ -2,12 +2,14 @@
 
 [Home](README.md) · [Hypotheses](hypotheses/README.md) · [How to contribute](AGENTS.md)
 
-The immediate priority is to test for A in developing human neural cells. A function test will need separate evidence. Check the latest [research log](docs/LOG.md) before starting.
+The immediate priority is to find a test that can recover an intact chain with the physical properties of A. A function test will need separate evidence. Check the latest [research log](docs/LOG.md) before starting.
 
 | Priority | Question | What would make a new test useful? | Starting evidence |
 |---|---|---|---|
-| 1 | Can we identify A in developing human neural cells? | Search the original PXD035950 measurements with A, the longer prediction and other possible proteins on the same list. First check known short membrane proteins in the same samples. Check both ends and seek evidence for the intact chain separately. | [H032](hypotheses/H032.md) · [Missing entries](experiments/E086.md) · [Fragment tests](experiments/E083.md) |
-| 1, after the neural search | Can we recover fragments of A in human brain fractions? | Reanalyse the original PXD027456 spectra with the same competing sequences and short membrane controls as in PXD035950. Compare direct assignments from pellets and liquid. Check the controls before interpreting a missing signal. | [Fraction data](experiments/E085.md) · [Controls](experiments/E084.md) |
+| 1 | Can we recover intact A from relevant human neural cells? | Check that the cells contain the complete RNA. Establish sensitivity with short membrane chains of similar size and abundance. Require evidence at both ends of the same chain. | [Intact search](experiments/E103.md) · [Controls](experiments/E092.md) · [Fragments](experiments/E101.md) |
+| 1 | Can the method recover the middle of A? | Check membrane-rich samples for fragments that cover the water-repelling region. Include controls of similar length and composition. Compare competing sequences and separate evidence from reused scans. | [Brain fractions](experiments/E102.md) · [Motor neurons](experiments/E106.md) · [Second search](experiments/E107.md) |
+| 2 | Does reading continue through UGA? | Look for one chain spanning the stop. Check for a separate start before interpreting downstream fragments. | [RNA and ribosomes](experiments/E104.md) |
+| 2 | Do the jawless fish regions share a history with A? | Verify both lamprey sites in other assemblies. Compare neighboring genes and RNA. Test whether differences at positions 38 and 40 matter in verified products. | [Jawless fish](experiments/E105.md) · [Two lamprey copies](hypotheses/H037.md) |
 | 1 | Does the RNA switch recur across people? | Matched stages with enough complete molecules to verify both starts, all 129 positions and the downstream join. Report the fraction per donor and incomplete molecules separately. | [H001](hypotheses/H001.md) · [Sparse comparisons](experiments/E013.md) |
 | 1 | Does the human B signal recur in other neural samples? | Measure both starts and reading inside the overlap in a separate study. Calibrate each sample on known genes. Check untreated cells and both RNA versions. | [B start](hypotheses/H027.md) · [Reading preference](hypotheses/H014.md) |
 | 1 | Does a ribosome read B through the human stop position in monkeys? | First confirm that the same RNA contains both starts. Compare similar human and monkey cells with identical nearby start sequences. Check the grouping of three letters before and after the predicted B stop. | [Matched sequences](experiments/E078.md) · [Predicted stop](hypotheses/H029.md) |
@@ -20,8 +22,8 @@ The immediate priority is to test for A in developing human neural cells. A func
 | 2 | Does RNA last longer? | Locate data that measure new and existing RNA at this gene at matched stages. Check that the correct final section was measured. | [Labelling study limits](experiments/E065.md) · [Indirect comparison](experiments/E066.md) |
 | 2 | Is either deletion genuine on both chromosomes? | Independent confirmation of each interval and the number of copies. Seek only authorised, aggregate outcome data. | [H010](hypotheses/H010.md) · [Two calls](experiments/E036.md) |
 | 3 | Can the pump model recover a known interaction? | Set the rule before rerunning. Test independent starts and several controls. Report recovery separately from retention. | [H019](hypotheses/H019.md) · [Failed rule](experiments/E051.md) |
-| 3 | Does the end of A bind zinc or form a disulfide bond? | First identify A and its location. Seek direct evidence of a specific binding site or of linked sulfur atoms. The two proposals need separate measurements. | [Zinc](hypotheses/H033.md) · [Disulfide](hypotheses/H034.md) · [Sequences](experiments/E098.md) |
-| 3 | Does A affect calcium transport or neuronal development? | Seek direct measurements that separate A, B and the RNA. A simulation alone cannot answer either question. New laboratory evidence may be necessary. | [H012](hypotheses/H012.md) · [H021](hypotheses/H021.md) |
+| 3 | Does the end of A bind zinc or form a disulfide bond? | First identify A and its location. Seek direct evidence of a specific binding site or of linked sulfur atoms. The two proposals need separate measurements. | [Zinc](hypotheses/H033.md) · [Disulfide](hypotheses/H034.md) · [Earlier panel](experiments/E098.md) · [Jawless fish](experiments/E105.md) |
+| 3 | Does A affect calcium transport or neuronal development? | Seek direct measurements that separate A, B and the RNA. A simulation alone cannot answer either question. New laboratory evidence may be necessary. | [SERCA2](hypotheses/H012.md) · [Cell surface pumps](hypotheses/H039.md) · [Development](hypotheses/H021.md) |
 
 ## Before adding a result
 

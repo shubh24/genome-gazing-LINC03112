@@ -205,3 +205,18 @@ for module in ('aend','acontrols','aidentity','aintact','amembrane','aneural','a
     subprocess.run([sys.executable,'check.py'],cwd=root/'research'/module,check=True)
 for module in ('pondaudit','pondfish'):
     subprocess.run([sys.executable,'check.py'],cwd=root/'research'/module,check=True)
+for module in ('aneurons','afractions','aintactdev','aextension','adeep','aneuralfractions','areader','apumps','abond'):
+    subprocess.run([sys.executable,'check.py'],cwd=root/'research'/module,check=True)
+
+# E107 and E109 repeat searches in earlier files. Check that the sample sets agree.
+neuron_runs={r['file'].removesuffix('.raw') for r in rows('aneurons/coverage') if r['group']=='NGN2'}
+assert len(neuron_runs)==6
+for search in ('ngout','ngfree','nggel'):
+    repeat_runs={r['run'] for r in rows('areader/counts') if r['search']==search and r['run']!='pooled'}
+    assert repeat_runs==neuron_runs
+def peak_files(module,group):
+    return {r['file']:int(r['spectra']) for r in rows(module+'/coverage') if r.get('group',group)==group}
+hues9=peak_files('aintactdev','HUES9_hypothalamic')
+assert len(hues9)==2 and sum(hues9.values())==34397
+assert peak_files('abond','HUES9_hypothalamic')==hues9
+print('Repeated neural sample sets agree')

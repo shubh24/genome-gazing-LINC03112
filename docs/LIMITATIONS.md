@@ -11,5 +11,7 @@
 7. **Separate contact from function.** The models used shortened segments and selected parts of the pump. They did not measure calcium transport. The rabbit benchmark failed its decision rule. [Model checks](../experiments/E051.md)
 8. **Keep exploratory findings in context.** We examined multiple genes, times, regions and thresholds. Test descriptions generally reconstruct the question after analysis. Only call a rule prospective when the dated record supports that claim. [Recorded example](../research/sarcolipin/PLAN.md)
 9. **Respect missing clinical information.** Recruitment category, population frequency and a missing record cannot establish a person's health. We have no verified two-copy loss with an outcome specific to this sequence. [Health evidence](../experiments/E037.md)
+10. **Distinguish a chain from its pieces.** A study that cuts proteins before measurement cannot usually show that both ends came from the same chain. A matching mass alone cannot identify a sequence. Recovery of a reported control does not measure the fraction of molecules lost in preparation. [Neuron cultures](../experiments/E103.md)
+11. **Check the proposed stop.** RNA beyond a stop signal can remain available even when a ribosome has finished. Later starts can also produce pieces of the predicted extension. [Readthrough test](../experiments/E104.md)
 
 These analyses have no independent peer review. They do not establish a diagnosis or a treatment.

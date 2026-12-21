@@ -2228,5 +2228,301 @@
       "research/pondaudit/tail.py",
       "research/pondaudit/check.py"
     ]
+  },
+  {
+    "id": "E101",
+    "topic": "Protein",
+    "kind": "screen",
+    "question": "Do measurements from cultured neurons and human cortex support any piece of A?",
+    "method": "Search 14 original PXD035950 files for fragments of A and a longer prediction. Compare five control groups and the pTUNAR sequence. No E043 spectra enter this test. Check alternative cysteine settings and competing sequences. E086 examined the search lists. E107 reuses the six neuron files.",
+    "result": "Of 326,754 fragmentation records, 324,394 had peaks. No A fragment passed. The start gave 477, 141 and 111 mass matches in cultured neurons, prenatal cortex and adult cortex. The middle gave none. Five control groups passed in neurons and prenatal cortex. Three passed in adult cortex.",
+    "limit": "The mass counts are comparisons between spectra and possible forms. One spectrum can match multiple forms. The controls came from the published protein list. The test missed pTUNAR. The original digestion limits conclusions about intact chains.",
+    "datasets": [
+      "duffyms",
+      "ref",
+      "humanproteins",
+      "cao",
+      "tunar"
+    ],
+    "reports": [
+      "research/aneurons/README.md",
+      "research/aneurons/METHODS.md",
+      "research/aneurons/PLAN.md"
+    ],
+    "artifacts": [
+      "research/aneurons/coverage.csv",
+      "research/aneurons/targets.csv",
+      "research/aneurons/summary.csv",
+      "research/aneurons/narrow.csv",
+      "research/aneurons/best.csv",
+      "research/aneurons/positive_controls.csv",
+      "research/aneurons/cys_summary.csv",
+      "research/aneurons/competition.csv",
+      "research/aneurons/analyze.py",
+      "research/aneurons/check.py"
+    ]
+  },
+  {
+    "id": "E102",
+    "topic": "Protein",
+    "kind": "screen",
+    "question": "Do the measured masses and fragments from brain fractions identify any part of A?",
+    "method": "Reuse the ten brains in PXD027456 from E085. Compare six pellets and one liquid per brain. Check 95 of 307 unassigned mass matches, 11 spectra with competing assignments and 12 control spectra. Compare the third pellet with its paired liquid.",
+    "result": "Of 3,922,726 scans, 3,693,166 had usable masses. At five parts per million, 642 matched a possible piece of A. The study assigned 335 to other sequences, including 183 to an actin fragment. No A match passed among 106 selected spectra. Eleven of 12 control spectra passed. One pellet spectrum supported nine cuts in an actin fragment and one in the start of A.",
+    "limit": "Only selected spectra had a fragment check. One GAPDH control failed. The precursor details agreed for 89 of 106 test spectra. A 24-amino-acid piece of UQCR11 lacked direct assignments. Its shorter piece occurred in seven paired pellets and none of the paired liquids. Matching masses cannot locate A.",
+    "datasets": [
+      "brainfractions",
+      "humanproteins",
+      "ref",
+      "fractionleads"
+    ],
+    "reports": [
+      "research/afractions/README.md",
+      "research/afractions/METHODS.md",
+      "research/afractions/PLAN.md"
+    ],
+    "artifacts": [
+      "research/afractions/coverage.csv",
+      "research/afractions/paired.csv",
+      "research/afractions/forms.csv",
+      "research/afractions/precursors.csv",
+      "research/afractions/proxi_scores.csv",
+      "research/afractions/study_leads.csv",
+      "research/afractions/mouse_sources.csv",
+      "research/afractions/scan.py",
+      "research/afractions/score.py",
+      "research/afractions/check.py",
+      "research/afractions/proxi_sources.csv",
+      "research/afractions/queries.csv",
+      "research/afractions/actin.csv",
+      "research/afractions/pair_files.csv",
+      "research/afractions/pair_scores.csv",
+      "research/afractions/rawcheck.py"
+    ]
+  },
+  {
+    "id": "E103",
+    "topic": "Protein",
+    "kind": "screen",
+    "question": "Do human neural cultures contain an intact chain of A?",
+    "method": "Search six files from two human stem cell lines. The study did not deliberately cut proteins before measurement. Include eight possible forms of A. Compare fragments with the E091 rule, published assignments and random orders of the same amino acids.",
+    "result": "Five cortical and two hypothalamic spectra matched a possible mass among 90,564 spectra. None passed the fragment test. The test recovered 60 of 61 spectra assigned to other chains of length 42. Two competing stathmin 1 assignments scored better than A.",
+    "limit": "The controls came from published assignments. No reported neural chain had a segment as water-repelling as the proposed anchor in A. Adult peak downloads were incomplete. We checked only the 5,333 reported adult chains and found no match of eight consecutive amino acids.",
+    "datasets": [
+      "neuralintact",
+      "ref"
+    ],
+    "reports": [
+      "research/aintactdev/README.md",
+      "research/aintactdev/METHODS.md",
+      "research/aintactdev/PLAN.md"
+    ],
+    "artifacts": [
+      "research/aintactdev/coverage.csv",
+      "research/aintactdev/candidates.csv",
+      "research/aintactdev/controls.csv",
+      "research/aintactdev/competition.csv",
+      "research/aintactdev/specificity.csv",
+      "research/aintactdev/sequences.csv",
+      "research/aintactdev/targets.csv",
+      "research/aintactdev/inputs.csv",
+      "research/aintactdev/analyze.py",
+      "research/aintactdev/check.py",
+      "research/aintactdev/adult_tables.csv",
+      "research/aintactdev/adult_chains.csv"
+    ]
+  },
+  {
+    "id": "E104",
+    "topic": "Reading",
+    "kind": "reanalysis",
+    "question": "Could reading past the first UGA produce a longer A chain?",
+    "method": "Reuse the three RNA models from E056 and ribosome positions from E059 and E060. Check the limited E088 samples too. Compare five RNA structure models with human controls. Extend the earlier primate DNA comparison to the human splice boundary.",
+    "result": "All three models keep UGA at +126. Reading it as an amino acid would place the next stop at +399 after 133 amino acids. The main test found one A-frame read before the next AUG. The wider test found one of six. The first 24 bases gave four of 15. No RNA model passed the structure test. In 92 of 170 nonhuman primate species, no earlier stop appeared and the frame matched at the human splice boundary.",
+    "limit": "The same reads contribute to all three counts. GSE100007 supplied no calibrated confirmation. The structure test recovered only 12 of 24 eligible human controls. Other species can splice at different sites. No observation identified the amino acid at UGA.",
+    "datasets": [
+      "ref",
+      "atlas",
+      "orglong",
+      "primate",
+      "hesc",
+      "mammalalign",
+      "secis",
+      "rfam"
+    ],
+    "reports": [
+      "research/aextension/README.md",
+      "research/aextension/METHODS.md",
+      "research/aextension/PLAN.md"
+    ],
+    "artifacts": [
+      "research/aextension/models.csv",
+      "research/aextension/starts.csv",
+      "research/aextension/frames.csv",
+      "research/aextension/sites.csv",
+      "research/aextension/limited_frames.csv",
+      "research/aextension/secis.csv",
+      "research/aextension/comparison.csv",
+      "research/aextension/exclusions.csv",
+      "research/aextension/rna.py",
+      "research/aextension/footprints.py",
+      "research/aextension/partial.py",
+      "research/aextension/compare.py",
+      "research/aextension/check.py"
+    ]
+  },
+  {
+    "id": "E105",
+    "topic": "Evolution",
+    "kind": "screen",
+    "question": "Do sea lamprey and Atlantic hagfish have DNA sequences like A?",
+    "method": "Search continuous windows in both jawless fish genomes and the human reference. Check the best matches against the same assemblies at NCBI. Compare the sites proposed in E098, nearby genes and the jawed fish in E099.",
+    "result": "Two sea lamprey regions matched 34 of 42 human amino acids. One Atlantic hagfish region matched 35. All kept positions 19 through 37 and had tyrosine at 38. Both lamprey sequences differed at 40. One lamprey match occurs in a predicted RNA exon.",
+    "limit": "The three matches come from two reference assemblies. The extra lamprey start could add one amino acid. The search cannot date a duplication, establish DHRSX loss or show that any of the three chains is made. A role for the human residues in jawed vertebrates remains open.",
+    "datasets": [
+      "adeep",
+      "rayfish",
+      "ref",
+      "cao",
+      "humanproteins"
+    ],
+    "reports": [
+      "research/adeep/README.md",
+      "research/adeep/METHODS.md",
+      "research/adeep/PLAN.md"
+    ],
+    "artifacts": [
+      "research/adeep/sites.csv",
+      "research/adeep/summary.csv",
+      "research/adeep/histogram.csv",
+      "research/adeep/local.csv",
+      "research/adeep/markers.csv",
+      "research/adeep/nearby.csv",
+      "research/adeep/controls.csv",
+      "research/adeep/verification.csv",
+      "research/adeep/sources.csv",
+      "research/adeep/scan.cpp",
+      "research/adeep/sites.py",
+      "research/adeep/check.py"
+    ]
+  },
+  {
+    "id": "E106",
+    "topic": "Protein",
+    "kind": "screen",
+    "question": "Do motor neuron samples show A in a fraction enriched for nerve endings?",
+    "method": "Check 48 runs from the same 12 cell lines on both sides of the comparison. Search assigned fragments and 3,145,230 usable masses from 6,283,876 scans. Compare the E084 panel of short membrane proteins. Retrieve fragment measurements where possible.",
+    "result": "None of 81,600 sequences with direct evidence matched A. At five parts per million, 598 scans matched a possible mass. The study assigned 478 to other sequences. None of 120 unassigned spectra supported A. Seven of seven selected control spectra passed. The lysate and synaptic fraction yielded three and five of 14 membrane controls of length 30 through 60.",
+    "limit": "The two fractions contain mixed material. All four unassigned candidates for the start and middle together had conflicting charge estimates. Protein assignments and selected spectra cannot exclude an unmeasured product.",
+    "datasets": [
+      "motorfractions",
+      "ref",
+      "humanproteins",
+      "gencode21"
+    ],
+    "reports": [
+      "research/aneuralfractions/README.md",
+      "research/aneuralfractions/METHODS.md",
+      "research/aneuralfractions/PLAN.md"
+    ],
+    "artifacts": [
+      "research/aneuralfractions/coverage.csv",
+      "research/aneuralfractions/counts.csv",
+      "research/aneuralfractions/target.csv",
+      "research/aneuralfractions/summary.csv",
+      "research/aneuralfractions/mass.csv",
+      "research/aneuralfractions/screen.csv",
+      "research/aneuralfractions/scores.csv",
+      "research/aneuralfractions/sources.csv",
+      "research/aneuralfractions/peptides.py",
+      "research/aneuralfractions/precursor.py",
+      "research/aneuralfractions/check.py"
+    ]
+  },
+  {
+    "id": "E107",
+    "topic": "Protein",
+    "kind": "reanalysis",
+    "question": "Does a second search identify a fragment of A or B in the same measurements?",
+    "method": "Use Sage to compare A, B, the longer A prediction and 20,414 reviewed human proteins. Use a maximum q value of 0.01 for both the spectrum and the peptide. Repeat the search of the six E101 neuron files with three settings for cysteine. Check the verified liquid file from E102 separately.",
+    "result": "With the published cysteine setting, seven of 36,088 accepted neuron spectra contained cysteine. Omitting the change gave 11 of 35,560. Testing a possible gel reaction gave 582 of 37,025 across 94 different sequences. None identified A, B or the longer prediction. Seven possible end matches with the gel setting each had only one matching cut. The liquid sample gave 25,835 accepted assignments from 54,794 spectra and no match to A or B.",
+    "limit": "E101 and E102 already used these samples. The gel setting cannot identify a reaction. All three neuron searches missed five membrane controls of length 42 or less. The pellet file failed verification. The liquid contained both soluble controls and no unique piece for any of the 149 membrane controls. We cannot compare locations.",
+    "datasets": [
+      "duffyms",
+      "brainfractions",
+      "ref",
+      "humanproteins",
+      "cao"
+    ],
+    "reports": [
+      "research/areader/README.md",
+      "research/areader/METHODS.md",
+      "research/areader/PLAN.md"
+    ],
+    "artifacts": [
+      "research/areader/counts.csv",
+      "research/areader/candidates.csv",
+      "research/areader/controls.csv",
+      "research/areader/water.csv",
+      "research/areader/precursors.csv",
+      "research/areader/tail.csv",
+      "research/areader/prepare.py",
+      "research/areader/search.json",
+      "research/areader/summarize.py",
+      "research/areader/check.py",
+      "research/areader/precursors.py",
+      "research/areader/gel_tail.py"
+    ]
+  },
+  {
+    "id": "E108",
+    "topic": "Pump",
+    "kind": "reanalysis",
+    "question": "Do calcium pump RNA levels rise with RNA over A in human neural cultures?",
+    "method": "Reuse the 63 GSE67528 libraries from 12 donors in E014 and E045. Compare changes in four ATP2B genes and ATP2A2 with changes over A. Check the shared RNA region and 200 other genes per pump with similar starting levels.",
+    "result": "From stem cells to neurons, RNA over A and ATP2B2, ATP2B3 and ATP2B4 rose in all 12 donors. ATP2B1 rose in 11. ATP2A2 rose in two and remained abundant. Changes for ATP2B2 and ATP2B3 correlated with A at 0.76 and 0.71 in the earlier transition to precursors.",
+    "limit": "The early correlations were also present for the shared RNA region. The changes from stem cells to neurons did not track A closely across donors. Many other genes rose. Measurements across a whole culture cannot establish direct contact or calcium transport.",
+    "datasets": [
+      "dozen",
+      "pond"
+    ],
+    "reports": [
+      "research/apumps/README.md",
+      "research/apumps/PLAN.md"
+    ],
+    "artifacts": [
+      "research/apumps/stages.csv",
+      "research/apumps/change.csv",
+      "research/apumps/background.csv",
+      "research/apumps/specificity.csv",
+      "research/apumps/compare.py",
+      "research/apumps/check.py"
+    ]
+  },
+  {
+    "id": "E109",
+    "topic": "Protein",
+    "kind": "reanalysis",
+    "question": "Could a bond between cysteines 33 and 38 explain the missing intact A mass?",
+    "method": "Reuse the two HUES9 hypothalamic files in E103. The search settings had no fixed change at cysteine. Test a disulfide within one chain and three modified forms. Check possible isotope shifts, fragment matches and control assignments.",
+    "result": "None of 34,397 spectra matched a primary linked mass within ten parts per million. A shift of two isotope units gave the same two weak matches as E103. Each matched two cuts and failed. The method recovered 97 of 100 reported assignments with one cysteine.",
+    "limit": "The study does not establish whether an intact bond would survive preparation. No confirmed chain with a disulfide served as a positive control. The controls with one cysteine cannot test this requirement.",
+    "datasets": [
+      "neuralintact",
+      "ref"
+    ],
+    "reports": [
+      "research/abond/README.md",
+      "research/abond/METHODS.md",
+      "research/abond/PLAN.md"
+    ],
+    "artifacts": [
+      "research/abond/masses.csv",
+      "research/abond/coverage.csv",
+      "research/abond/candidates.csv",
+      "research/abond/settings.csv",
+      "research/abond/analyze_bond.py",
+      "research/abond/check.py"
+    ]
   }
 ]

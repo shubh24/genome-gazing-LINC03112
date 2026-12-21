@@ -177,3 +177,11 @@ The [published protein tables](../research/aintact/METHODS.md) and [direct spect
 ## Review and conservation of the proposed sites
 
 [The source review](../research/pondaudit/README.md) identifies the article and states which models we did not repeat. [The tail comparison](../research/pondaudit/TAIL.md) uses the earlier local alignment and variant table. [The fish comparison](../research/pondfish/README.md) gives the reference accessions, corrected intervals and commands. Both folders include an offline check.
+
+## Protein measurements, reading past the stop and jawless fish
+
+- [E101](../research/aneurons/METHODS.md) and [E107](../research/areader/METHODS.md) use the same six PXD035950 neuron files. The first method also uses eight cortex files. Keep converted inputs outside Git. Check the parser, runtime and Sage hashes before comparing versions. For the separate E107 adult test use the verified liquid file from E102. Exclude the pellet file that failed its checksum.
+- [E102](../research/afractions/README.md) reuses PXD027456 from E085. [E106](../research/aneuralfractions/METHODS.md) uses PXD041543. Read the coverage and control counts before comparing brain and motor neuron fractions. A mass table can include scans for which no fragment data were retrieved.
+- [E103](../research/aintactdev/METHODS.md) uses PXD008795 neural peak lists. Its adult supplement covers assignments only. [E109](../research/abond/README.md) reuses the two hypothalamic files. Keep the settings for cysteine separate.
+- [E104](../research/aextension/METHODS.md) requires the earlier RNA and ribosome inputs for a full run. The structure scan uses Infernal 1.1.5 and five Rfam models. [E105](../research/adeep/METHODS.md) uses a C++17 compiler and two new fish assemblies. The offline checks use the saved tables.
+- [E108](../research/apumps/README.md) uses the same GSE67528 data as E014 and E045. The original calculation uses Python 3.12 or later.

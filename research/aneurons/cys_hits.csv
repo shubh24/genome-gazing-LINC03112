@@ -1,0 +1,8 @@
+group,file,scan,target,cysteine,sequence,acetyl,charge,isotope,ppm,cuts,fraction_top50,shuffles_at_least_as_good
+NGN2,NGN2_87922,27912,control,free,LLcGLLAER,0,2,0,0.0396,8,0.54124,0
+NGN2,NGN2_87922,28005,control,free,LLcGLLAER,0,2,0,0.16123,8,0.59264,0
+NGN2,NGN2_87923,27426,control,free,LLcGLLAER,0,2,0,-0.26449,6,0.45185,0
+NGN2,NGN2_87924,25898,control,free,LLcGLLAER,0,2,0,-0.71048,7,0.40909,0
+NGN2,NGN2_87925,27109,control,free,LLcGLLAER,0,2,0,-2.12956,7,0.4053,0
+NGN2,NGN2_87926,24703,control,free,LLcGLLAER,0,2,0,-2.06874,6,0.36483,0
+NGN2,NGN2_87927,27935,control,free,LLcGLLAER,0,2,0,-1.76465,7,0.40313,0

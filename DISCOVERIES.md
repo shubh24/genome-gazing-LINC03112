@@ -2,11 +2,29 @@
 
 [Home](README.md) · [All analyses](experiments/README.md) · [Detailed log](docs/LOG.md)
 
+## The same length does not ensure the same recovery
+
+The [neuron culture search](experiments/E103.md) recovered 60 of 61 spectra for other known chains of length 42. Seven of 90,564 spectra matched a possible mass of A. None had enough matching fragments. None of the reported neural chains had a segment as water-repelling as the predicted anchor in A. This leaves open a loss during sample preparation.
+
+## A second method can share the same blind spot
+
+[Two searches](experiments/E101.md) of [the same six neuron files](experiments/E107.md) included A. Neither identified it. In the second search, four of 30 small membrane controls of up to 60 amino acids passed. None of the five controls of up to 42 amino acids passed. Two calculations on one sample cannot establish independent replication.
+
+## The sequence after the stop has more than one explanation
+
+[Three complete RNA models](experiments/E104.md) keep the stop after amino acid 42. The next stop in the same frame would permit 133 amino acids. A second ribosome could also start later. Evidence from one chain across the stop would distinguish the alternatives. The available reads cannot do this.
+
+## The same three sites may not be essential in every vertebrate
+
+[Two sea lamprey regions and one Atlantic hagfish region](experiments/E105.md) match positions 19 through 37 of A. Position 38 differs in all three. This weakens a universal requirement for both proposed cysteines. A function that arose later in jawed vertebrates remains possible. We have no direct measurement of the proposed bond.
+
 ## A close match in a ray and two sharks
 
 [The fish check](research/pondfish/README.md) confirms the reported amino acid counts. The three printed intervals end at the first letter of the stop. Two more letters complete each sequence. [The proposed sites near the end of A](research/pondaudit/TAIL.md) are conserved, as are most other positions. No chemical interaction follows from these counts alone.
 
 ## A matching mass can come from another protein
+
+One [pellet spectrum](research/afractions/proxi_scores.csv) matched a possible mass for the beginning of A. The 50 strongest peaks supported one of nine cut positions in A. They supported nine of ten positions in a piece of actin. The original study also assigned this spectrum to that actin sequence. See index 5 in the [brain fraction test](experiments/E102.md).
 
 The strongest match for unchanged A in the [brain search](research/aprotein/README.md) had fragments consistent with three cuts along A. The same measurement supported six cuts along a known brain protein, [neurogranin](research/aprotein/COMPETITION.md). Only one possible cut in A remained after removing shared peaks. No spectrum identified the complete A chain. The [control check](research/aprotein/CONTROL.md) showed how easily the rule could miss a real peptide.
 

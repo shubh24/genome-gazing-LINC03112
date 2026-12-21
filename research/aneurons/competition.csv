@@ -1,0 +1,11 @@
+group,target,file,scan,query_score,alternative_forms,best_score,best_source,best_sequence,acetyl,isotope,ppm,cuts,fraction_top50,alternate_at_least_equal
+NGN2,A_start,NGN2_87927.raw,6271,0.63248,2205,1.07386,P07197,SKAEVGKGEQK,0,1,-2.7909,7,0.37386,1
+NGN2,A_end,NGN2_87927.raw,793,0.15947,95,0.47032,lnckb.17153.2:chr15:+|33|5021:536:611|internal|ATG,SSMMAmEK,0,2,-3.7918,3,0.04175,1
+NGN2,extension_join,NGN2_87926.raw,22676,0.49391,1350,0.63634,Q8N201,PNIFATEGVIEALCSLLRR,0,2,-7.6451,7,0.24745,1
+NGN2,pTUNAR,NGN2_87924.raw,4168,0.61426,612,1.38777,P0DP23,MKDTDSEEEIR,0,0,0.5775,9,0.48777,1
+prenatal_cortex,A_start,prenatal_cortex_87492.raw,4556,0.76998,1953,1.2037,Q8NA19,KLNMDSKER,0,1,13.3655,8,0.2037,1
+prenatal_cortex,extension_join,prenatal_cortex_87492.raw,21832,0.25457,1215,0.73659,P11171,IVITGDADIDHDQVLVQAIK,0,0,0.3051,7,0.36817,1
+prenatal_cortex,pTUNAR,prenatal_cortex_87492.raw,18604,0.38397,618,0.761,P78318,EASTSNSSRQER,0,0,-14.8939,4,0.39737,1
+adult_cortex,A_start,adult_cortex_85871.raw,5557,0.51307,1381,1.14118,Q13554,GAILTTMLATR,0,0,1.6614,7,0.44118,1
+adult_cortex,extension_join,adult_cortex_85869.raw,10809,0.11381,1166,0.51468,Q8WZ64,PVPEIPGSTKGVSGSYFRER,0,0,17.3685,4,0.30415,1
+adult_cortex,pTUNAR,adult_cortex_85872.raw,1299,0.22059,396,0.51246,Q13243,DADDAVYELDGK,0,0,-4.5091,3,0.23973,1

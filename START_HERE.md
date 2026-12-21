@@ -48,6 +48,6 @@ We checked that idea in computer models. The answer changed when we rotated the 
 
 A ribosome can release a chain inside the cell. The chain could stay in a membrane there. In a [human brain study](research/aprotein/README.md), 100 measurements matched the expected mass of A. None had enough matching pieces to identify it.
 
-We want to check developing neurons next. First we need to see whether the test can detect other tiny membrane proteins. If we find [the complete chain](hypotheses/H032.md), we still need to check whether it has [a function after release](hypotheses/H003.md).
+We also checked [two human neuron cultures](experiments/E103.md). Seven measurements matched a possible mass of A. None had enough matching pieces. Our test recovered other chains of the same length. It could still miss a chain that sticks to a membrane. If we find [the complete chain](hypotheses/H032.md), we still need to check whether it has [a function after release](hypotheses/H003.md).
 
 [Explore the evidence](MAP.md) · [See the open tests](ROADMAP.md)

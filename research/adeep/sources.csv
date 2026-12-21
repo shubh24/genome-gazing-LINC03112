@@ -1,0 +1,8 @@
+file,bytes,sha256,md5_UCSC,source
+lamp.2bit,493690656,506f762ea752f84a6b5eb827e3a364d7f842313d1adfa89da39c6638b8031555,e57a610da00c06ebf2b4f578caa56a9d,https://hgdownload.soe.ucsc.edu/hubs/GCF/048/934/315/GCF_048934315.1/GCF_048934315.1.2bit
+lamp.gtf.gz,15671514,6bec7441fc530dde18c53852283c64ca28f10577598f5b73db91c8fa032b88eb,bf5680e212f04fe338f3089a8860d12d,https://hgdownload.soe.ucsc.edu/hubs/GCF/048/934/315/GCF_048934315.1/genes/GCF_048934315.1_UKy_Petmar_22M1.pri1.0.ncbiRefSeq.gtf.gz
+lamp.report,125599,2f5e4ce7e0326d390f272bde51552ae3f29fa1495d8fd2cb3e85222313dddff4,,https://hgdownload.soe.ucsc.edu/hubs/GCF/048/934/315/GCF_048934315.1/GCF_048934315.1_assembly_report.txt
+hag.2bit,1029491293,c1ef89763c97dc168f0ba65bf25569d5b6e156ae30167f66a29fa4c5f535d60f,f9127faafe6c7907c9143d4d6d440f45,https://hgdownload.soe.ucsc.edu/hubs/GCF/040/869/285/GCF_040869285.1/GCF_040869285.1.2bit
+hag.gtf.gz,11496547,524d613bc7eeef3b6ca6bc14ec2b9de852baa15a1af812b610ee928a4d0498d9,628053bef715a44effc45783e68eddc9,https://hgdownload.soe.ucsc.edu/hubs/GCF/040/869/285/GCF_040869285.1/genes/GCF_040869285.1_UKY_Mglu_1.0.ncbiRefSeq.gtf.gz
+hag.report,429219,c62ce350dfbd8b8c8ba76caf3f9b52eb86134107c9de485d679eff41da7ede56,,https://hgdownload.soe.ucsc.edu/hubs/GCF/040/869/285/GCF_040869285.1/GCF_040869285.1_assembly_report.txt
+annot.fa,41179,0aa3e13503a7abd1d6d14cf05fa935b7e5a5e6e8a7cb5590267610417a9b14ea,,"https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=XM_068132771.1,XM_068132778.1,XM_032976988.2,XM_032976986.2,XR_012942191.1,XM_032956253.2,XM_032956692.2,XM_076053538.1&rettype=fasta&retmode=text"

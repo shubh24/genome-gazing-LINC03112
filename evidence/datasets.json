@@ -703,5 +703,60 @@
       "PMID:11265756"
     ],
     "source": "research/pondaudit/TAIL.md"
+  },
+  {
+    "id": "rfam",
+    "name": "RNA models for selenocysteine insertion and human control genes",
+    "accessions": [
+      "RF00031",
+      "RF01988",
+      "RF01989",
+      "RF01990",
+      "RF01991",
+      "PMC5104929"
+    ],
+    "source": "research/aextension/METHODS.md"
+  },
+  {
+    "id": "adeep",
+    "name": "Sea lamprey and Atlantic hagfish genome assemblies and RNA models",
+    "accessions": [
+      "GCF_048934315.1",
+      "GCF_040869285.1",
+      "NC_133684.1",
+      "NC_133727.1",
+      "NC_090433.1",
+      "XR_012942191.1"
+    ],
+    "source": "research/adeep/METHODS.md"
+  },
+  {
+    "id": "neuralintact",
+    "name": "Peptides from human cortical and hypothalamic neuron cultures",
+    "accessions": [
+      "PXD008795",
+      "PMC6197775",
+      "10.1016/j.molmet.2018.08.006"
+    ],
+    "source": "research/aintactdev/METHODS.md"
+  },
+  {
+    "id": "motorfractions",
+    "name": "Matched lysate and synaptic fractions from 12 human motor neuron lines",
+    "accessions": [
+      "PXD041543",
+      "10.1007/s00401-023-02611-y"
+    ],
+    "source": "research/aneuralfractions/METHODS.md"
+  },
+  {
+    "id": "fractionleads",
+    "name": "Additional fractionation studies checked for suitable material",
+    "accessions": [
+      "PRIDE",
+      "PXD022378",
+      "PMC5775508"
+    ],
+    "source": "research/afractions/README.md"
   }
 ]

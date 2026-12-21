@@ -1,0 +1,17 @@
+# Can we detect A in the original peptide measurements of human neural cultures?
+
+20 December 2026. Exploratory. Before scoring the spectra we checked the study methods and accession list. We know the earlier human brain results in E090–E091. We also know the ranking of short sequences in the earlier studies.
+
+- Use [PXD008795](https://www.ebi.ac.uk/pride/archive/projects/PXD008795). The study measured peptides from human stem cell cultures without a deliberate protein digestion. Use the WA09 cortical and HUES9 hypothalamic neuron files separately. Check all six original sets of measured peaks. These are the primary data. If available, keep the eight additional files from adult brain separate. Count files and spectra. Do not infer six people or a change across stages.
+- Query the 42-residue A prediction from the human reference. The paper states a fixed cysteine modification called carbamidomethylation. Include it on both cysteines as the main test. Include the form without these additions as a separate check. For each test also check one oxygen on the first methionine, N-terminal acetylation, and the combination. Compare precursor masses to within ten parts per million and fragments to within 0.05 Da as in the study. Use reported charge. Keep each spectrum separate.
+- Use the E091 cut rule. Require at least six different cuts, support for two from each direction and a cut within ten positions of each end. Use intact masses and peaks for A even if the published search did not assign them to a protein. Check the highest-scoring spectra against shuffled sequences and the authors' assignments. Do not call a match from mass alone.
+- Use the deposited identifications as controls. Check recovery of long reported chains near A in length. Look for POMC peptides such as human beta endorphin in hypothalamic neurons. Check the evidence for the cysteine setting and the number of reported forms with a water-repelling segment similar to A. These checks do not calibrate true sensitivity to A.
+- This study cannot establish release from a ribosome, membrane integration, abundance in a specific neuron or a biological function. The two cell lines and preparation methods differ.
+
+## Before scoring the peaks
+
+The mzIdentML settings differ between the two neuron cultures. The cortical search includes a fixed change at cysteine. The hypothalamic search omits it. Keep both assumptions. For a second summary, follow each file's own setting. Use the authors' assigned controls of length 35–49, an exploratory interval centered on 42. Require unique assignments at rank 1. Use singly and doubly charged fragments up to the precursor charge. Test peaks with a 0.05 Da tolerance. To prevent repeated use of a single peak, use the smallest available mass difference first. Require one matched peak per matched fragment and count each cut once for coverage.
+
+## Checks after the initial neuron result
+
+The seven mass-compatible spectra all failed. Sixty of 61 published control assignments at the same length passed. We then added a stricter fragment tolerance of 0.01 Da. Compare the controls to 99 random orders of each control with the same ends and use the same 999 orders for each A candidate as in the main screen. Examine the authors' alternative assignments under the same scoring rule. A shuffled-sequence comparison is a check of the order of the amino acids, not a false discovery rate.

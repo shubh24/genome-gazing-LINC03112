@@ -1,0 +1,8 @@
+file,bytes,sha256,url,archive_member
+peptides.txt,94121004,62c2392c4379575be696a56cfaff8040de1b80da8b90f223091a400da3105d21,https://ftp.pride.ebi.ac.uk/pride/data/archive/2023/07/PXD041543/search_1_6_14_0.zip,search_1_6_14_0/peptides.txt
+parameters.txt,3575,c6b77979bf25a5707a53a5c41eba3cebe87f0da2de5c2ca2ad1be71a70a4491a,https://ftp.pride.ebi.ac.uk/pride/data/archive/2023/07/PXD041543/search_1_6_14_0.zip,search_1_6_14_0/parameters.txt
+summary.txt,16718,9ed55b3c7a107abd82862c9982e932d64c347a67bdc5d5f565849ad0dcfa91fa,https://ftp.pride.ebi.ac.uk/pride/data/archive/2023/07/PXD041543/search_1_6_14_0.zip,search_1_6_14_0/summary.txt
+short.tsv.gz,36870,07bd369e43cf212d5b4884e02cec4e3fa25e35f3c276be9ff48192cff9a42952,"https://rest.uniprot.org/uniprotkb/stream?format=tsv&compressed=true&fields=accession,gene_primary,length,protein_existence,ft_transmem,cc_subcellular_location,sequence&query=%28proteome%3AUP000005640%29%20AND%20%28reviewed%3Atrue%29%20AND%20%28length%3A%5B30%20TO%2090%5D%29",
+human.fasta.gz,12830535,4d15a4f2c5ed0eba1fa20b82ed4dcbcb7891510ff22bb874cbf51204311e1ece,https://rest.uniprot.org/uniprotkb/stream?format=fasta&compressed=true&query=proteome%3AUP000005640%20AND%20reviewed%3Atrue&includeIsoform=true,
+gencode.fa.gz,10215114,7f7a3806158652fb0650e8db30f6b3c9d1361fb470e646397cfb84ca87d4580f,https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_21/gencode.v21.pc_translations.fa.gz,
+controls.csv,18036,3245c67518be90fcdaa6e7b161910e7f5afa32bab4dd1f523dbf3c68a877a682,../acontrols/controls.csv,

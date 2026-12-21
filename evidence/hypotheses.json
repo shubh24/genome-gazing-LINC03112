@@ -24,7 +24,7 @@
     "topic": "Protein",
     "status": "open",
     "question": "Does a finished peptide A perform a function?",
-    "assessment": "Evolution preserves the predicted amino acids. The brain searches have yet to identify intact A. Even a confirmed intact molecule would need separate evidence that it performs a function after release.",
+    "assessment": "Evolution preserves much of the predicted chain. Searches of brain and cultured human neurons have yet to establish its release. A confirmed intact chain would still need separate evidence of a function.",
     "test": "Find a unique fragment of A and evidence that supplying A separately restores a lost function.",
     "weakens": "If stopping A has no effect in the relevant cells despite a sensitive test, that specific function becomes less likely.",
     "alternative": "The act of reading the RNA could matter even if the peptide disappears."
@@ -74,7 +74,7 @@
     "topic": "Reading",
     "status": "supported",
     "question": "Do the final seven amino acids matter to evolution?",
-    "assessment": "Evolution preserves the end of A despite many changes in DNA. A pause at position 35 alone does not explain this.",
+    "assessment": "The last seven amino acids show strong conservation in the earlier vertebrate panel. Some positions differ in jawless fish. A pause at position 35 alone cannot explain the maintained sequence beyond it.",
     "test": "Check additional unrelated lineages and compare changes that alter the end with changes that preserve it.",
     "weakens": "Frequent loss of the end in otherwise intact sequences would weaken this pattern.",
     "alternative": "The final part may act during termination or in the finished peptide."
@@ -124,7 +124,7 @@
     "topic": "Evolution",
     "status": "supported",
     "question": "Does evolution preserve the amino acid sequence of A?",
-    "assessment": "All 29 changed groups in one zebrafish copy preserve the amino acid. Two earlier PhyloCSF tables also cover all 42 groups in the A reading frame. This supports preservation of the sequence. It cannot establish release of a peptide.",
+    "assessment": "DNA changes often preserve A. Two earlier PhyloCSF tables cover all 42 groups in the A frame. The new jawless fish matches also preserve positions 19 through 37. A shared sequence cannot establish release or a date of origin.",
     "test": "Check the same genomic location in additional lineages and account for common ancestry.",
     "weakens": "Frequent disruptions in high quality genomes would weaken the claim.",
     "alternative": "Shared ancestry and overlapping sequence constraints can inflate apparent agreement."
@@ -144,7 +144,7 @@
     "topic": "Protein",
     "status": "partial",
     "question": "Could part of A anchor it in a membrane?",
-    "assessment": "The middle of A strongly repels water in a sequence calculation. The brain studies recovered some membrane proteins. They could not establish where A occurs or whether it crosses a membrane.",
+    "assessment": "The middle of A strongly repels water in a sequence calculation. The three jawless fish predictions preserve part of this region. Human protein studies detected other small membrane proteins. They do not establish where A occurs or whether it crosses a membrane.",
     "test": "Find direct evidence that the full product enters a membrane and identify which membrane.",
     "weakens": "A verified soluble product without membrane association would weaken this model.",
     "alternative": "Hydrophobic residues can also form other structures."
@@ -314,8 +314,8 @@
     "topic": "Protein",
     "status": "open",
     "question": "Can we identify the intact 42-amino-acid chain of A in human material?",
-    "assessment": "Some published searches omitted A. A direct search of over two million processed brain spectra included A and three possible modified forms. No candidate passed. The search also missed many spectra assigned to known controls.",
-    "test": "Check developing human neural samples that contain the relevant RNA. First recover known short membrane proteins. Look for the mass of the whole chain and matching fragments from both ends. Compare other possible sequences and repeat in separate samples.",
+    "assessment": "A search of 90,564 spectra from neural cultures found seven compatible masses. None had enough fragment evidence. The rule recovered 60 of 61 published spectra for other chains of length 42. None of the reported neural chains had a segment as water-repelling as the predicted anchor in A. The larger brain search also found no convincing match.",
+    "test": "Check samples known to contain the relevant RNA. Demonstrate recovery of membrane peptides of similar size and abundance. Look for the mass of the whole chain and fragments from both ends. Check competing sequences and independent samples.",
     "weakens": "Repeated absence in relevant samples with demonstrated sensitivity to similarly scarce short membrane proteins would weaken the case for a detectable intact chain.",
     "alternative": "The chain could act during translation, break down quickly or occur in a different form. An intact chain alone would leave its function open."
   },
@@ -324,7 +324,7 @@
     "topic": "Protein",
     "status": "open",
     "question": "Does the tail of A bind zinc?",
-    "assessment": "Pond proposed a role for cysteines 33 and 38 and histidine 40. All three match in 38 earlier references. Many other positions also match. No measurement establishes zinc binding.",
+    "assessment": "The proposed cysteines 33 and 38 and histidine 40 match in all 38 earlier references. The jawless fish sequences differ at 38. This weakens a universal requirement. We have no measurement of zinc binding in humans.",
     "test": "Look for evidence that an identified form of A binds zinc at a specific site. Check competing explanations and comparison proteins.",
     "weakens": "Absence of binding in correctly folded A under relevant conditions with successful controls would weaken this proposal.",
     "alternative": "These positions could matter for folding, another interaction or a role during translation."
@@ -334,9 +334,59 @@
     "topic": "Protein",
     "status": "open",
     "question": "Does the tail of A form a disulfide bond?",
-    "assessment": "The two proposed cysteines are conserved in the earlier comparison. Their spacing in a folded molecule and their chemical state remain unknown.",
+    "assessment": "The jawless fish predictions differ at cysteine 38. In human neural cultures the search for a chain with linked cysteines found no convincing match. We lack a verified control with an intact bond. A specific role in jawed vertebrates remains possible.",
     "test": "Look for direct evidence of linked sulfur atoms. Distinguish a link within one chain from a link between chains.",
     "weakens": "Evidence that both cysteines remain unlinked in the relevant cell compartment would weaken this proposal.",
     "alternative": "The cysteines could have another role. The sequence would also fit a chain that acts while a ribosome makes it."
+  },
+  {
+    "id": "H035",
+    "topic": "Reading",
+    "status": "open",
+    "question": "Do human ribosomes read through the first UGA in A?",
+    "assessment": "Three RNA models retain UGA after amino acid 42. If a ribosome inserts an amino acid there, it could reach 133 amino acids. The small signal after UGA depends on the method. We found no clear signal for the special RNA structure needed for selenocysteine.",
+    "test": "Look for a single peptide fragment that includes the sequence on both sides of UGA. Identify the amino acid there. Check the reading frame before any later start in independent samples.",
+    "weakens": "Reliable termination at UGA in several relevant samples with successful readthrough controls would weaken frequent readthrough.",
+    "alternative": "The RNA can continue after the ribosome stops. A second ribosome could start later. Ordinary readthrough can also insert an amino acid other than selenocysteine."
+  },
+  {
+    "id": "H036",
+    "topic": "Evolution",
+    "status": "partial",
+    "question": "Do relatives of A occur in jawless vertebrates?",
+    "assessment": "Two sea lamprey regions and one Atlantic hagfish region predict matches to 34 or 35 of 42 human amino acids. All match positions 19 through 37. Their history is uncertain.",
+    "test": "Check the neighboring genes in additional assemblies. Compare the three regions to other vertebrate copies and check the RNA in each species.",
+    "weakens": "Failure to verify these regions in independent assemblies or evidence of an unrelated origin would weaken the proposed relationship.",
+    "alternative": "The sequences could be related through older copies of a gene. DNA alone cannot establish the same function."
+  },
+  {
+    "id": "H037",
+    "topic": "Evolution",
+    "status": "open",
+    "question": "Do the two sea lamprey sites come from a gene duplication?",
+    "assessment": "Two strong matches occur on separate chromosomes in one assembly. We cannot determine when or how they arose. Only one overlaps an exon in the tested RNA models.",
+    "test": "Verify both sites in other assemblies and compare their neighbors with those in other lampreys, hagfish and jawed vertebrates.",
+    "weakens": "A second site that disappears after an assembly correction would weaken this explanation.",
+    "alternative": "One site could be an assembly error. The copies could also reflect a much earlier duplication in vertebrates."
+  },
+  {
+    "id": "H038",
+    "topic": "Evolution",
+    "status": "weakened",
+    "question": "Does every relative of A require cysteines 33 and 38 and histidine 40?",
+    "assessment": "All 38 earlier references matched the human set. The three jawless fish sequences have tyrosine at 38. Both lamprey sequences also differ at 40. This weakens a shared requirement if these are functional relatives.",
+    "test": "Confirm the relationship of the sequences and check whether the chains perform the same function in jawless and jawed vertebrates.",
+    "weakens": "The same function in a verified relative that lacks one of the three residues would contradict a universal requirement.",
+    "alternative": "The three residues could have a specific role in jawed vertebrates. A different part of A could carry an older shared function."
+  },
+  {
+    "id": "H039",
+    "topic": "Pump",
+    "status": "open",
+    "question": "Does A affect a calcium pump at the cell surface?",
+    "assessment": "RNA over A and three cell surface pump genes rose from stem cells to neurons in all 12 donors. The size of the changes did not track A across donors. Many other genes also rose. RNA comparisons cannot establish physical contact or a change in transport.",
+    "test": "First check for A and each candidate pump in the same cells and membrane. Then test whether transport changes with A while accounting for the amount of each pump.",
+    "weakens": "Unchanged transport in a sensitive test with A and the proposed pump in the same membrane would weaken that interaction.",
+    "alternative": "Many proteins can increase as neurons develop. A could act elsewhere or affect no calcium pump."
   }
 ]

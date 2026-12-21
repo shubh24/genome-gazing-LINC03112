@@ -1,0 +1,7 @@
+assembly,filter,windows,max_identity,at_max,next_below32,at_least32
+human,continuous,803809737,42,2,16,2
+human,start_stop,593694,42,2,14,2
+lamp,continuous,900751516,34,2,15,2
+lamp,start_stop,280504,34,1,12,1
+hag,continuous,1760468649,35,1,16,1
+hag,start_stop,739742,35,1,13,1

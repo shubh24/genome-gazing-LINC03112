@@ -159,7 +159,7 @@ def pages():
                 '', '| Theme | Questions | Tests | Example |','|---|---|---|---|']
     examples = {
         'Evolution':'E001', 'RNA':'E011', 'Regulation':'E054', 'Reading':'E008',
-        'Genetics':'E036', 'Protein':'E042', 'Pump':'E051'
+        'Genetics':'E036', 'Protein':'E103', 'Pump':'E051'
     }
     for topic, title in TOPICS.items():
         hs = [i for i in H if H[i]['topic']==topic]
@@ -177,9 +177,11 @@ def pages():
         for e in es:
             refs = ' · '.join(link(r['hypothesis'], '../') for r in related(e))
             eidx.append(f"| {link(e, '../', True)} | {E[e]['kind']} | {refs} | {sources(e,'../')} |")
-    overview += ['', '## Three routes through the evidence', '',
+    overview += ['', '## Routes through the evidence', '',
                  f"- **RNA choice.** {link('E011',full=True)} → {link('E014',full=True)} → {link('E015',full=True)}",
                  f"- **The end of the peptide.** {link('E008',full=True)} → {link('E003',full=True)} → {link('E042',full=True)}",
+                 f"- **Intact A in human samples.** {link('E091',full=True)} → {link('E103',full=True)} → {link('E104',full=True)}",
+                 f"- **The two cysteines.** {link('E098',full=True)} → {link('E105',full=True)} → {link('E109',full=True)}",
                  f"- **The pump.** {link('E049',full=True)} → {link('E051',full=True)} → {link('E053',full=True)}",
                  '', '## What each measurement can establish', '', '```mermaid', 'flowchart TD',
                  '  DNA["DNA across animals"] --> A["Predicted sequence A"]',

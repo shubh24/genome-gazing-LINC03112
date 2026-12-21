@@ -113,3 +113,14 @@ If developing neurons make A, a direct search that includes its sequence could f
 ## Chemistry of the end of A, 20 December 2026
 
 [Pond’s article](../research/pondaudit/README.md) suggested two questions. [H033](../hypotheses/H033.md) predicts binding of zinc at a specific site. [H034](../hypotheses/H034.md) predicts a bond linking two cysteines. Both remain open. Preserving those amino acids does not establish the physical structure or the chemical state of the chain. We would first seek evidence of [intact A](../hypotheses/H032.md).
+
+## Reading through the first stop and the age of A, 20 December 2026
+
+- [H035](../hypotheses/H035.md) asks whether ribosomes read UGA as an amino acid. This could give 133 amino acids. To establish it, look for one product across UGA. A separate start downstream can give some of the same fragments. The [RNA structure test](../experiments/E104.md) missed half the eligible controls.
+- [H036](../hypotheses/H036.md) has sequence support in sea lamprey and Atlantic hagfish. [H037](../hypotheses/H037.md) asks whether two lamprey sites reflect a duplication. The [genome comparison](../experiments/E105.md) cannot determine their history.
+- [H038](../hypotheses/H038.md) is weaker. All three jawless fish sequences predict tyrosine at 38. Cysteine at 38 could still matter in jawed vertebrates. Keep human zinc binding and a disulfide bond open.
+- [H039](../hypotheses/H039.md) separates cell surface pumps from the internal SERCA2 pump. [The RNA changes](../experiments/E108.md) could reflect a general change in development. A direct transport test would first need evidence of A and the pump in the same membrane.
+
+The [cultured neuron search](../experiments/E103.md) found no intact A. The [two screens](../experiments/E101.md) of [shared neurons](../experiments/E107.md) also found no accepted fragment of A. The next test of H032 needs evidence of sensitivity to a chain that is both short and strongly water-repelling. The current controls cannot establish this.
+
+[E109](../experiments/E109.md) checked a specific prediction of H034. Linking the two cysteines changes the expected mass. No primary match appeared. The procedure recovered many chains with one cysteine. Such a chain cannot contain a bond between two of its own cysteines. A verified positive control for the bond is still necessary.

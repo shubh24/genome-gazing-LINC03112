@@ -1,0 +1,17 @@
+role,target,fraction,requested,readable,same_charge,best_1,pass_1,other_pass_1,best_0.1,pass_0.1,other_pass_0.1
+alternate,A_start,Ly,4,4,4,4,0,3,4,0,3
+alternate,A_start,Sy,4,4,4,2,0,4,2,0,4
+positive,ATP5MK,Ly,1,1,1,9,1,0,9,1,0
+positive,ATP5MK,Sy,1,1,0,9,1,0,9,1,0
+positive,NDUFB1_anchor,Sy,1,1,0,12,1,0,12,1,0
+positive,NDUFB1_tip,Ly,1,1,1,9,1,0,9,1,0
+positive,NDUFB1_tip,Sy,1,1,1,9,1,0,9,1,0
+positive,PIGBOS1,Sy,1,1,1,9,1,0,9,1,0
+positive,TOMM5_anchor,Sy,1,1,1,6,1,0,6,1,0
+unassigned,A_start,Ly,44,44,39,4,0,0,4,0,0
+unassigned,A_start,Sy,72,72,53,3,0,0,4,0,0
+unassigned,A_start_core,Ly,3,3,0,5,0,0,5,0,0
+unassigned,A_start_core,Sy,1,1,0,2,0,0,2,0,0
+wide,A_core,Sy,1,1,0,2,0,0,3,0,0
+wide,A_core_end,Sy,1,1,0,3,0,0,3,0,0
+wide,A_start_core,Ly,2,2,0,2,0,0,3,0,0

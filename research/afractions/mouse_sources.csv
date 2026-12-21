@@ -1,0 +1,3 @@
+file,bytes,sha256,source
+mapping.csv,866,308727149bb0f511f3ca9dd5dd88984da1066792abd2e0025cbe2e3d8b03ce82,https://ftp.pride.ebi.ac.uk/pride/data/archive/2022/09/PXD022378/Sample_mapping.csv
+mousetable.xlsx,7775481,7f9cc4b83376e66163313b3787ddf3d584407b4dc737b076d511bad42b8248b6,https://pmc-oa-opendata.s3.amazonaws.com/PMC5775508.1/mmc3.xlsx

@@ -1858,5 +1858,345 @@
     "experiment": "E100",
     "hypothesis": "H032",
     "direction": "context"
+  },
+  {
+    "experiment": "E056",
+    "hypothesis": "H035",
+    "direction": "context"
+  },
+  {
+    "experiment": "E059",
+    "hypothesis": "H035",
+    "direction": "context"
+  },
+  {
+    "experiment": "E060",
+    "hypothesis": "H035",
+    "direction": "context"
+  },
+  {
+    "experiment": "E097",
+    "hypothesis": "H039",
+    "direction": "context"
+  },
+  {
+    "experiment": "E098",
+    "hypothesis": "H038",
+    "direction": "context"
+  },
+  {
+    "experiment": "E099",
+    "hypothesis": "H036",
+    "direction": "context"
+  },
+  {
+    "experiment": "E099",
+    "hypothesis": "H038",
+    "direction": "context"
+  },
+  {
+    "experiment": "E100",
+    "hypothesis": "H035",
+    "direction": "context"
+  },
+  {
+    "experiment": "E101",
+    "hypothesis": "H003",
+    "direction": "context"
+  },
+  {
+    "experiment": "E101",
+    "hypothesis": "H004",
+    "direction": "context"
+  },
+  {
+    "experiment": "E101",
+    "hypothesis": "H015",
+    "direction": "context"
+  },
+  {
+    "experiment": "E101",
+    "hypothesis": "H021",
+    "direction": "context"
+  },
+  {
+    "experiment": "E101",
+    "hypothesis": "H032",
+    "direction": "inconclusive"
+  },
+  {
+    "experiment": "E101",
+    "hypothesis": "H033",
+    "direction": "context"
+  },
+  {
+    "experiment": "E101",
+    "hypothesis": "H034",
+    "direction": "context"
+  },
+  {
+    "experiment": "E102",
+    "hypothesis": "H003",
+    "direction": "context"
+  },
+  {
+    "experiment": "E102",
+    "hypothesis": "H004",
+    "direction": "context"
+  },
+  {
+    "experiment": "E102",
+    "hypothesis": "H015",
+    "direction": "inconclusive"
+  },
+  {
+    "experiment": "E102",
+    "hypothesis": "H032",
+    "direction": "inconclusive"
+  },
+  {
+    "experiment": "E103",
+    "hypothesis": "H003",
+    "direction": "context"
+  },
+  {
+    "experiment": "E103",
+    "hypothesis": "H004",
+    "direction": "context"
+  },
+  {
+    "experiment": "E103",
+    "hypothesis": "H015",
+    "direction": "context"
+  },
+  {
+    "experiment": "E103",
+    "hypothesis": "H032",
+    "direction": "inconclusive"
+  },
+  {
+    "experiment": "E104",
+    "hypothesis": "H003",
+    "direction": "context"
+  },
+  {
+    "experiment": "E104",
+    "hypothesis": "H004",
+    "direction": "context"
+  },
+  {
+    "experiment": "E104",
+    "hypothesis": "H008",
+    "direction": "context"
+  },
+  {
+    "experiment": "E104",
+    "hypothesis": "H013",
+    "direction": "context"
+  },
+  {
+    "experiment": "E104",
+    "hypothesis": "H014",
+    "direction": "context"
+  },
+  {
+    "experiment": "E104",
+    "hypothesis": "H023",
+    "direction": "context"
+  },
+  {
+    "experiment": "E104",
+    "hypothesis": "H032",
+    "direction": "context"
+  },
+  {
+    "experiment": "E104",
+    "hypothesis": "H035",
+    "direction": "inconclusive"
+  },
+  {
+    "experiment": "E105",
+    "hypothesis": "H003",
+    "direction": "context"
+  },
+  {
+    "experiment": "E105",
+    "hypothesis": "H005",
+    "direction": "context"
+  },
+  {
+    "experiment": "E105",
+    "hypothesis": "H006",
+    "direction": "context"
+  },
+  {
+    "experiment": "E105",
+    "hypothesis": "H008",
+    "direction": "mixed"
+  },
+  {
+    "experiment": "E105",
+    "hypothesis": "H013",
+    "direction": "supports"
+  },
+  {
+    "experiment": "E105",
+    "hypothesis": "H015",
+    "direction": "context"
+  },
+  {
+    "experiment": "E105",
+    "hypothesis": "H031",
+    "direction": "inconclusive"
+  },
+  {
+    "experiment": "E105",
+    "hypothesis": "H033",
+    "direction": "context"
+  },
+  {
+    "experiment": "E105",
+    "hypothesis": "H034",
+    "direction": "context"
+  },
+  {
+    "experiment": "E105",
+    "hypothesis": "H035",
+    "direction": "context"
+  },
+  {
+    "experiment": "E105",
+    "hypothesis": "H036",
+    "direction": "supports"
+  },
+  {
+    "experiment": "E105",
+    "hypothesis": "H037",
+    "direction": "inconclusive"
+  },
+  {
+    "experiment": "E105",
+    "hypothesis": "H038",
+    "direction": "weakens"
+  },
+  {
+    "experiment": "E106",
+    "hypothesis": "H003",
+    "direction": "context"
+  },
+  {
+    "experiment": "E106",
+    "hypothesis": "H012",
+    "direction": "context"
+  },
+  {
+    "experiment": "E106",
+    "hypothesis": "H015",
+    "direction": "inconclusive"
+  },
+  {
+    "experiment": "E106",
+    "hypothesis": "H018",
+    "direction": "context"
+  },
+  {
+    "experiment": "E106",
+    "hypothesis": "H021",
+    "direction": "context"
+  },
+  {
+    "experiment": "E106",
+    "hypothesis": "H032",
+    "direction": "inconclusive"
+  },
+  {
+    "experiment": "E107",
+    "hypothesis": "H003",
+    "direction": "context"
+  },
+  {
+    "experiment": "E107",
+    "hypothesis": "H004",
+    "direction": "context"
+  },
+  {
+    "experiment": "E107",
+    "hypothesis": "H005",
+    "direction": "inconclusive"
+  },
+  {
+    "experiment": "E107",
+    "hypothesis": "H014",
+    "direction": "inconclusive"
+  },
+  {
+    "experiment": "E107",
+    "hypothesis": "H015",
+    "direction": "context"
+  },
+  {
+    "experiment": "E107",
+    "hypothesis": "H032",
+    "direction": "inconclusive"
+  },
+  {
+    "experiment": "E107",
+    "hypothesis": "H033",
+    "direction": "context"
+  },
+  {
+    "experiment": "E107",
+    "hypothesis": "H034",
+    "direction": "context"
+  },
+  {
+    "experiment": "E108",
+    "hypothesis": "H003",
+    "direction": "context"
+  },
+  {
+    "experiment": "E108",
+    "hypothesis": "H012",
+    "direction": "context"
+  },
+  {
+    "experiment": "E108",
+    "hypothesis": "H016",
+    "direction": "supports"
+  },
+  {
+    "experiment": "E108",
+    "hypothesis": "H018",
+    "direction": "context"
+  },
+  {
+    "experiment": "E108",
+    "hypothesis": "H021",
+    "direction": "context"
+  },
+  {
+    "experiment": "E108",
+    "hypothesis": "H039",
+    "direction": "context"
+  },
+  {
+    "experiment": "E109",
+    "hypothesis": "H003",
+    "direction": "context"
+  },
+  {
+    "experiment": "E109",
+    "hypothesis": "H032",
+    "direction": "context"
+  },
+  {
+    "experiment": "E109",
+    "hypothesis": "H034",
+    "direction": "inconclusive"
+  },
+  {
+    "experiment": "E109",
+    "hypothesis": "H038",
+    "direction": "context"
   }
 ]

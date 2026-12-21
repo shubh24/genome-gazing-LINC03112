@@ -1,0 +1,7 @@
+min_length,max_length,group,proteins,any,lysate,synaptic,both,lysate_two,synaptic_two,lysate_anchor,synaptic_anchor
+30,60,single,14,5,3,5,3,3,4,0,2
+30,60,no_segment,14,4,4,3,3,4,2,0,0
+30,60,soluble_subset,9,3,3,3,3,3,2,0,0
+61,90,single,44,19,17,19,17,9,15,2,5
+61,90,no_segment,135,63,54,58,49,41,46,0,0
+61,90,soluble_subset,49,24,23,23,22,16,16,0,0
