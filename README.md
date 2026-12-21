@@ -4,9 +4,21 @@
 
 [Genome Gazing conjecture 25](https://conjectures.claude.com/genome-gazing/25) asks whether a conserved sequence in LINC03112 encodes a functional small protein. This repository records independent calculations on public data. Some tests reuse the original studies. We did no laboratory experiments.
 
+## Latest human tests
+
+**RING1 and RNF2.** The [human regulator tests](research/ringpair/README.md) did not show a consistent increase specific to the 129 bases. In six human neural precursor samples, we counted 15 matching pairs in controls and seven after RING1 loss. The rate fell by 51%. A section common to both RNA versions fell by 53%. The samples also differed in markers of neural development. In a separate human cell line, loss of both proteins gave different results under different test conditions. The [original stem cell result](research/rnfcheck/README.md) remains unexplained.
+
+**Can we detect a known small protein?** The [TUNAR test](research/tunar/README.md) recovered all seven simulated patterns. Seven weak TUNAR matches from one public study failed our checks. The same test recovered 90 of 109 strong measurements of other peptides. We still need independent evidence that a sample contains TUNAR to measure the sensitivity of the test.
+
+**The calcium pump.** The [human brain search](research/brainserca/README.md) covered 945,117 measurements in 60 files from one person. We found fragments of SERCA2. None of the 1,604 possible LINC03112 matches passed the fragment test. The researchers used FE65 to collect proteins. This experiment could miss proteins that bind SERCA2. In a [separate HeLa test](research/sercacheck/README.md), we recovered two pump sequences. The strongest LINC03112 candidate failed two checks. We cannot tell whether the proposed peptide changes calcium transport.
+
+**One possible TUNAR fragment.** [One brain measurement](research/sercacheck/brain.md) passed the first checks. It came from the APP control. At a tighter mass tolerance it failed. All nine pump matches in the same comparison still passed. The [size check](research/brainserca/size.csv) also shows a limit of the brain study. Of the 1,005 entries in the original reports that we could link to reference sequences, none was as short as the proposed 42-amino-acid product.
+
+**RNA during development.** In [12 donors](research/sercacheck/context.md), total LINC03112 RNA increased from stem cells to neurons in all 12. TUNAR RNA decreased in all 12. Neither comparison measures a peptide. See the [RNA chart](research/sercacheck/context.svg).
+
 ## What might control the RNA change?
 
-**New mouse result.** We checked [all 18 RNA samples in GSE222464](research/gse222464/README.md). Every sample contained the complete 129-base sequence. The average signal in newborn hippocampus was 7% lower after loss of RNF2 in selected cells. It was 9% lower after removal of the part of KDM2B that binds DNA. The same KDM2B change gave a 3% higher average in cortex and a 14% higher average in cultured precursors. Each group had only two or three samples. Neither change gave a large, consistent increase. These measurements cannot give the percentage of complete RNA molecules with the sequence.
+**Mouse result.** We checked [all 18 RNA samples in GSE222464](research/gse222464/README.md). Every sample contained the complete 129-base sequence. The average signal in newborn hippocampus was 7% lower after loss of RNF2 in selected cells. It was 9% lower after removal of the part of KDM2B that binds DNA. The same KDM2B change gave a 3% higher average in cortex and a 14% higher average in cultured precursors. Each group had only two or three samples. Neither change gave a large, consistent increase. These measurements cannot give the percentage of complete RNA molecules with the sequence.
 
 [Sample plot](research/gse222464/rates.svg) · [RNF2 check](research/mouse_rnf2/README.md) · [KDM2B check](research/mouse_kdm2b/README.md) · [Methods](research/gse222464/METHODS.md)
 

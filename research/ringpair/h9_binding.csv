@@ -1,0 +1,9 @@
+track,first_start,other_start,target,locus,boundary_left,boundary_right,X_peak,source
+GSE252485_RING1fsfs_H2A_Merged_FiltRemQualListrem_SpikeNorm.bw,0.0,0.0,0.0,0.0,0.0,2.71882869,6.41959549,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE252nnn/GSE252485/suppl/GSE252485_RING1fsfs_H2A_Merged_FiltRemQualListrem_SpikeNorm.bw
+GSE252485_RING1hetms_H2A_Merged_FiltRemQualListrem_SpikeNorm.bw,0.0,0.0,0.0,0.0,0.0,1.48898016,3.95455832,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE252nnn/GSE252485/suppl/GSE252485_RING1hetms_H2A_Merged_FiltRemQualListrem_SpikeNorm.bw
+GSE252485_RING1msms_H2A_Merged_FiltRemQualListrem_SpikeNorm.bw,0.0,0.0,0.0,0.0,0.0,1.367145,5.96307375,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE252nnn/GSE252485/suppl/GSE252485_RING1msms_H2A_Merged_FiltRemQualListrem_SpikeNorm.bw
+GSE252485_RING1msms_antiRING1_Merged_FiltRemQualListrem_RPM.bw,0.0,0.0,0.0,0.0,0.0,0.19447103,0.60260045,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE252nnn/GSE252485/suppl/GSE252485_RING1msms_antiRING1_Merged_FiltRemQualListrem_RPM.bw
+GSE252485_RNF2msms_H2A_Merged_FiltRemQualListrem_SpikeNorm.bw,0.0,0.0,0.0,0.0,0.0,0.68449502,2.42619066,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE252nnn/GSE252485/suppl/GSE252485_RNF2msms_H2A_Merged_FiltRemQualListrem_SpikeNorm.bw
+GSE252485_WT_H2A_Merged_FiltRemQualListrem_SpikeNorm.bw,0.0,0.0,0.0,0.0,0.0,2.69389959,8.64287332,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE252nnn/GSE252485/suppl/GSE252485_WT_H2A_Merged_FiltRemQualListrem_SpikeNorm.bw
+GSE252485_WT_antiRING1_Merged_FiltRemQualListrem_RPM.bw,0.0,0.0,0.0,0.0,0.0,0.15317904,0.56389392,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE252nnn/GSE252485/suppl/GSE252485_WT_antiRING1_Merged_FiltRemQualListrem_RPM.bw
+GSE252485_WT_antiRNF2_Merged_FiltRemQualListrem_RPM.bw,0.0,0.0,0.0,0.0,0.0,0.1828551,0.88139202,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE252nnn/GSE252485/suppl/GSE252485_WT_antiRNF2_Merged_FiltRemQualListrem_RPM.bw

@@ -61,3 +61,19 @@ RNF2 and KDM2B are candidates for a process that normally limits RNA production.
 If either protein limits this RNA across the newborn hippocampus, its disruption could cause a large increase. [GSE222464](../research/gse222464/README.md) weakens this prediction. The average signal was slightly lower in both hippocampus comparisons. The result changed direction with a stricter match. In cultured precursors, a nearby RNA section rose about as much as the target after loss of the DNA binding region of KDM2B. The experiment cannot exclude an effect in a particular cell type. It also does not reproduce the human experiment with both RING1 and RNF2 inactive.
 
 For a more specific test, compare complete RNA starts in the same type of precursor at the same stage. A selective effect predicts an increase in the fraction that contains the target. A general increase could raise counts for both RNA versions without changing this fraction. This test needs evidence for the different starts in that species.
+
+### Human tests of the two regulators
+
+If RING1 and RNF2 can each keep the longer RNA low, removing both should increase it more than removing one. The [human comparisons](../research/ringpair/README.md) do not show a consistent increase specific to the 129 bases. In H9 neural precursors, the average signal over the target fell after RING1 loss. The shared section fell by a similar amount. In another human cell line, loss of both genes gave different results under different conditions. The original stem cell result remains unexplained.
+
+The decisive comparison would use the same cell line and the same stage for four groups. Both proteins would be active in one group. Two groups would lack one protein each. The last group would lack both. Measure whole RNA versions and cell state in each group. A return to the original RNA pattern when either protein returns would strengthen the case for compensation. We found no such complete comparison in human neural precursors.
+
+## 12. The proposed peptide affects SERCA2
+
+One prediction is that preparations containing the pump will also contain a fragment from the proposed peptide. The [HeLa search](../research/sercacheck/README.md) recovered known pump sequences. It could not identify the proposed peptide. The [human brain experiment](../research/brainserca/METHODS.md) collected proteins associated with FE65. It could show recovery in the same preparation. Even a confident peptide identification there could not establish direct contact with the pump or a change in calcium transport.
+
+The [TUNAR test](../research/tunar/README.md) shows why a negative search has limited value. The scoring method recognized ideal patterns. We have no independently verified TUNAR measurement to establish how often it detects this small protein in real material. A useful positive control would start with a sample known to contain the small protein. The controls must cover sample preparation as well as the search.
+
+We found [one possible TUNAR match](../research/sercacheck/brain.md) in a brain control preparation. This result has no independent confirmation. It cannot serve as the positive control. The original protein lists have a second limitation. Of 1,005 entries that we could match to reference sequences, none had 50 or fewer amino acids. The proposed LINC03112 product has 42. We could not match 349 other entries. See the [size check](../research/brainserca/size.csv).
+
+The [two neural RNA studies](../research/sercacheck/context.md) show opposite changes for TUNAR and LINC03112 between stem cells and neurons. That observation concerns total RNA. It cannot tell us if the two products have related functions.

@@ -1,0 +1,23 @@
+sample,run,title,siRNA,knockout,pairs,url
+GSM5343705,SRR14668350,EED_KO_RNAseq_HEK293FT_rep1,siNC,EED knockout,27572583,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5343nnn/GSM5343705/suppl/GSM5343705_EED_KO_RNAseq_HEK293FT_rep1.bw
+GSM5343706,SRR14668351,EED_KO_RNAseq_HEK293FT_rep2,siNC,EED knockout,22590959,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5343nnn/GSM5343706/suppl/GSM5343706_EED_KO_RNAseq_HEK293FT_rep2.bw
+GSM5343707,SRR14668352,EZH_KO_RNAseq_HEK293FT_rep1,siNC,EZH1 and EZH2 double knockout,24528622,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5343nnn/GSM5343707/suppl/GSM5343707_EZH_KO_RNAseq_HEK293FT_rep1.bw
+GSM5343708,SRR14668353,EZH_KO_RNAseq_HEK293FT_rep2,siNC,EZH1 and EZH2 double knockout,21591105,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5343nnn/GSM5343708/suppl/GSM5343708_EZH_KO_RNAseq_HEK293FT_rep2.bw
+GSM5343709,SRR14668354,RING1AB_KO_RNAseq_HEK293FT_rep1,siNC,RING1A and RING1B double knockout,20477024,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5343nnn/GSM5343709/suppl/GSM5343709_RING1AB_KO_RNAseq_HEK293FT_rep1.bw
+GSM5343710,SRR14668355,RING1AB_KO_RNAseq_HEK293FT_rep2,siNC,RING1A and RING1B double knockout,26715224,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5343nnn/GSM5343710/suppl/GSM5343710_RING1AB_KO_RNAseq_HEK293FT_rep2.bw
+GSM5343711,SRR14668356,siEZH2_RNAseq_HEK293FT_rep1,siEZH2,none,25893222,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5343nnn/GSM5343711/suppl/GSM5343711_siEZH2_RNAseq_HEK293FT_rep1.bw
+GSM5343712,SRR14668357,siEZH2_RNAseq_HEK293FT_rep2,siEZH3,none,24379684,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5343nnn/GSM5343712/suppl/GSM5343712_siEZH2_RNAseq_HEK293FT_rep2.bw
+GSM5343713,SRR14668358,siNC_RNAseq_HEK293FT_rep1,siNC,none,24532365,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5343nnn/GSM5343713/suppl/GSM5343713_siNC_RNAseq_HEK293FT_rep1.bw
+GSM5343714,SRR14668359,siNC_RNAseq_HEK293FT_rep2,siNC,none,26053029,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5343nnn/GSM5343714/suppl/GSM5343714_siNC_RNAseq_HEK293FT_rep2.bw
+GSM5343717,SRR14668362,siRING1B_RNAseq_HEK293FT_rep1,siRING1B,none,24338137,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5343nnn/GSM5343717/suppl/GSM5343717_siRING1B_RNAseq_HEK293FT_rep1.bw
+GSM5343718,SRR14668363,siRING1B_RNAseq_HEK293FT_rep2,siRING1B,none,20454338,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5343nnn/GSM5343718/suppl/GSM5343718_siRING1B_RNAseq_HEK293FT_rep2.bw
+GSM5394422,SRR14872516,RING1AB_KO_no_siRNA_RNAseq_HEK293FT_rep1,no,RING1A and RING1B double knockout,21380664,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5394nnn/GSM5394422/suppl/GSM5394422_RING1AB_KO_no_siRNA_RNAseq_HEK293FT_rep1.bw
+GSM5394423,SRR14872517,RING1AB_KO_no_siRNA_RNAseq_HEK293FT_rep2,no,RING1A and RING1B double knockout,25876300,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5394nnn/GSM5394423/suppl/GSM5394423_RING1AB_KO_no_siRNA_RNAseq_HEK293FT_rep2.bw
+GSM5394424,SRR14872518,RING1B_Q1371Q138A_RNAseq_HEK293FT_rep1,no,RING1B Q137A/Q138A mutation,27318881,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5394nnn/GSM5394424/suppl/GSM5394424_RING1B_Q1371Q138A_RNAseq_HEK293FT_rep1.bw
+GSM5394425,SRR14872519,RING1B_Q1371Q138A_RNAseq_HEK293FT_rep2,no,RING1B Q137A/Q138A mutation,22537705,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5394nnn/GSM5394425/suppl/GSM5394425_RING1B_Q1371Q138A_RNAseq_HEK293FT_rep2.bw
+GSM5394426,SRR14872520,WT_RNAseq_HEK293FT_rep1,no,no,21407560,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5394nnn/GSM5394426/suppl/GSM5394426_WT_RNAseq_HEK293FT_rep1.bw
+GSM5394427,SRR14872521,WT_RNAseq_HEK293FT_rep2,no,no,24101050,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5394nnn/GSM5394427/suppl/GSM5394427_WT_RNAseq_HEK293FT_rep2.bw
+GSM5659342,SRR16599764,siLAS1L_RNAseq_HEK293FT_rep1,LAS1L,wild type,24824293,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5659nnn/GSM5659342/suppl/GSM5659342_siLAS1L_RNAseq_HEK293FT_rep1.bw
+GSM5659343,SRR16599765,siLAS1L_RNAseq_HEK293FT_rep2,LAS1L,wild type,29510478,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5659nnn/GSM5659343/suppl/GSM5659343_siLAS1L_RNAseq_HEK293FT_rep2.bw
+GSM5659344,SRR16599766,siNOL9_RNAseq_HEK293FT_rep1,NOL9,wild type,49856933,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5659nnn/GSM5659344/suppl/GSM5659344_siNOL9_RNAseq_HEK293FT_rep1.bw
+GSM5659345,SRR16599767,siNOL9_RNAseq_HEK293FT_rep2,NOL9,wild type,48962104,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5659nnn/GSM5659345/suppl/GSM5659345_siNOL9_RNAseq_HEK293FT_rep2.bw

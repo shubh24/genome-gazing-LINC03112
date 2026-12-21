@@ -1,0 +1,4 @@
+file,url,spectra,measurements_examined,blocks,combined_sha256
+1,https://ftp.pride.ebi.ac.uk/pride/data/archive/2015/10/PXD002815/MCP_ky_0003919_0031_05_JBA.RAW,14342,50,52,ecee8f0ba9a05fdde0dec282f07ab72542a9cdd5fd82580a42183baa8d5598cb
+2,https://ftp.pride.ebi.ac.uk/pride/data/archive/2015/10/PXD002815/MCP_ky_0003919_0113_15_JBA.RAW,15032,61,63,d6138b3a4de4810a221ff58601a2be07fb05367566a3ed64c7d9563f08c7f528
+3,https://ftp.pride.ebi.ac.uk/pride/data/archive/2015/10/PXD002815/MCP_ky_0003919_0114_25_JBA.RAW,15111,62,64,4d3e84e6db0b729129ebb49823ed47b9562cd08ef7736df3826c85db8b7c5bfc

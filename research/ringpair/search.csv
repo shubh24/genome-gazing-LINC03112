@@ -1,0 +1,30 @@
+cell_query,series,title,sample_titles,ring_titles
+"(hESC OR ""H1"" OR pluripotent OR ""embryonic stem"")",GSE288172,"Influence of NIPBL Knockdown-Induced Alterations in Cohesin Loop Extrusion on CTCF Loops, Enhancer-Promoter Connectivity, and PRC Domain Contacts During hESC Differentiation into Pancreatic Lineages",263,27
+"(hESC OR ""H1"" OR pluripotent OR ""embryonic stem"")",GSE205249,H3K27me3 spreading organizes canonical PRC1 chromatin architecture to regulate developmental programs,156,28
+"(hESC OR ""H1"" OR pluripotent OR ""embryonic stem"")",GSE312574,Unbalanced chromatin binding of Polycomb complexes drives neurodevelopmental disorders,179,20
+"(hESC OR ""H1"" OR pluripotent OR ""embryonic stem"")",GSE310173,Embryonic stem cell factors DPPA2/4 amplify active H3K4me3-H2AK119ub chromatin domains in non-small cell lung cancer,300,4
+"(hESC OR ""H1"" OR pluripotent OR ""embryonic stem"")",GSE310170,Embryonic stem cell factors DPPA2/4 amplify active H3K4me3-H2AK119ub chromatin domains in non-small cell lung cancer (RNA-seq),93,0
+"(hESC OR ""H1"" OR pluripotent OR ""embryonic stem"")",GSE274495,The remodeling of bivalent chromatin is essential for mouse peri-implantation embryogenesis.,421,3
+"(hESC OR ""H1"" OR pluripotent OR ""embryonic stem"")",GSE278946,cPRC1.2 and CTCF-Mediated Transition from Poised to Active Chromatin Loops Drives Bivalent Gene Activation,43,4
+"(hESC OR ""H1"" OR pluripotent OR ""embryonic stem"")",GSE252449,RING1 missense variants reveal sensitivity of DNA damage repair to H2A monoubiquitination dosage during neurogenesis [scRNA-seq],7,4
+"(hESC OR ""H1"" OR pluripotent OR ""embryonic stem"")",GSE252447,RING1 missense variants reveal sensitivity of DNA damage repair to H2A monoubiquitination dosage during neurogenesis [bulk RNA-seq],15,12
+"(hESC OR ""H1"" OR pluripotent OR ""embryonic stem"")",GSE215436,Pioneer transcription factors coordinate active and repressive gene expression states to regulate cell fate,165,10
+"(hESC OR ""H1"" OR pluripotent OR ""embryonic stem"")",GSE188721,Essential role of MESP1-RING1A complex in cardiac differentiation,46,24
+"(hESC OR ""H1"" OR pluripotent OR ""embryonic stem"")",GSE185930,Distinct roles of CKM-Mediator in controlling Polycomb-dependent chromosomal interactions and priming genes for induction,148,6
+"(hESC OR ""H1"" OR pluripotent OR ""embryonic stem"")",GSE184036,Single-cell profiling of histone modifications and transcription in developmental systems with EpiDamID,155,14
+"(hESC OR ""H1"" OR pluripotent OR ""embryonic stem"")",GSE164786,Defining Essential Regulators of Naïve Human Pluripotent Cell Reprogramming,39,4
+"(hESC OR ""H1"" OR pluripotent OR ""embryonic stem"")",GSE175675,Rixosomal RNA degradation contributes to silencing of Polycomb target genes,6,6
+"(hESC OR ""H1"" OR pluripotent OR ""embryonic stem"")",GSE159400,PRC1 drives Polycomb-mediated gene repression by controlling transcription initiation and burst frequency,175,148
+"(hESC OR ""H1"" OR pluripotent OR ""embryonic stem"")",GSE162739,BAP1 activity regulates Polycomb occupancy and global chromatin condensation counteracting diffuse PCGF3/5-dependent H2AK119ub1 deposition,192,17
+"(hESC OR ""H1"" OR pluripotent OR ""embryonic stem"")",GSE161996,BAP1 constrains pervasive H2AK119ub1 to control the transcriptional potential of the genome.,162,12
+"(hESC OR ""H1"" OR pluripotent OR ""embryonic stem"")",GSE119620,Synergy between variant PRC1 complexes defines Polycomb-mediated gene repression,380,68
+"(hESC OR ""H1"" OR pluripotent OR ""embryonic stem"")",GSE108639,Simultaneous quantifications of protein-DNA contacts and transcriptomics in single cells,28,3
+"(hESC OR ""H1"" OR pluripotent OR ""embryonic stem"")",GSE83360,Investigation of Rsf1 genomic distribution and effect on gene expression,11,1
+"(hESC OR ""H1"" OR pluripotent OR ""embryonic stem"")",GSE107176,Polycomb complexes associate with enhancers to promote oncogenic transcriptional programs in cancer,57,14
+"(hESC OR ""H1"" OR pluripotent OR ""embryonic stem"")",GSE93090,Role of remodeling and spacing factor 1 in histone H2A ubiquitination mediated gene silencing,13,1
+"(hESC OR ""H1"" OR pluripotent OR ""embryonic stem"")",GSE104690,A Non-canonical BCOR-PRC1.1 Complex Represses Differentiation Programs in Human ESCs,42,16
+"(hESC OR ""H1"" OR pluripotent OR ""embryonic stem"")",GSE71676,A Co-repressor CBFA2T2 regulates pluripotency and germline development,18,1
+(HAP1),GSE193020,USP7 regulates the ncPRC1 Polycomb axis to stimulate genomic H2AK119ub1 deposition uncoupled from H3K27me3,37,4
+(HAP1),GSE119538,Differential expression in wild type and mutant HAP1 cells [RNA-seq II],4,4
+(HAP1),GSE110143,BAP1 complex promotes transcription by opposing PRC1-mediated H2A ubiquitylation,83,4
+(HAP1),GSE110142,Differential expression in wild type and mutant HAP1 cells [RNA-seq I],44,0

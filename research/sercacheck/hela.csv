@@ -1,0 +1,13 @@
+gsm,title,RNF2,RING1,ATP2A2,TUNAR,LINC03112,targetX,targetX_positions,targetY,targetY_positions,firstX,firstX_positions,firstY,firstY_positions,sharedX,sharedX_positions,sharedY,sharedY_positions,url
+GSM5343719,RING1A_KO_siRING1B_RNAseq_HeLa_rep1,5.141,11.32,78.66,0,0.02318,0.0,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0,0,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5343nnn/GSM5343719/suppl/GSM5343719_RING1A_KO_siRING1B_RNAseq_HeLa_rep1.bw
+GSM5343720,RING1A_KO_siRING1B_RNAseq_HeLa_rep2,5.816,10.82,82.5,0,0.05321,0.0,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0,0,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5343nnn/GSM5343720/suppl/GSM5343720_RING1A_KO_siRING1B_RNAseq_HeLa_rep2.bw
+GSM5343721,siEZH2_RNAseq_HeLa_rep1,14.02,57.92,156.4,0,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0,0,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5343nnn/GSM5343721/suppl/GSM5343721_siEZH2_RNAseq_HeLa_rep1.bw
+GSM5343722,siEZH2_RNAseq_HeLa_rep2,15.02,57.67,161.5,0,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0,0,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5343nnn/GSM5343722/suppl/GSM5343722_siEZH2_RNAseq_HeLa_rep2.bw
+GSM5343723,siLAS1L_RNAseq_HeLa_rep1,14.75,48.92,141.4,0,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0,0,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5343nnn/GSM5343723/suppl/GSM5343723_siLAS1L_RNAseq_HeLa_rep1.bw
+GSM5343724,siLAS1L_RNAseq_HeLa_rep2,16.66,50.34,136.9,0,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0,0,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5343nnn/GSM5343724/suppl/GSM5343724_siLAS1L_RNAseq_HeLa_rep2.bw
+GSM5343725,siNC_RNAseq_HeLa_rep1,9.321,52.12,157.4,0,0.02801,0.0,0,0.0,0,0.0,0,0.0,0,0.093508,320,0.093508,320,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5343nnn/GSM5343725/suppl/GSM5343725_siNC_RNAseq_HeLa_rep1.bw
+GSM5343726,siNC_RNAseq_HeLa_rep2,10.46,50.08,151.4,0,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0,0,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5343nnn/GSM5343726/suppl/GSM5343726_siNC_RNAseq_HeLa_rep2.bw
+GSM5343727,siNOL9_RNAseq_HeLa_rep1,12.76,58.5,129.2,0,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0,0,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5343nnn/GSM5343727/suppl/GSM5343727_siNOL9_RNAseq_HeLa_rep1.bw
+GSM5343728,siNOL9_RNAseq_HeLa_rep2,13.66,54.44,134.7,0,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0,0,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5343nnn/GSM5343728/suppl/GSM5343728_siNOL9_RNAseq_HeLa_rep2.bw
+GSM5343729,siTEX10_RNAseq_HeLa_rep1,12.41,54.96,128.8,0,0.08268,0.0,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0,0,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5343nnn/GSM5343729/suppl/GSM5343729_siTEX10_RNAseq_HeLa_rep1.bw
+GSM5343730,siTEX10_RNAseq_HeLa_rep2,10.96,48.9,129.8,0,0.02654,0.0,0,0.0,0,0.0,0,0.0,0,0.091286,220,0.091286,220,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5343nnn/GSM5343730/suppl/GSM5343730_siTEX10_RNAseq_HeLa_rep2.bw

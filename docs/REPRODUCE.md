@@ -130,3 +130,16 @@ python3 scripts/check.py
 (cd research/gse222464 && python3 audit.py && python3 summarize.py && python3 draw.py)
 (cd research/mouse_kdm2b && python3 test_joins.py && python3 verify_results.py)
 ```
+
+## Human RING1 and RNF2 tests, SERCA2 and TUNAR
+
+The following checks use the saved tables. Python 3.11 or later is sufficient. They are also part of the main check.
+
+```sh
+(cd research/ringpair && python3 verify.py)
+(cd research/brainserca && python3 check.py)
+(cd research/tunar && python3 check.py)
+(cd research/sercacheck && python3 draw.py)
+```
+
+The [human RNA methods](../research/ringpair/METHODS.md) include the six H9 raw libraries and controls in other cell lines. The [HeLa protein methods](../research/sercacheck/README.md#repeat-the-analysis) use selected ranges of three Thermo files. The [comparison of RNA levels](../research/sercacheck/context.md#repeat-the-analysis) uses separate HeLa and neural studies. The [human brain search](../research/brainserca/METHODS.md) uses the deposited peak lists. The [extra comparison for scan 3760](../research/sercacheck/brain.md#reproduction) uses the same protein reference and one of those lists. The [TUNAR benchmark](../research/tunar/README.md#repeat-the-checks) separates computer predictions, catalog entries and experimental measurements. Use different temporary directories for these procedures. Keep the large files outside Git.

@@ -1,0 +1,7 @@
+tolerance,score,breaks,intensity_fraction,passes,tail
+0.05,0.12039,1,0.0093,False,
+0.1,0.3275,2,0.1053,False,
+0.15,0.45119,3,0.1179,False,
+0.2,0.74623,5,0.1907,False,
+0.3,0.92356,6,0.2569,True,0.002
+0.5,0.92356,6,0.2569,True,0.002

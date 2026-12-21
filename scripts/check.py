@@ -156,3 +156,39 @@ for r in kdm:
 for r in rows('mouse_kdm2b/support'):
     assert lookup[r['run']]['A30']==r['A30']
 print('Mouse GSE222464 checks passed')
+
+# Recheck PXD002815 and independent HeLa and neural RNA data.
+ET.parse(root/'research/sercacheck/context.svg')
+series=rows('sercacheck/files')
+assert sums(series,'spectra','measurements_examined','blocks')==(44485,173,179)
+for table,counts in [('scores',(2,1,0)),('strict',(0,0,0))]:
+    data=rows('sercacheck/'+table)
+    assert len({(x['file'],x['scan']) for x in data})==len(data)==173
+    assert Counter(x['label'] for x in data)=={'A':91,'TUNAR':70,'pump':12}
+    for lab,expected in [('A',counts),('TUNAR',(0,0,0)),('pump',(2,2,2))]:
+        hits=[x for x in data if x['label']==lab]
+        stage1=[x for x in hits if int(x['initial'])]
+        stage2=[x for x in stage1 if float(x['shuffle_tail'])<=.01]
+        stage3=[x for x in stage2 if not x['best_score'] or float(x['score'])>float(x['best_score'])]
+        assert (len(stage1),len(stage2),len(stage3))==expected
+        assert [x for x in hits if int(x['survives'])]==stage3
+d=rows('sercacheck/hela')
+assert len(d)==12 and all(float(r['TUNAR'])==float(r['targetX'])==float(r['targetY'])==0 for r in d)
+d=[x for x in rows('sercacheck/donors') if x['start']=='iPSC' and x['end']=='Neuron']
+assert {x['gene']:int(x['up']) for x in d}=={'LINC03112':12,'TUNAR':0,'ATP2A2':2}
+assert all(int(x['down'])+int(x['up'])==12 for x in d)
+assert len(rows('sercacheck/fractions'))==24
+print('HeLa protein and RNA checks passed')
+import subprocess
+for subdir in ('tunar','brainserca'):
+    subprocess.run([sys.executable,'check.py'],cwd=root/'research'/subdir,check=True)
+subprocess.run([sys.executable,'verify.py'],cwd=root/'research/ringpair',check=True)
+extra=rows('sercacheck/expanded')
+assert sums(extra,'candidates','above_target','above_and_pass')==(175184,1,0)
+assert [int(r['cuts']) for r in rows('sercacheck/tolerance')]==[6,6,3,1,0]
+print('Additional brain spectrum comparison passed')
+target=[r for r in rows('brainserca/candidates') if r['group']=='LINC03112']
+assert len({(r['run'],r['scan']) for r in target})==1604
+pump=rows('brainserca/calibration')
+assert [sum(r[k]=='True' for r in pump) for k in ('passes','alternate')]==[8,9]
+print('Human brain results verified')

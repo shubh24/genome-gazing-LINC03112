@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 950 460" width="950" height="460" role="img" aria-labelledby="title desc">
+<title id="title">RNA in neural cultures from twelve donors</title>
+<desc id="desc">LINC03112 RNA increased from stem cells to neurons in all twelve donors. TUNAR decreased in all twelve. ATP2A2 decreased in ten.</desc>
+<rect width="950" height="460" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="24" y="37" text-anchor="start" font-size="26" fill="#193341" font-weight="700">RNA levels during neural development</text>
+<text x="24" y="67" text-anchor="start" font-size="17" fill="#435d6a" font-weight="400">Median of 12 donors at each stage. Each chart has its own scale.</text>
+<text x="163" y="112" text-anchor="middle" font-size="21" fill="#006966" font-weight="700">LINC03112</text>
+<path d="M39 318 L291 318" fill="none" stroke="#d5dfe6" stroke-width="1"/>
+<text x="33" y="323" text-anchor="end" font-size="13" fill="#435d6a" font-weight="400">0</text>
+<path d="M39 229 L291 229" fill="none" stroke="#d5dfe6" stroke-width="1"/>
+<text x="33" y="234" text-anchor="end" font-size="13" fill="#435d6a" font-weight="400">5</text>
+<path d="M39 140 L291 140" fill="none" stroke="#d5dfe6" stroke-width="1"/>
+<text x="33" y="145" text-anchor="end" font-size="13" fill="#435d6a" font-weight="400">10</text>
+<text x="72" y="345" text-anchor="middle" font-size="14" fill="#435d6a" font-weight="400">Stem cells</text>
+<path d="M72 274.78 L168 241.67" fill="none" stroke="#006966" stroke-width="3"/>
+<text x="168" y="345" text-anchor="middle" font-size="14" fill="#435d6a" font-weight="400">Precursors</text>
+<path d="M168 241.67 L264 175.69" fill="none" stroke="#006966" stroke-width="3"/>
+<text x="264" y="345" text-anchor="middle" font-size="14" fill="#435d6a" font-weight="400">Neurons</text>
+<circle cx="72" cy="274.78" r="6" fill="#006966" stroke="white" stroke-width="1.5"/>
+<text x="72" y="260.78" text-anchor="middle" font-size="16" fill="#006966" font-weight="700">2.43</text>
+<circle cx="168" cy="241.67" r="6" fill="#006966" stroke="white" stroke-width="1.5"/>
+<text x="168" y="227.67" text-anchor="middle" font-size="16" fill="#006966" font-weight="700">4.29</text>
+<circle cx="264" cy="175.69" r="6" fill="#006966" stroke="white" stroke-width="1.5"/>
+<text x="264" y="161.69" text-anchor="middle" font-size="16" fill="#006966" font-weight="700">7.99</text>
+<text x="163" y="384" text-anchor="middle" font-size="16" fill="#006966" font-weight="700">RNA rose in 12 of 12 donors</text>
+<text x="473" y="112" text-anchor="middle" font-size="21" fill="#8f441d" font-weight="700">TUNAR</text>
+<path d="M349 318 L601 318" fill="none" stroke="#d5dfe6" stroke-width="1"/>
+<text x="343" y="323" text-anchor="end" font-size="13" fill="#435d6a" font-weight="400">0</text>
+<path d="M349 229 L601 229" fill="none" stroke="#d5dfe6" stroke-width="1"/>
+<text x="343" y="234" text-anchor="end" font-size="13" fill="#435d6a" font-weight="400">25</text>
+<path d="M349 140 L601 140" fill="none" stroke="#d5dfe6" stroke-width="1"/>
+<text x="343" y="145" text-anchor="end" font-size="13" fill="#435d6a" font-weight="400">50</text>
+<text x="382" y="345" text-anchor="middle" font-size="14" fill="#435d6a" font-weight="400">Stem cells</text>
+<path d="M382 175.71 L478 264.49" fill="none" stroke="#8f441d" stroke-width="3"/>
+<text x="478" y="345" text-anchor="middle" font-size="14" fill="#435d6a" font-weight="400">Precursors</text>
+<path d="M478 264.49 L574 254.22" fill="none" stroke="#8f441d" stroke-width="3"/>
+<text x="574" y="345" text-anchor="middle" font-size="14" fill="#435d6a" font-weight="400">Neurons</text>
+<circle cx="382" cy="175.71" r="6" fill="#8f441d" stroke="white" stroke-width="1.5"/>
+<text x="382" y="161.71" text-anchor="middle" font-size="16" fill="#8f441d" font-weight="700">39.97</text>
+<circle cx="478" cy="264.49" r="6" fill="#8f441d" stroke="white" stroke-width="1.5"/>
+<text x="478" y="250.49" text-anchor="middle" font-size="16" fill="#8f441d" font-weight="700">15.03</text>
+<circle cx="574" cy="254.22" r="6" fill="#8f441d" stroke="white" stroke-width="1.5"/>
+<text x="574" y="240.22" text-anchor="middle" font-size="16" fill="#8f441d" font-weight="700">17.91</text>
+<text x="473" y="384" text-anchor="middle" font-size="16" fill="#8f441d" font-weight="700">RNA fell in 12 of 12 donors</text>
+<text x="783" y="112" text-anchor="middle" font-size="21" fill="#3c528d" font-weight="700">ATP2A2</text>
+<path d="M659 318 L911 318" fill="none" stroke="#d5dfe6" stroke-width="1"/>
+<text x="653" y="323" text-anchor="end" font-size="13" fill="#435d6a" font-weight="400">0</text>
+<path d="M659 229 L911 229" fill="none" stroke="#d5dfe6" stroke-width="1"/>
+<text x="653" y="234" text-anchor="end" font-size="13" fill="#435d6a" font-weight="400">100</text>
+<path d="M659 140 L911 140" fill="none" stroke="#d5dfe6" stroke-width="1"/>
+<text x="653" y="145" text-anchor="end" font-size="13" fill="#435d6a" font-weight="400">200</text>
+<text x="692" y="345" text-anchor="middle" font-size="14" fill="#435d6a" font-weight="400">Stem cells</text>
+<path d="M692 175.31 L788 210.89" fill="none" stroke="#3c528d" stroke-width="3"/>
+<text x="788" y="345" text-anchor="middle" font-size="14" fill="#435d6a" font-weight="400">Precursors</text>
+<path d="M788 210.89 L884 200.54" fill="none" stroke="#3c528d" stroke-width="3"/>
+<text x="884" y="345" text-anchor="middle" font-size="14" fill="#435d6a" font-weight="400">Neurons</text>
+<circle cx="692" cy="175.31" r="6" fill="#3c528d" stroke="white" stroke-width="1.5"/>
+<text x="692" y="161.31" text-anchor="middle" font-size="16" fill="#3c528d" font-weight="700">160.32</text>
+<circle cx="788" cy="210.89" r="6" fill="#3c528d" stroke="white" stroke-width="1.5"/>
+<text x="788" y="196.89" text-anchor="middle" font-size="16" fill="#3c528d" font-weight="700">120.35</text>
+<circle cx="884" cy="200.54" r="6" fill="#3c528d" stroke="white" stroke-width="1.5"/>
+<text x="884" y="186.54" text-anchor="middle" font-size="16" fill="#3c528d" font-weight="700">131.97</text>
+<text x="783" y="384" text-anchor="middle" font-size="16" fill="#3c528d" font-weight="700">RNA fell in 10 of 12 donors</text>
+<path d="M25 407 L925 407" fill="none" stroke="#d5dfe6" stroke-width="1"/>
+<text x="25" y="436" text-anchor="start" font-size="15" fill="#435d6a" font-weight="400">GSE67528   /   Whole-gene RNA in transcripts per million. Changes compare stem cells with neurons.</text>
+</g></svg>

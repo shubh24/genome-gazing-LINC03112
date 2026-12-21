@@ -1,0 +1,7 @@
+run,state,reference,one_less_C,other,conflict
+SRR27408082,loss,6,92,4,0
+SRR27408081,loss,13,52,6,0
+SRR27408080,loss,7,59,1,0
+SRR27408070,control,370,0,4,0
+SRR27408069,control,405,0,6,0
+SRR27408068,control,324,1,4,0
