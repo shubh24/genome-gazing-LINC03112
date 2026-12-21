@@ -155,3 +155,7 @@ The [reproduction guide](../research/sarcolipin/REPRODUCE.md) covers the fixed d
 ## RNA starts and paired comparisons
 
 The [methods and commands](../research/synthesis/METHODS.md) cover the FANTOM5 tracks, 186 earlier coverage files, the sequence scan and the two archive checks. Run `(cd research/synthesis && python3 check.py)` for an offline check.
+
+## Research guide
+
+Run `python3 scripts/guide.py --check` from the root to validate the [JSON registers](../evidence/README.md), regenerate pages in memory and compare them to disk. The main offline check includes this step. Use `--write` only to refresh generated files after editing the registers or the RNA chart inputs.

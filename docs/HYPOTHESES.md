@@ -1,5 +1,9 @@
 # Hypotheses and tests
 
+[All hypotheses by ID](../hypotheses/README.md) · [Research map](../MAP.md) · [Current priorities](../ROADMAP.md)
+
+This detailed record preserves the original twelve questions and their later updates. The index separates additional questions and links each to its evidence.
+
 The first question concerns RNA structure. The second concerns how ribosomes read that RNA. The third concerns what the product does. Several mechanisms can occur together. The order below gives priority to tests that can distinguish them.
 
 ## 1. Neurons select an RNA version that contains A and B

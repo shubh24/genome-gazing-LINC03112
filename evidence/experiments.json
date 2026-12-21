@@ -1,0 +1,1112 @@
+[
+  {
+    "id": "E001",
+    "topic": "Evolution",
+    "kind": "comparison",
+    "question": "Which way of reading the DNA does evolution preserve?",
+    "method": "Compare intact alignments with the two shifted ways of grouping the same DNA into threes.",
+    "result": "30 of 38 other genomes predicted an exact match to A. Of 460 observed differences in the interior, 450 preserved the amino acid in A, versus 16 and 48 in the shifted readings.",
+    "limit": "The genomes share ancestors. We tested a known candidate and did not reproduce the entire original species survey.",
+    "datasets": [
+      "ref",
+      "original"
+    ],
+    "reports": [
+      "LINC03112.md",
+      "research/history/early.md"
+    ],
+    "artifacts": [
+      "comparisons.csv",
+      "results.txt"
+    ]
+  },
+  {
+    "id": "E002",
+    "topic": "Evolution",
+    "kind": "comparison",
+    "question": "Is the 73-amino-acid B prediction conserved?",
+    "method": "Compare start and stop positions in the overlap with A.",
+    "result": "Dogs, walruses and Arctic ground squirrels also have the upstream start. Several mammals keep A but lose the human B stop.",
+    "limit": "An aligned start in DNA does not show that a ribosome uses it. B could have a different length.",
+    "datasets": [
+      "ref"
+    ],
+    "reports": [
+      "research/evolution/report.md"
+    ],
+    "artifacts": [
+      "research/evolution/frames.csv"
+    ]
+  },
+  {
+    "id": "E003",
+    "topic": "Evolution",
+    "kind": "reanalysis",
+    "question": "Why preserve the end after position 35?",
+    "method": "Count DNA and amino acid changes at positions 36–42 in the same alignments as E001.",
+    "result": "The DNA differed in 32 of 38 comparisons. The predicted seven amino acids matched in 37.",
+    "limit": "A pause at 35 alone leaves this pattern unexplained. Later stages of reading could also matter.",
+    "datasets": [
+      "ref"
+    ],
+    "reports": [
+      "research/product/report.md"
+    ],
+    "artifacts": [
+      "research/product/tails.csv",
+      "research/product/sites.csv"
+    ]
+  },
+  {
+    "id": "E004",
+    "topic": "Protein",
+    "kind": "model",
+    "question": "Does A have a possible membrane anchor?",
+    "method": "Find the strongest water-repelling stretch of 19 amino acids and compare 10,000 rearrangements for each prediction.",
+    "result": "Only 12 shuffles matched or exceeded A, versus 6,566 for B. The strongest stretch was at positions 11–29 in every A comparison.",
+    "limit": "This tests amino acid order. It cannot locate a peptide in a cell or identify a pump partner.",
+    "datasets": [
+      "ref"
+    ],
+    "reports": [
+      "research/location/README.md"
+    ],
+    "artifacts": [
+      "research/location/order.csv",
+      "research/location/windows.csv"
+    ]
+  },
+  {
+    "id": "E005",
+    "topic": "Reading",
+    "kind": "review",
+    "question": "Could the RNA or nearby DNA control DHRSX?",
+    "method": "Review how the original nervous system reads join later RNA sections and compare the two nearby genes.",
+    "result": "More than 99% of the relevant joins in two datasets led to the last LINC03112 section. This weighs against an explanation solely through the same DHRSX RNA.",
+    "limit": "These are the original authors’ counts. Separate local DNA effects and RNA that has no join remain possible.",
+    "datasets": [
+      "original",
+      "ref"
+    ],
+    "reports": [
+      "LINC03112.md",
+      "pause.md"
+    ],
+    "artifacts": []
+  },
+  {
+    "id": "E006",
+    "topic": "Reading",
+    "kind": "review",
+    "question": "Can we separate the 71 human studies by person or cell type?",
+    "method": "Check the published counts and the archive labels for six named studies.",
+    "result": "The pooled counts were 47 for A, 52 for B and 25 for the third grouping. We found 83 candidate runs in 206 archive records.",
+    "limit": "The totals do not identify individual contributions. They cover positions 2–34 and exclude 35. Six named studies cannot reconstruct the pool.",
+    "datasets": [
+      "original"
+    ],
+    "reports": [
+      "human71/report.md"
+    ],
+    "artifacts": [
+      "human71/index.py"
+    ]
+  },
+  {
+    "id": "E007",
+    "topic": "Reading",
+    "kind": "screen",
+    "question": "Does the rat signal recur in other samples or species?",
+    "method": "Search partial files from rat, human and macaque studies, then check one complete rat file.",
+    "result": "The complete rat run gave 124 candidate matches and 91 distinct sequences. The sampled human and macaque files had only one candidate each.",
+    "limit": "The complete rat file includes the initial sample of that file. Anthropic had already reported a rat cluster.",
+    "datasets": [
+      "rat",
+      "primate"
+    ],
+    "reports": [
+      "research/history/early.md",
+      "pause.md"
+    ],
+    "artifacts": [
+      "rawcheck/matches.csv",
+      "fullrat/matches.csv"
+    ]
+  },
+  {
+    "id": "E008",
+    "topic": "Reading",
+    "kind": "reanalysis",
+    "question": "Is the ribosome peak fixed at position 35?",
+    "method": "Estimate the reading position from known genes and vary the distance from the read end.",
+    "result": "Only one of seven trial distances placed the largest distinct-read count at 35 in the complete rat run. Other estimates moved the peak.",
+    "limit": "A nearby pause remains possible. The original culture and adult tissue preparations differ.",
+    "datasets": [
+      "rat"
+    ],
+    "reports": [
+      "research/pause/report.md"
+    ],
+    "artifacts": [
+      "research/pause/peaks.csv",
+      "fullrat/sensitivity.csv",
+      "research/pause/tail.csv"
+    ]
+  },
+  {
+    "id": "E009",
+    "topic": "Reading",
+    "kind": "comparison",
+    "question": "Do neural precursors have unusually many ribosomes per RNA?",
+    "method": "Compare six human ribosome samples with six RNA samples at three stages. Repeat after counting identical sequences once.",
+    "result": "The RNA screen covered 2,076,865,812 reads. Both neural stages exceeded stem cells. The precursor advantage per RNA did not repeat consistently.",
+    "limit": "Each stage has two samples. The stem cell RNA counts were small. A ribosome trace cannot identify a finished product.",
+    "datasets": [
+      "hesc"
+    ],
+    "reports": [
+      "rna-pairs/report.md",
+      "development/report.md"
+    ],
+    "artifacts": [
+      "rna-pairs/pairs.csv",
+      "stage-comparison.csv"
+    ]
+  },
+  {
+    "id": "E010",
+    "topic": "Reading",
+    "kind": "reanalysis",
+    "question": "Can human samples distinguish reading A from B?",
+    "method": "Check how well read positions agree with the known three-letter spacing in control genes.",
+    "result": "Only 5 of 135 distinct target sequences passed the primary check. All five came from one precursor sample. Three matched A, one B and one the third grouping.",
+    "limit": "Changing the control threshold changed the counts. There is no reliable comparison across stages.",
+    "datasets": [
+      "hesc"
+    ],
+    "reports": [
+      "research/frames/report.md"
+    ],
+    "artifacts": [
+      "research/frames/summary.csv",
+      "research/frames/fallback.csv"
+    ]
+  },
+  {
+    "id": "E011",
+    "topic": "RNA",
+    "kind": "comparison",
+    "question": "How much RNA includes both recipes in the human atlas?",
+    "method": "Compare reads assigned to the two RNA models from three stocks of one donor.",
+    "result": "The share rose from 9/277 (3.25%) to 28/259 (10.81%) to 403/508 (79.33%). The combined normalized abundance rose about 23% between days 0 and 30.",
+    "limit": "These are model assignments in one donor. They cannot give the share of cells making a peptide or distinguish A from B.",
+    "datasets": [
+      "atlas"
+    ],
+    "reports": [
+      "research/longreads/report.md"
+    ],
+    "artifacts": [
+      "research/longreads/groups.csv",
+      "research/longreads/samples.csv",
+      "research/longreads/models.csv"
+    ]
+  },
+  {
+    "id": "E012",
+    "topic": "RNA",
+    "kind": "comparison",
+    "question": "Do other long reads contain the same RNA structure?",
+    "method": "Inspect combined human forebrain organoid models and check the sequence at both possible chromosomes.",
+    "result": "Two models contained all of A. Only one included the usual B start. Both used the same join.",
+    "limit": "The samples have no matched stem cell baseline. An incomplete read can omit the real start.",
+    "datasets": [
+      "orglong",
+      "ref"
+    ],
+    "reports": [
+      "research/replication/report.md"
+    ],
+    "artifacts": [
+      "research/replication/organoid.csv"
+    ]
+  },
+  {
+    "id": "E013",
+    "topic": "RNA",
+    "kind": "screen",
+    "question": "Can independent full-length studies repeat the percentage change?",
+    "method": "Check human cortex models, matched ENCODE alignments and a separate Nanopore annotation.",
+    "result": "The ENCODE comparison had two informative stem cell reads and none in neurons. The other annotations did not retain the target region.",
+    "limit": "There is no usable neuron denominator. Some files share one donor. Missing annotation cannot establish RNA absence.",
+    "datasets": [
+      "pgp",
+      "dev"
+    ],
+    "reports": [
+      "research/replication/report.md"
+    ],
+    "artifacts": [
+      "research/replication/bam_manifest.csv",
+      "research/replication/ont_manifest.csv"
+    ]
+  },
+  {
+    "id": "E014",
+    "topic": "RNA",
+    "kind": "comparison",
+    "question": "Does RNA over the 129 letters increase in other donors?",
+    "method": "Pair cells by donor and compare the target with a region shared by both versions.",
+    "result": "Both regions increased in 12 of 12 donors. Median increases were 3.34 times for the target and 2.52 for the shared region. The median within-donor ratio change was 1.11 times.",
+    "limit": "Short pieces cannot determine which complete version each cell uses. The two group medians cannot substitute for paired ratios.",
+    "datasets": [
+      "dozen"
+    ],
+    "reports": [
+      "research/neural/report.md",
+      "research/replication_summary.md"
+    ],
+    "artifacts": [
+      "research/neural/coverage_comparison.csv"
+    ]
+  },
+  {
+    "id": "E015",
+    "topic": "RNA",
+    "kind": "reanalysis",
+    "question": "Does the share of a nearby RNA join also increase?",
+    "method": "Apply corrected donor labels, minimum counts, clone matching and two definitions of total joins.",
+    "result": "The share rose in 2 of 9 stem-to-neuron comparisons. It rose from precursors to neurons in 8 of 12 and 15 of 18 groups.",
+    "limit": "The first two comparisons overlap. Shorter versions can use this join. The two studies start at different stages.",
+    "datasets": [
+      "dozen",
+      "eighteen"
+    ],
+    "reports": [
+      "research/neural/report.md",
+      "research/othercells/donor_check.md",
+      "research/public_methods/README.md"
+    ],
+    "artifacts": [
+      "research/public_methods/donor_summary.csv"
+    ]
+  },
+  {
+    "id": "E016",
+    "topic": "RNA",
+    "kind": "comparison",
+    "question": "Does the signal peak before neurons mature?",
+    "method": "Compare all three measured stages in brain organoids. Check how exclusions affect the result.",
+    "result": "All five complete groups peaked on day 11. All 12 paired groups had less signal on day 31 than day 11. The shared region also fell.",
+    "limit": "These donors come from four families. Day 0 was already a neural stage. The timing does not establish a need for the sequence.",
+    "datasets": [
+      "org"
+    ],
+    "reports": [
+      "research/need/README.md"
+    ],
+    "artifacts": [
+      "research/need/organoids.csv",
+      "research/need/sensitivity.csv"
+    ]
+  },
+  {
+    "id": "E017",
+    "topic": "RNA",
+    "kind": "comparison",
+    "question": "Do other developing cells behave like neurons?",
+    "method": "Compare neural cultures with liver-like cells, fat, blood, muscle, heart and retinal studies.",
+    "result": "In all 34 donor groups, signal over the sequence fell in both liver-like and fat cells. A neural culture series increased. Two heart studies differed.",
+    "limit": "The data argue against a universal rise. They cannot prove that only neural cells show one. Some studies have very few joins.",
+    "datasets": [
+      "h1",
+      "met",
+      "other"
+    ],
+    "reports": [
+      "research/othercells/report.md"
+    ],
+    "artifacts": [
+      "research/neural/metabolic.csv",
+      "research/othercells/comparison.csv"
+    ]
+  },
+  {
+    "id": "E018",
+    "topic": "RNA",
+    "kind": "comparison",
+    "question": "Do brain and skin use different joins in adults?",
+    "method": "Compare paired cortex and skin samples. Repeat with a stricter RNA quality filter.",
+    "result": "In 119 of 123 pairs the marker share was higher in cortex than covered skin. Median shares were 93.8% and 37.5%. The lower-leg comparison agreed in 140 of 143 pairs.",
+    "limit": "Both tissues used the join. Neither the complete RNA nor its development can be inferred from one join.",
+    "datasets": [
+      "tissue"
+    ],
+    "reports": [
+      "research/tissue/junction_report.md"
+    ],
+    "artifacts": [
+      "research/tissue/junction_comparison.csv"
+    ]
+  },
+  {
+    "id": "E019",
+    "topic": "RNA",
+    "kind": "comparison",
+    "question": "Which neural cultures contain the sequence?",
+    "method": "Compare cortical neurons, dopamine-producing neurons, astrocytes and forebrain precursor cultures. Inspect labelled new RNA.",
+    "result": "One comparison found signal in 8/8 cortical runs, 6/8 dopamine neuron runs and 0/8 astrocyte runs. Some newly made precursor RNA also contained signal.",
+    "limit": "The eight runs per cell type share one registered sample. Astrocytes also had low total RNA. A short labelling period cannot compare developmental stages.",
+    "datasets": [
+      "types"
+    ],
+    "reports": [
+      "research/celltypes/README.md"
+    ],
+    "artifacts": [
+      "research/celltypes/summary.csv"
+    ]
+  },
+  {
+    "id": "E020",
+    "topic": "RNA",
+    "kind": "reanalysis",
+    "question": "Does the signal persist in mature neurons and older adults?",
+    "method": "Compare day 14 and day 50 cell fractions and compare age groups in three adult brain regions.",
+    "result": "Day 50 cells still had RNA. Fractions with different numbers of ribosomes changed in different directions. Older groups had lower median marker rates in three regions.",
+    "limit": "Some fractions have one run. The age groups contain different people. These are separate comparisons, not individual ageing records.",
+    "datasets": [
+      "hesc",
+      "tissue"
+    ],
+    "reports": [
+      "research/context/README.md"
+    ],
+    "artifacts": [
+      "research/context/age.csv",
+      "research/context/fractions.csv"
+    ]
+  },
+  {
+    "id": "E021",
+    "topic": "RNA",
+    "kind": "comparison",
+    "question": "Does the mouse RNA connect to the expected later sections?",
+    "method": "Search 373,306,028 short read pairs from six libraries and repeat with longer exact matches.",
+    "result": "Recipe matches were 0 and 1 in stem cells, 8 and 19 in precursors and 1 and 7 in neurons. Both expected connections appeared.",
+    "limit": "These are small raw counts in two samples per stage. They cannot give a percentage of full molecules.",
+    "datasets": [
+      "mouse"
+    ],
+    "reports": [
+      "research/mouse/report.md"
+    ],
+    "artifacts": [
+      "research/mouse/mouse_summary.csv",
+      "research/mouse/mouse_joins.csv",
+      "development/mouse129.csv"
+    ]
+  },
+  {
+    "id": "E022",
+    "topic": "RNA",
+    "kind": "comparison",
+    "question": "Can mouse long reads establish a comparable switch?",
+    "method": "Check 12,388,039 reads from five pools for both joins and all 129 positions. Check agreement and alternative starts.",
+    "result": "Six reads spanned both joins and the full region. Their majority sequence agreed at each letter. No single read matched all letters exactly.",
+    "limit": "The reference helped select reads. Two possible alternative joins do not establish a second version that omits the recipe.",
+    "datasets": [
+      "longmouse"
+    ],
+    "reports": [
+      "research/othercells/mouse_long.md",
+      "research/othercells/mouse_consensus.md"
+    ],
+    "artifacts": [
+      "research/othercells/longsummary.csv",
+      "research/othercells/consensus.csv"
+    ]
+  },
+  {
+    "id": "E023",
+    "topic": "Regulation",
+    "kind": "reanalysis",
+    "question": "Is more RNA present inside the nucleus?",
+    "method": "Compare whole-gene and local RNA inside and outside the nucleus at four stages.",
+    "result": "Whole-gene RNA rose 6.52 times inside and 4.71 times outside from stem cells to precursors. Neither precursor nuclear sample covered the 129 letters.",
+    "limit": "Nuclear RNA includes older copies. Small libraries cannot show why coverage was zero. Production of the specific version is unresolved.",
+    "datasets": [
+      "hesc"
+    ],
+    "reports": [
+      "research/production/README.md"
+    ],
+    "artifacts": [
+      "research/production/summary.csv",
+      "research/production/region.csv"
+    ]
+  },
+  {
+    "id": "E024",
+    "topic": "Regulation",
+    "kind": "comparison",
+    "question": "Does NGN2 attach at either RNA start?",
+    "method": "Check four binding measurements at 24 and 48 hours. Compare how accessible both starts are in a separate study.",
+    "result": "No NGN2 peak lay within 5,000 bases of either start. Both were already accessible. Relative accessibility shifted towards the start with A in three controls.",
+    "limit": "The studies use different cells. A distant or indirect effect or another time point remains possible.",
+    "datasets": [
+      "binding",
+      "atlas"
+    ],
+    "reports": [
+      "research/switch/README.md"
+    ],
+    "artifacts": [
+      "research/switch/binding.csv",
+      "research/switch/access.csv"
+    ]
+  },
+  {
+    "id": "E025",
+    "topic": "Regulation",
+    "kind": "screen",
+    "question": "Which other proteins occur near the starts?",
+    "method": "Compare published DNA binding peaks with both start regions.",
+    "result": "SMC3, MXI1, RAD21 and EZH2 signals were 62, 204, 269 and 334 bases from the start with the recipe.",
+    "limit": "None covered the exact start. Nearby binding alone cannot identify the controller.",
+    "datasets": [
+      "peaks"
+    ],
+    "reports": [
+      "research/regulators/README.md"
+    ],
+    "artifacts": [
+      "research/regulators/peaks.csv"
+    ]
+  },
+  {
+    "id": "E026",
+    "topic": "Regulation",
+    "kind": "reanalysis",
+    "question": "Can reading either recipe affect RNA lifetime?",
+    "method": "Check the distance from each stop to the last join. Compare RNA removal markers and 1,568 other genes.",
+    "result": "Stops leave 182 and 195 bases before the join. Both fit a rule for possible removal. In 1,083 comparison genes the share assigned to decay models rose.",
+    "limit": "The target had too few reads in direct screens. A distance rule and a general trend cannot establish removal of this RNA.",
+    "datasets": [
+      "atlas",
+      "decay"
+    ],
+    "reports": [
+      "research/decay/README.md"
+    ],
+    "artifacts": [
+      "research/decay/position.csv",
+      "research/decay/screen.csv",
+      "research/decay/summary.csv"
+    ]
+  },
+  {
+    "id": "E027",
+    "topic": "Regulation",
+    "kind": "comparison",
+    "question": "Does RNF2 withdrawal release a block in stem cells?",
+    "method": "Follow seven time points after withdrawal of replacement RNF2 in cells with inactive RING1. Compare the shared region and developmental markers.",
+    "result": "The local signal rose 10.63 times by day 5. The shared region rose 1.8 times. Several developmental markers changed by day 1.",
+    "limit": "One library per time point and a low baseline limit the result. Cell state also changed. There was no matched time course with continued treatment.",
+    "datasets": [
+      "brake"
+    ],
+    "reports": [
+      "research/brake/README.md"
+    ],
+    "artifacts": [
+      "research/brake/runs.csv",
+      "research/ringpair/time.csv"
+    ]
+  },
+  {
+    "id": "E028",
+    "topic": "Regulation",
+    "kind": "reanalysis",
+    "question": "Is that signal confined to a few bases or repeated with other treatments?",
+    "method": "Check every base and nearby sections. Inspect separate suppression, BCOR, EZH2 and KDM2B comparisons.",
+    "result": "The signal covered the whole region and extended outside it. Separate RING1 and RNF2 suppression did not repeat the rise. KDM2B loss increased the shared section more.",
+    "limit": "The base check reuses E027. Other treatments differ in efficiency, cell state or timing.",
+    "datasets": [
+      "brake",
+      "suppression"
+    ],
+    "reports": [
+      "research/rnfcheck/README.md",
+      "research/brake/README.md"
+    ],
+    "artifacts": [
+      "research/rnfcheck/profiles.csv"
+    ]
+  },
+  {
+    "id": "E029",
+    "topic": "Regulation",
+    "kind": "reanalysis",
+    "question": "Do candidate regulators fall as LINC03112 rises?",
+    "method": "Compare changes within 12 donors and check an independent culture series and the original atlas.",
+    "result": "KDM2B fell and LINC03112 rose in 12 of 12 donors. RNF2 rose in eight. The atlas did not show one common pattern.",
+    "limit": "Changes in regulator RNA need not track protein activity. Several measurements reuse E014 samples.",
+    "datasets": [
+      "dozen",
+      "hesc",
+      "atlas"
+    ],
+    "reports": [
+      "research/neuralreg/README.md"
+    ],
+    "artifacts": [
+      "research/neuralreg/donors.csv",
+      "research/neuralreg/rank.csv",
+      "research/brake/atlas.csv"
+    ]
+  },
+  {
+    "id": "E030",
+    "topic": "Regulation",
+    "kind": "comparison",
+    "question": "Does RING1 loss alone increase the target in human neural precursors?",
+    "method": "Search 210,470,490 read pairs in six H9 libraries. Check the local mutation, cell markers and filtered binding tracks.",
+    "result": "The target rate fell 51% and the shared region fell 53%. Only 22 pairs matched the target. RNA supported a nearby deletion with a different position label.",
+    "limit": "Group composition differed. The shared X and Y sequence can lose reads during filtering. RNF2 remained active.",
+    "datasets": [
+      "h9"
+    ],
+    "reports": [
+      "research/ringpair/README.md",
+      "research/ringpair/METHODS.md"
+    ],
+    "artifacts": [
+      "research/ringpair/h9_summary.csv",
+      "research/ringpair/h9_binding.csv"
+    ]
+  },
+  {
+    "id": "E031",
+    "topic": "Regulation",
+    "kind": "comparison",
+    "question": "Do human cell lines repeat the effect of losing both proteins?",
+    "method": "Compare cells with single and combined losses, partial suppression and newly forming RNA in HEK293FT and HAP1 studies.",
+    "result": "An untreated HEK293FT comparison rose 3.48 times locally and 3.77 times in the shared region. Other conditions differed. Newly forming RNA did not show a large increase.",
+    "limit": "One library carried much of the signal. HAP1 comparisons lack matched controls across studies. These cells differ from neural precursors.",
+    "datasets": [
+      "hek",
+      "hap"
+    ],
+    "reports": [
+      "research/ringpair/README.md"
+    ],
+    "artifacts": [
+      "research/ringpair/hek_summary.csv",
+      "research/ringpair/nascent.csv",
+      "research/ringpair/signals.csv"
+    ]
+  },
+  {
+    "id": "E032",
+    "topic": "Regulation",
+    "kind": "comparison",
+    "question": "Does loss of RNF2 increase the mouse signal?",
+    "method": "Search all 18 mouse libraries for the sequence and nearby joins. Check the RNF2 change separately in hippocampus.",
+    "result": "Across both mouse tests we checked 423,465,715 read pairs. The primary rate fell 7.3% in hippocampus after RNF2 loss in selected cells.",
+    "limit": "Small groups and different exact-match lengths affect direction. This is not the human combined loss experiment.",
+    "datasets": [
+      "mousechange"
+    ],
+    "reports": [
+      "research/gse222464/README.md",
+      "research/gse222464/METHODS.md",
+      "research/mouse_rnf2/README.md"
+    ],
+    "artifacts": [
+      "research/mouse_rnf2/control.csv"
+    ]
+  },
+  {
+    "id": "E033",
+    "topic": "Regulation",
+    "kind": "comparison",
+    "question": "Does altering KDM2B increase the mouse signal?",
+    "method": "Use the KDM2B comparisons in the same 18 libraries as E032. Check loss of the DNA binding section and nearby sequence.",
+    "result": "The rate fell 8.9% in hippocampus and rose 3.1% in cortex and 13.8% in cultured precursors. A nearby section also rose in culture.",
+    "limit": "The change is specific to part of the protein. Groups contain two or three samples. There was no large selective response across tissues.",
+    "datasets": [
+      "mousechange"
+    ],
+    "reports": [
+      "research/mouse_kdm2b/README.md"
+    ],
+    "artifacts": [
+      "research/mouse_kdm2b/controls.csv",
+      "research/gse222464/summary.csv"
+    ]
+  },
+  {
+    "id": "E034",
+    "topic": "Genetics",
+    "kind": "screen",
+    "question": "Which human sequence changes could separate A from B?",
+    "method": "Translate five natural variants in both groupings of the same DNA.",
+    "result": "Two predict A lengths of 29 and 25 amino acids. Another changes the usual A start. One removes its stop. A fifth stops B while preserving the amino acids of A.",
+    "limit": "The two early stops also alter B. A new start can sometimes work. We have no direct measurement from carriers.",
+    "datasets": [
+      "variants"
+    ],
+    "reports": [
+      "research/natural/README.md"
+    ],
+    "artifacts": [
+      "research/natural/variants.csv"
+    ]
+  },
+  {
+    "id": "E035",
+    "topic": "Genetics",
+    "kind": "screen",
+    "question": "Do small variants interrupt both copies in one person?",
+    "method": "Compare population counts with panels that assign variants to individual chromosome copies.",
+    "result": "The five changes had no reported homozygotes. We found no confirmed pair of different changes on opposite copies.",
+    "limit": "Public totals do not identify co-occurrence. Two panels lacked records at the target.",
+    "datasets": [
+      "variants",
+      "frequency"
+    ],
+    "reports": [
+      "research/bothcopies/README.md"
+    ],
+    "artifacts": [
+      "research/bothcopies/frequency.csv",
+      "research/bothcopies/genotypes.csv"
+    ]
+  },
+  {
+    "id": "E036",
+    "topic": "Genetics",
+    "kind": "screen",
+    "question": "Do larger deletions remove both copies?",
+    "method": "Inspect overlapping structural variant calls, coverage limits and the recruitment label non_neuro.",
+    "result": "One sample had a predicted two-copy deletion for each of two intervals of 7,000 and 126,141 bases. The smaller interval spans the longer version’s first section.",
+    "limit": "The calls may be the same sample. Neither is independently verified. Recruitment labels do not describe development.",
+    "datasets": [
+      "loss"
+    ],
+    "reports": [
+      "research/copyloss/README.md"
+    ],
+    "artifacts": [
+      "research/copyloss/overlap.csv",
+      "research/copyloss/groups.csv"
+    ]
+  },
+  {
+    "id": "E037",
+    "topic": "Genetics",
+    "kind": "screen",
+    "question": "Can we link interrupted copies to a biological outcome?",
+    "method": "Search public clinical intervals, association records and the literature. Check whether large losses isolate this gene.",
+    "result": "No linked outcome emerged for the five changes. Seven clinical records with zero-copy labels involve larger intervals. The FinnGen control search failed.",
+    "limit": "Nearby genes could cause any observed effects. A missing public record cannot show that someone is healthy.",
+    "datasets": [
+      "clinical",
+      "variants",
+      "loss"
+    ],
+    "reports": [
+      "research/healthlinks/README.md",
+      "research/disruption/README.md"
+    ],
+    "artifacts": [
+      "research/copyloss/clinical.csv",
+      "research/healthlinks/results.csv"
+    ]
+  },
+  {
+    "id": "E038",
+    "topic": "Genetics",
+    "kind": "reanalysis",
+    "question": "Do saved human RNA fragments contain any of the five variants?",
+    "method": "Check saved matches and test whether artificial substitutions survive the original selection.",
+    "result": "None of 240 saved fragments showed the alternate letters. The earlier selection favoured the reference. A revised search passed synthetic checks.",
+    "limit": "The saved set cannot establish absence. A complete unbiased scan remains open.",
+    "datasets": [
+      "hesc",
+      "variants"
+    ],
+    "reports": [
+      "research/rnaalleles/README.md"
+    ],
+    "artifacts": [
+      "research/rnaalleles/counts.csv"
+    ]
+  },
+  {
+    "id": "E039",
+    "topic": "Genetics",
+    "kind": "screen",
+    "question": "Did any animal lineage lose the sequence?",
+    "method": "Revisit incomplete alignments, compare newer bird references and search the corresponding region near DHRSX.",
+    "result": "A possible early stop in zebra finch disappeared in a newer reference. Chicken also had an exact match for the predicted 42 amino acids.",
+    "limit": "Pigeon and flycatcher remain unresolved. A gap in an assembly does not establish loss.",
+    "datasets": [
+      "ref",
+      "bird"
+    ],
+    "reports": [
+      "research/animalcheck/README.md",
+      "research/disruption/README.md"
+    ],
+    "artifacts": [
+      "research/disruption/animals.csv",
+      "research/animalcheck/summary.csv"
+    ]
+  },
+  {
+    "id": "E040",
+    "topic": "Protein",
+    "kind": "screen",
+    "question": "Did a published human search identify A or B?",
+    "method": "Compare both predictions with 170,529 novel peptides and inspect the original search database.",
+    "result": "No reported novel peptide matched. Only one source prediction contained A with an extra beginning. None contained the full B sequence.",
+    "limit": "The search excluded some overlapping readings. Enzyme cuts and size filters make short products difficult to detect.",
+    "datasets": [
+      "cao"
+    ],
+    "reports": [
+      "research/peptide/report.md"
+    ],
+    "artifacts": [
+      "research/peptide/findings.txt"
+    ]
+  },
+  {
+    "id": "E041",
+    "topic": "Protein",
+    "kind": "screen",
+    "question": "Do other protein catalogs contain the complete sequence?",
+    "method": "Check the atlas database, GENCODE and Broad catalogs for complete predictions and short fragments.",
+    "result": "Neither complete product appeared in the tested catalogs. Some eight-letter fragments occurred in other entries.",
+    "limit": "Catalog entries may be predictions. An incomplete search library can miss a real product.",
+    "datasets": [
+      "catalog",
+      "atlas"
+    ],
+    "reports": [
+      "research/finished/README.md"
+    ],
+    "artifacts": [
+      "research/finished/summary.csv",
+      "research/longreads/sequence_matches.csv"
+    ]
+  },
+  {
+    "id": "E042",
+    "topic": "Protein",
+    "kind": "screen",
+    "question": "Can neuronal measurements identify either product?",
+    "method": "Inspect 12 mass spectrometry files covering 905,145 scans at all levels. Compare candidate fragments with known human proteins.",
+    "result": "Nine A and one B candidates passed the first checks. Known alternatives scored higher in all ten comparisons. Five control proteins gave initial matches.",
+    "limit": "The comparison does not measure sensitivity to a rare membrane peptide. Counts of scans do not count people.",
+    "datasets": [
+      "neurms",
+      "atlas"
+    ],
+    "reports": [
+      "research/spectra/report.md",
+      "research/spectra/methods.md"
+    ],
+    "artifacts": [
+      "research/spectra/competition.csv"
+    ]
+  },
+  {
+    "id": "E043",
+    "topic": "Protein",
+    "kind": "control",
+    "question": "Can the search detect a small protein known as pTUNAR?",
+    "method": "Separate computer predictions from measurements and compare simulated patterns with weak assignments and strong controls.",
+    "result": "Seven of seven simulated patterns passed. None of seven weak measured assignments passed. The search recovered 90 of 109 strong controls for other peptides.",
+    "limit": "The real samples lack independent confirmation of pTUNAR. A model library entry cannot serve as a measured positive control.",
+    "datasets": [
+      "tunar"
+    ],
+    "reports": [
+      "research/tunar/README.md"
+    ],
+    "artifacts": [
+      "research/tunar/model.csv",
+      "research/tunar/observed.csv"
+    ]
+  },
+  {
+    "id": "E044",
+    "topic": "Pump",
+    "kind": "screen",
+    "question": "Can we find A in material collected with SERCA2?",
+    "method": "Recheck three HeLa files with tagged mouse pump. Screen 44,485 starting masses and read the selected fragment patterns.",
+    "result": "Among 91 possible A matches two passed the first screen and none survived competition. Two pump sequences passed. No TUNAR candidate passed.",
+    "limit": "The repeat used the same three files. The cells may have lacked the small proteins.",
+    "datasets": [
+      "hela"
+    ],
+    "reports": [
+      "research/sercacheck/README.md"
+    ],
+    "artifacts": [
+      "research/sercacheck/scores.csv",
+      "research/sercacheck/strict.csv"
+    ]
+  },
+  {
+    "id": "E045",
+    "topic": "Pump",
+    "kind": "comparison",
+    "question": "Are the proposed partners available in the same cell types?",
+    "method": "Check RNA in separate HeLa cultures and compare LINC03112, TUNAR and ATP2A2 during neural development.",
+    "result": "All 12 HeLa libraries lacked measurable TUNAR and local target RNA. In 12 neural donors total LINC03112 rose and TUNAR fell from stem cells to neurons.",
+    "limit": "The HeLa cultures differ from E044. The donor comparison reuses E014. RNA alone cannot show that the proteins interact.",
+    "datasets": [
+      "helarna",
+      "dozen",
+      "hesc"
+    ],
+    "reports": [
+      "research/sercacheck/context.md"
+    ],
+    "artifacts": [
+      "research/sercacheck/donors.csv",
+      "research/sercacheck/hela.csv"
+    ]
+  },
+  {
+    "id": "E046",
+    "topic": "Pump",
+    "kind": "screen",
+    "question": "Can the human brain study identify A alongside the pump?",
+    "method": "Inspect the study reports and 60 files from one brain extract. Check known pump fragments and protein sizes.",
+    "result": "Of 945,117 spectra, seven lacked usable charge. None of 1,604 mass-compatible A candidates passed. Nine pump matches survived competition.",
+    "limit": "The study collected proteins with FE65 and an APP control. It did not collect directly with SERCA2. None of 1,005 mapped reference entries was as short as A.",
+    "datasets": [
+      "brain"
+    ],
+    "reports": [
+      "research/brainserca/README.md",
+      "research/brainserca/METHODS.md"
+    ],
+    "artifacts": [
+      "research/brainserca/summary.csv",
+      "research/brainserca/size.csv"
+    ]
+  },
+  {
+    "id": "E047",
+    "topic": "Protein",
+    "kind": "reanalysis",
+    "question": "Is the possible TUNAR signal in the brain control convincing?",
+    "method": "Check scan 3760 against shuffled sequences, 175,184 alternative fragment forms, other mass limits and an extended TUNAR fragment search.",
+    "result": "The candidate failed a stricter check that all nine pump matches passed. Fifteen of 499 shuffles matched or exceeded the maximum score across 383 compatible spectra.",
+    "limit": "This is one APP control in E046. It cannot confirm TUNAR or a pump association.",
+    "datasets": [
+      "brain"
+    ],
+    "reports": [
+      "research/sercacheck/brain.md",
+      "research/brainserca/README.md"
+    ],
+    "artifacts": [
+      "research/sercacheck/expanded.csv",
+      "research/brainserca/control_tolerance.csv"
+    ]
+  },
+  {
+    "id": "E048",
+    "topic": "Pump",
+    "kind": "model",
+    "question": "Does A fit a known regulator site in fixed pump structures?",
+    "method": "After two online attempts failed, compare 19-residue windows locally with known regulators, ten other segments and 1,000 shuffles per structure.",
+    "result": "In 7BT2, 6LLE and 7W7W respectively, 590, 171 and 522 shuffles equalled or exceeded A. The score depended on pump structure.",
+    "limit": "The score favours similarity to the template. It does not measure energy or attachment.",
+    "datasets": [
+      "pump",
+      "sln"
+    ],
+    "reports": [
+      "research/sercamodel/README.md",
+      "research/sercamodel/METHODS.md"
+    ],
+    "artifacts": [
+      "research/sercamodel/shuffles.csv"
+    ]
+  },
+  {
+    "id": "E049",
+    "topic": "Pump",
+    "kind": "model",
+    "question": "Does the LINC03112 segment stay near human SERCA2b?",
+    "method": "Run eight one-nanosecond simulations with membrane, water, A, pTUNAR and shuffled segments at two angles.",
+    "result": "A averaged 3.43 nearby positions versus 4.49 for its shuffle at 0°, and 4.88 versus 0.61 at 180°. Both pTUNAR means rounded to 3.45 across angles.",
+    "limit": "The angle reversed the comparison. The model contains only short segments and part of a pump. Proximity does not measure binding.",
+    "datasets": [
+      "pump",
+      "sln"
+    ],
+    "reports": [
+      "research/sercamodel/README.md",
+      "research/sercamodel/METHODS.md"
+    ],
+    "artifacts": [
+      "research/sercamodel/summary.csv"
+    ]
+  },
+  {
+    "id": "E050",
+    "topic": "Pump",
+    "kind": "reanalysis",
+    "question": "When did the contact difference first appear?",
+    "method": "Read the preparation stages and repeat all 808 frame counts at four distances from the same trajectories as E049.",
+    "result": "All boxes started at zero site contacts at 0.60 nm. After preparation, A and its shuffle had nine versus zero at 180° and one versus two at 0°.",
+    "limit": "The starting displacement differed between angles. Frames from one run are related. The repeat checks the calculations only.",
+    "datasets": [
+      "pump",
+      "sln"
+    ],
+    "reports": [
+      "research/sercamodel/README.md"
+    ],
+    "artifacts": [
+      "research/sercamodel/stages.csv",
+      "research/sercamodel/contacts.csv"
+    ]
+  },
+  {
+    "id": "E051",
+    "topic": "Pump",
+    "kind": "control",
+    "question": "Can the model recover a measured sarcolipin interaction?",
+    "method": "Run four angles for rabbit sarcolipin and a shuffled control. Require 50% contact recovery and a ten percentage point lead at three angles.",
+    "result": "Zero of four angles passed. The best score was 7.63%. We stopped before repeating the human LINC03112 simulation.",
+    "limit": "This tests local recovery with rabbit SERCA1a. It cannot rule out a biological effect of A on human SERCA2.",
+    "datasets": [
+      "sln"
+    ],
+    "reports": [
+      "research/sarcolipin/README.md",
+      "research/sarcolipin/PLAN.md",
+      "research/sarcolipin/REPRODUCE.md",
+      "research/sarcolipin/METHODS.md"
+    ],
+    "artifacts": [
+      "research/sarcolipin/pair_gate.csv"
+    ]
+  },
+  {
+    "id": "E052",
+    "topic": "Pump",
+    "kind": "reanalysis",
+    "question": "Can a close peptide make the wrong contacts?",
+    "method": "Compare the 28 specific pairs with general proximity, another measured structure, membrane occupancy and run quality.",
+    "result": "At 270° sarcolipin came near 15.90 of 18 positions but recovered only 2.14 of 28 pairs on average. The second structure shared 20 pairs.",
+    "limit": "The same simulations underlie E051. Nearby membrane particles could cause or follow the empty space.",
+    "datasets": [
+      "sln"
+    ],
+    "reports": [
+      "research/sarcolipin/README.md",
+      "research/sarcolipin/QUALITY.md",
+      "research/sarcolipin/PAIRS.md"
+    ],
+    "artifacts": [
+      "research/sarcolipin/proximity.csv",
+      "research/sarcolipin/lipids.csv",
+      "research/sarcolipin/structures.csv"
+    ]
+  },
+  {
+    "id": "E053",
+    "topic": "Pump",
+    "kind": "control",
+    "question": "Can the model keep contacts when given the measured starting arrangement?",
+    "method": "After E051 failed, start one additional run from the experimental structure and score the same reference pairs.",
+    "result": "The model kept 65.20% of pairs on average over the scored period. It can keep many supplied contacts in this example.",
+    "limit": "The extra run had no matched shuffle. Several settings changed. It is not a fifth angle and cannot reverse E051.",
+    "datasets": [
+      "sln"
+    ],
+    "reports": [
+      "research/sarcolipin/BOUND.md",
+      "research/sarcolipin/README.md"
+    ],
+    "artifacts": [
+      "research/sarcolipin/retention.csv"
+    ]
+  },
+  {
+    "id": "E054",
+    "topic": "Regulation",
+    "kind": "comparison",
+    "question": "Do the two RNA beginnings change together?",
+    "method": "Check 48 FANTOM5 samples and repeat the counts over five window widths.",
+    "result": "In the one well-covered cell line, the ratio of the start with A to the other start rose in all three repeats between days 6 and 12. It rose 2.27, 7.33 and 3.17 times.",
+    "limit": "The interval was chosen after inspection. Three other lines had too few tags. A tag identifies a beginning without connecting it to the complete RNA.",
+    "datasets": [
+      "cage",
+      "atlas"
+    ],
+    "reports": [
+      "research/synthesis/README.md",
+      "research/synthesis/METHODS.md"
+    ],
+    "artifacts": [
+      "research/synthesis/days.csv",
+      "research/synthesis/widths.csv"
+    ]
+  },
+  {
+    "id": "E055",
+    "topic": "RNA",
+    "kind": "reanalysis",
+    "question": "Does the increase stop at the edges of the recipe?",
+    "method": "Recheck 186 existing runs from three studies. Compare the recipe with the next 169 letters in the same RNA section.",
+    "result": "From precursors to neurons, median coverage over A rose about 2.20 times in each of two studies. Relative to the adjoining section it changed only 1.03 and 1.04 times.",
+    "limit": "This favours a change in a larger RNA section. These samples overlap E014–E016. The ratios cannot measure complete versions.",
+    "datasets": [
+      "dozen",
+      "eighteen",
+      "org"
+    ],
+    "reports": [
+      "research/synthesis/README.md"
+    ],
+    "artifacts": [
+      "research/synthesis/changes.csv",
+      "research/synthesis/samples.csv"
+    ]
+  },
+  {
+    "id": "E056",
+    "topic": "Reading",
+    "kind": "reanalysis",
+    "question": "Which possible translation starts occur before A?",
+    "method": "Scan the first sections of three models and compare RNA start tags with another published model table.",
+    "result": "One model permits a 26-amino-acid chain before B and A. Another has B then A. The shortest has A first. Only four tags matched its exact start. The additional table had no exon overlapping A.",
+    "limit": "Incomplete beginnings can mimic short RNA. A possible start is not evidence of translation. The additional table cannot give a fraction for A.",
+    "datasets": [
+      "atlas",
+      "orglong",
+      "cage",
+      "startmodels"
+    ],
+    "reports": [
+      "research/synthesis/README.md"
+    ],
+    "artifacts": [
+      "research/synthesis/starts.csv",
+      "research/synthesis/atlas_totals.csv",
+      "research/synthesis/model.csv"
+    ]
+  }
+]

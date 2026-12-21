@@ -1,0 +1,242 @@
+[
+  {
+    "id": "H001",
+    "topic": "RNA",
+    "status": "partial",
+    "question": "Do neurons favour the RNA version with the 129 letters?",
+    "assessment": "One donor shows a large change in the share of RNA assigned to two versions. The size of the change in other people is unknown.",
+    "test": "Compare complete RNA molecules from the same donors at each stage. Verify the start and the downstream join.",
+    "weakens": "A high initial share or little change in well covered donors would weaken a general switch.",
+    "alternative": "More total RNA or missing beginnings can change short read counts."
+  },
+  {
+    "id": "H002",
+    "topic": "RNA",
+    "status": "mixed",
+    "question": "Is the rise specific to neural development?",
+    "assessment": "The pattern differs between cell types. Adult skin also uses the same RNA join.",
+    "test": "Compare cells from the same donors as they develop into neurons and several other cell types.",
+    "weakens": "A comparable rise in other cell types would rule out a strictly neural increase.",
+    "alternative": "Cell type, age and RNA quality can all change the observed mix."
+  },
+  {
+    "id": "H003",
+    "topic": "Protein",
+    "status": "open",
+    "question": "Does a finished peptide A perform a function?",
+    "assessment": "The amino acid sequence looks important. We do not have a verified measurement of a stable product or its action.",
+    "test": "Find a unique fragment of A and evidence that supplying A separately restores a lost function.",
+    "weakens": "If stopping A has no effect in the relevant cells despite a sensitive test, that specific function becomes less likely.",
+    "alternative": "The act of reading the RNA could matter even if the peptide disappears."
+  },
+  {
+    "id": "H004",
+    "topic": "Reading",
+    "status": "open",
+    "question": "Does reading the RNA itself change cell activity?",
+    "assessment": "The cell might respond while the chain is growing or when reading stops. We have no direct measurement of such an effect.",
+    "test": "Compare the lifetime of the same RNA when a ribosome can and cannot read it. Separate A and B.",
+    "weakens": "If a separate copy of A restores the entire effect, a requirement to read the original RNA becomes less likely.",
+    "alternative": "A released peptide or the shape of the RNA might explain an effect."
+  },
+  {
+    "id": "H005",
+    "topic": "Reading",
+    "status": "mixed",
+    "question": "Does the overlapping recipe B have a role?",
+    "assessment": "A second start exists in several mammals. The human stop does not persist in all of them. B could alter access to A or make a different product.",
+    "test": "Look for ribosomes starting at B and for changes in A when B alone is interrupted.",
+    "weakens": "No initiation at B in sensitive matched measurements would weaken both possibilities.",
+    "alternative": "A may account for much of the sequence shared with B."
+  },
+  {
+    "id": "H006",
+    "topic": "Regulation",
+    "status": "open",
+    "question": "Does the RNA or nearby DNA regulate DHRSX?",
+    "assessment": "The two genes are close. Most measured joins in the original nervous system evidence lead to LINC03112. A separate local effect is still possible.",
+    "test": "Compare DHRSX with changes that separately affect the local DNA, the RNA and the peptide.",
+    "weakens": "An unchanged DHRSX response in all three comparisons would weaken the proposed link in those cells.",
+    "alternative": "The genes may share a regulator."
+  },
+  {
+    "id": "H007",
+    "topic": "Regulation",
+    "status": "mixed",
+    "question": "Does increased production explain the extra RNA?",
+    "assessment": "The whole gene increases inside the nucleus. We cannot separate production from slower removal for the 129 letters.",
+    "test": "Measure new RNA from each start alongside RNA lifetime in matched cells.",
+    "weakens": "If production is unchanged while RNA lasts longer, production alone cannot explain the rise.",
+    "alternative": "RNA processing or slower removal may raise the measured amount."
+  },
+  {
+    "id": "H008",
+    "topic": "Reading",
+    "status": "supported",
+    "question": "Do the final seven amino acids matter to evolution?",
+    "assessment": "Evolution preserves the end of A despite many changes in DNA. A pause at position 35 alone does not explain this.",
+    "test": "Check additional unrelated lineages and compare changes that alter the end with changes that preserve it.",
+    "weakens": "Frequent loss of the end in otherwise intact sequences would weaken this pattern.",
+    "alternative": "The final part may act during termination or in the finished peptide."
+  },
+  {
+    "id": "H009",
+    "topic": "Genetics",
+    "status": "partial",
+    "question": "Can natural changes distinguish A from B?",
+    "assessment": "Some variants change the prediction for one reading while preserving the other. We lack verified effects in carriers.",
+    "test": "Compare the RNA, products and outcomes for people with confirmed changes specific to A or B.",
+    "weakens": "If both products or the RNA change together, the variant cannot isolate one reading.",
+    "alternative": "A change in the RNA itself can affect both predictions."
+  },
+  {
+    "id": "H010",
+    "topic": "Genetics",
+    "status": "open",
+    "question": "Can both copies of the longer RNA be lost?",
+    "assessment": "A smaller predicted deletion could remove the first section of one version. An overlapping larger deletion could remove both versions. Neither call is independently confirmed.",
+    "test": "Confirm both chromosomes, identify the interval and check RNA from the same sample.",
+    "weakens": "An intact copy or a sequencing error would invalidate a candidate loss.",
+    "alternative": "Shared X and Y sequence can make a deletion hard to interpret."
+  },
+  {
+    "id": "H011",
+    "topic": "Regulation",
+    "status": "mixed",
+    "question": "Do RING1, RNF2 or KDM2B keep the longer RNA low?",
+    "assessment": "One human stem cell time course showed a large local increase. Other cell and mouse studies gave different results.",
+    "test": "Compare loss of either regulator and both together in the same cells before development changes. Check whether restoring a regulator reverses the response.",
+    "weakens": "If the shared region changes just as much, the result weakens a selective effect.",
+    "alternative": "A change in cell state could affect many genes together."
+  },
+  {
+    "id": "H012",
+    "topic": "Pump",
+    "status": "open",
+    "question": "Does A change calcium transport through SERCA2?",
+    "assessment": "No analysis here measured a change in calcium transport caused by A.",
+    "test": "Measure transport with and without A while accounting for B, RNA levels and the amount of pump.",
+    "weakens": "Unchanged transport with confirmed A and a working control would weaken this mechanism under those conditions.",
+    "alternative": "A could interact with another protein or have no effect on calcium."
+  },
+  {
+    "id": "H013",
+    "topic": "Evolution",
+    "status": "supported",
+    "question": "Does evolution preserve the amino acid sequence of A?",
+    "assessment": "DNA spelling varies much more than the predicted 42 amino acids. The other ways to group the letters preserve fewer amino acids.",
+    "test": "Check the same genomic location in additional lineages and account for common ancestry.",
+    "weakens": "Frequent disruptions in high quality genomes would weaken the claim.",
+    "alternative": "Shared ancestry and overlapping sequence constraints can inflate apparent agreement."
+  },
+  {
+    "id": "H014",
+    "topic": "Reading",
+    "status": "open",
+    "question": "Do ribosomes prefer A over B in human cells?",
+    "assessment": "There are too few reliable observations to compare the two readings by cell type.",
+    "test": "Check starting positions and the three-letter spacing in independent samples with enough reads.",
+    "weakens": "Clear initiation and consistent spacing for B alone would weaken a preference for A.",
+    "alternative": "A and B could be read at different stages."
+  },
+  {
+    "id": "H015",
+    "topic": "Protein",
+    "status": "partial",
+    "question": "Could part of A anchor it in a membrane?",
+    "assessment": "The middle of A has a strong tendency to avoid water. This is a prediction about its sequence.",
+    "test": "Find direct evidence that the full product enters a membrane and identify which membrane.",
+    "weakens": "A verified soluble product without membrane association would weaken this model.",
+    "alternative": "Hydrophobic residues can also form other structures."
+  },
+  {
+    "id": "H016",
+    "topic": "RNA",
+    "status": "supported",
+    "question": "Does RNA over the 129 letters rise during neural development?",
+    "assessment": "The signal rose between stem cells and neurons in 12 matched donors. Some cultures peak earlier.",
+    "test": "Compare normalized signal over the sequence in more matched cultures at several stages.",
+    "weakens": "Consistently flat or falling signal across matched neural stages would limit the general claim.",
+    "alternative": "The whole gene can increase without a change in the share of each RNA version."
+  },
+  {
+    "id": "H017",
+    "topic": "Reading",
+    "status": "weakened",
+    "question": "Do ribosomes pause specifically at position 35?",
+    "assessment": "A peak appears near this position in some rat data. Its exact location changes with the calculation.",
+    "test": "Calibrate the ribosome location on known genes for each read length. Compare independent samples at aligned positions.",
+    "weakens": "A peak that moves with the analysis or disappears in complete samples weakens a fixed pause.",
+    "alternative": "Sample preparation can concentrate fragment ends."
+  },
+  {
+    "id": "H018",
+    "topic": "Pump",
+    "status": "open",
+    "question": "Does A attach to SERCA2?",
+    "assessment": "Neither the protein searches nor the models establish direct contact with this pump.",
+    "test": "Look for specific contact in samples known to contain both products. Compare other membrane proteins.",
+    "weakens": "A sensitive comparison with a working control and no enrichment would reduce support.",
+    "alternative": "Two proteins may occupy the same membrane without binding each other."
+  },
+  {
+    "id": "H019",
+    "topic": "Pump",
+    "status": "weakened",
+    "question": "Can the short model recover a known pump interaction?",
+    "assessment": "The four starting angles failed the stated rule. A different test kept many contacts when the measured arrangement was supplied.",
+    "test": "Before testing A again, require recovery of known contact pairs from different starting positions with shuffled controls.",
+    "weakens": "A high count of nearby positions with few correct pairs counts against this use of the method.",
+    "alternative": "A short simulation may retain its starting arrangement."
+  },
+  {
+    "id": "H020",
+    "topic": "Genetics",
+    "status": "open",
+    "question": "Does losing both copies affect human development?",
+    "assessment": "We found no verified link between a two-copy loss and an outcome for this sequence.",
+    "test": "Compare confirmed carriers with appropriate controls and account for nearby genes.",
+    "weakens": "Typical outcomes across many confirmed losses would weigh against a severe effect in every carrier.",
+    "alternative": "A larger deletion can affect other genes. One individual cannot establish a general effect."
+  },
+  {
+    "id": "H021",
+    "topic": "RNA",
+    "status": "open",
+    "question": "Do developing neural cells need this sequence?",
+    "assessment": "The timing is interesting. RNA abundance cannot demonstrate a requirement.",
+    "test": "Look for a developmental change after a specific loss and recovery when the relevant product returns.",
+    "weakens": "Normal development after confirmed specific loss would weaken a strict requirement in that system.",
+    "alternative": "The RNA could mark a stage without causing it."
+  },
+  {
+    "id": "H022",
+    "topic": "Regulation",
+    "status": "weakened",
+    "question": "Does NGN2 bind directly near an RNA start?",
+    "assessment": "Four samples showed no nearby peak at the measured times. Both regions were already accessible in a separate study.",
+    "test": "Examine binding before and during the change in use of each start.",
+    "weakens": "No nearby binding despite working controls weakens this local mechanism.",
+    "alternative": "NGN2 could act indirectly, earlier or through a distant site."
+  },
+  {
+    "id": "H023",
+    "topic": "Regulation",
+    "status": "open",
+    "question": "Does the RNA start determine which recipe is available first?",
+    "assessment": "Different starts could include or omit earlier places to begin reading. An incomplete RNA read can look like a late start.",
+    "test": "Verify complete beginnings in the same cells and measure where ribosomes start on each version.",
+    "weakens": "If apparent short versions are incomplete reads, they cannot support a change in access.",
+    "alternative": "Ribosomes may skip a possible start even when it is present."
+  },
+  {
+    "id": "H024",
+    "topic": "Regulation",
+    "status": "partial",
+    "question": "Does the cell change where it starts copying this gene?",
+    "assessment": "In the one well-covered series, the signal at the start associated with A rose relative to the alternative start. The nearby sequence also changed with A.",
+    "test": "Measure intact capped beginnings and the later RNA join on the same molecule in additional donors at matched stages.",
+    "weakens": "An unchanged balance of verified starts in well-covered matched samples would weaken a general start change.",
+    "alternative": "RNA lifetime, missing beginnings or shifts in cell composition can affect the counts."
+  }
+]

@@ -196,3 +196,4 @@ subprocess.run([sys.executable,'check.py'],cwd=root/'research/sercamodel',check=
 for script in ('check_pairs.py','quality_check.py','check.py'):
     subprocess.run([sys.executable,script],cwd=root/'research/sarcolipin',check=True)
 subprocess.run([sys.executable,'check.py'],cwd=root/'research/synthesis',check=True)
+subprocess.run([sys.executable, str(root/'scripts/guide.py'), '--check'], check=True)

@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Cite the repository commit, the analysis ID and the original studies used by that analysis."
+title: "LINC03112 — An independent investigation of Genome Gazing conjecture 25"
+type: software
+authors:
+  - name: "Contributors to genome-gazing-LINC03112"
+repository-code: "https://github.com/shubh24/genome-gazing-LINC03112"
+keywords:
+  - LINC03112
+  - RNA
+  - neural development
+  - microproteins

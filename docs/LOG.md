@@ -93,3 +93,7 @@ A short match could not distinguish two join positions. We added a longer join t
 - [New public RNA start test](../research/synthesis/README.md). We checked 48 FANTOM5 samples on X and Y. One series supplied 379 tags across three peaks. The other three supplied 3, 8 and 6. The ratio of two start signals rose from day 6 to day 12 in all three repeats of the first series with sufficient data. The direction held for five window sizes. We chose the comparison after inspection.
 - [Reanalysis of 186 runs](../research/synthesis/changes.csv). The median coverage over A rose about 2.2 times from precursors to neurons in each of two studies. Most of the change also occurred in the next section of the same first exon.
 - [Sequence and table checks](../research/synthesis/METHODS.md). Different RNA beginnings can change the start signals available to a ribosome. GSE244655 lacks a model with A in the supplied annotation. The 24 GSE180240 tables lack positions. We now give higher priority to locating translation starts than to further tests of specific binding partners.
+
+## 20 December 2026 — Research guide
+
+We indexed the existing reports, including failed controls and calculations on shared data. [Stable question IDs](../hypotheses/README.md) link to [analysis IDs](../experiments/README.md) and [source groups](REFERENCES.md). The [technical overview](../RESEARCH.md) preserves the previous front page. This change adds navigation and verification. It adds no biological observations.

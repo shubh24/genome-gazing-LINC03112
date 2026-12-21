@@ -1,0 +1,121 @@
+# Technical overview of LINC03112
+
+[Home](README.md) · [Research map](MAP.md) · [All analyses](experiments/README.md) · [Current priorities](ROADMAP.md)
+
+This page preserves the detailed overview from the RNA start analysis. Follow the links to the underlying reports for counts, methods and qualifications.
+
+**20 December 2026 · The RNA change has partial support. The function of the proposed peptide is unknown.**
+
+[Genome Gazing conjecture 25](https://conjectures.claude.com/genome-gazing/25) asks whether a conserved sequence in LINC03112 encodes a functional small protein. This repository records independent calculations on public data. Some tests reuse the original studies. We did no laboratory experiments.
+
+## What the RNA data now show
+
+**The cell can change where it starts to copy LINC03112. We still need to find where the ribosome starts to read it.** A [new comparison of 48 FANTOM5 samples](research/synthesis/README.md) found enough data in one of four cell lines. From day 6 to day 12, the signal at the start linked to the 129 letters increased. The signal at the alternative start decreased. All three repeats showed the change. These measurements concern RNA ends. They cannot confirm a complete molecule or reproduce the earlier [3% to 79% estimate](research/longreads/report.md).
+
+In [two human studies](research/synthesis/changes.csv), the median signal over the 129 letters rose about 2.2 times from neural precursors to neurons. Relative to the next 169 letters, the median changes were only 1.03 and 1.04 times. This supports a change in a larger section of RNA. The 186 runs in the analysis came from three earlier studies. They include a separate culture study in which the signal fell after day 11.
+
+## Sarcolipin control
+
+**We stopped before repeating the LINC03112 simulation.** In [eight simulations with rabbit SERCA1a](research/sarcolipin/README.md), none of four starting angles passed the [decision rule](research/sarcolipin/PLAN.md). The best sarcolipin run reproduced 7.63% of the measured contacts. We required 50% and a 10 percentage point advantage over a shuffle at three angles. A separate test started in the measured arrangement and averaged 65.20%. Keeping a supplied arrangement and recovering it from a different start are separate tests. The failure limits our method. It leaves the human SERCA2 hypothesis open.
+
+## SERCA2 simulations
+
+**The proposed peptide had more contacts than its shuffled control at one starting angle and fewer at the other.** The difference was already present at the end of preparation. The [eight simulations](research/sercamodel/README.md) tested short segments near a proposed site. They do not establish binding or a change in calcium transport. The earlier test with fixed structures also depended on the pump structure. See [methods and checks](research/sercamodel/METHODS.md).
+
+## Latest human tests
+
+**RING1 and RNF2.** The [human regulator tests](research/ringpair/README.md) did not show a consistent increase specific to the 129 bases. In six human neural precursor samples, we counted 15 matching pairs in controls and seven after RING1 loss. The rate fell by 51%. A section common to both RNA versions fell by 53%. The samples also differed in markers of neural development. In a separate human cell line, loss of both proteins gave different results under different test conditions. The [original stem cell result](research/rnfcheck/README.md) remains unexplained.
+
+**Can we detect a known small protein?** The [TUNAR test](research/tunar/README.md) recovered all seven simulated patterns. Seven weak TUNAR matches from one public study failed our checks. The same test recovered 90 of 109 strong measurements of other peptides. We still need independent evidence that a sample contains TUNAR to measure the sensitivity of the test.
+
+**The calcium pump.** The [human brain search](research/brainserca/README.md) covered 945,117 measurements in 60 files from one person. We found fragments of SERCA2. None of the 1,604 possible LINC03112 matches passed the fragment test. The researchers used FE65 to collect proteins. This experiment could miss proteins that bind SERCA2. In a [separate HeLa test](research/sercacheck/README.md), we recovered two pump sequences. The strongest LINC03112 candidate failed two checks. We cannot tell whether the proposed peptide changes calcium transport.
+
+**One possible TUNAR fragment.** [One brain measurement](research/sercacheck/brain.md) passed the first checks. It came from the APP control. At a tighter mass tolerance it failed. All nine pump matches in the same comparison still passed. The [size check](research/brainserca/size.csv) also shows a limit of the brain study. Of the 1,005 entries in the original reports that we could link to reference sequences, none was as short as the proposed 42-amino-acid product.
+
+**RNA during development.** In [12 donors](research/sercacheck/context.md), total LINC03112 RNA increased from stem cells to neurons in all 12. TUNAR RNA decreased in all 12. Neither comparison measures a peptide. See the [RNA chart](research/sercacheck/context.svg).
+
+## What might control the RNA change?
+
+**Mouse result.** We checked [all 18 RNA samples in GSE222464](research/gse222464/README.md). Every sample contained the complete 129-base sequence. The average signal in newborn hippocampus was 7% lower after loss of RNF2 in selected cells. It was 9% lower after removal of the part of KDM2B that binds DNA. The same KDM2B change gave a 3% higher average in cortex and a 14% higher average in cultured precursors. Each group had only two or three samples. Neither change gave a large, consistent increase. These measurements cannot give the percentage of complete RNA molecules with the sequence.
+
+[Sample plot](research/gse222464/rates.svg) · [RNF2 check](research/mouse_rnf2/README.md) · [KDM2B check](research/mouse_kdm2b/README.md) · [Methods](research/gse222464/METHODS.md)
+
+In [one stem cell time course](research/brake/README.md), the signal over the 129 letters increased after researchers stopped the supply of RNF2 in cells that also lacked functional RING1. By day 5 the local signal rose 10.63 times from a very low baseline. The shared exon increased 1.8 times. A [separate suppression test](research/rnfcheck/README.md) did not repeat the increase.
+
+In [12 matched donors](research/neuralreg/README.md), KDM2B RNA fell and LINC03112 RNA rose in all 12. The original one-donor atlas showed a different pattern. Neither protein is an established switch. A [new catalog search](research/finished/README.md) found no complete match for either peptide. The catalogs did not test every possible product.
+
+## Did anyone lose both copies?
+
+**Two candidate deletion records. No confirmed two-copy loss with a known outcome.** The [structural variant check](research/copyloss/README.md) found one sample with a predicted two-copy loss at each of two overlapping deletions. They may be the same sample. Both calls need independent validation. The [non_neuro label](research/copyloss/README.md#what-does-non_neuro-mean) describes study recruitment. It cannot tell us how a person developed.
+
+- [Small changes on both copies](research/bothcopies/README.md). No confirmed pair of early stops emerged. Public frequency totals do not show which changes occur together.
+- [Health evidence](research/healthlinks/README.md). We found no published outcomes linked to the five single-letter candidates. Seven separate clinical records with large deletions do not isolate this gene.
+- [RNA check](research/rnaalleles/README.md). None of 240 saved candidate fragments showed the five alternate letters. The earlier selection procedure favored the reference.
+- [Animal check](research/animalcheck/README.md). Chicken has an exact match near DHRSX. Pigeon and flycatcher remain unresolved.
+
+## Natural changes in humans and animals
+
+**Two rare human changes predict an early stop. We found no linked health outcomes.** The usual prediction is 42 amino acids. One variant predicts 29 amino acids and the other predicts 25. Both would stop before position 35. Both also change the overlapping B sequence. No reported person had two copies of either change. Read the [variant table and limits](research/natural/README.md).
+
+The smallest [human loss in the ClinVar interval search](research/disruption/README.md) includes many genes. A possible early stop in zebra finch disappeared in a newer reference. No confirmed animal loss explains the function.
+
+| Additional question | Result |
+|---|---|
+| [Does RNA increase inside the nucleus?](research/production/README.md) | Whole-gene RNA rose 6.52 times from stem cells to precursors. We cannot separate production and lifetime for the 129 letters. |
+| [Which proteins bind nearby?](research/regulators/README.md) | SMC3, MXI1, RAD21 and EZH2 have nearby signals in neural samples. Direct control remains uncertain. |
+| [Where might the peptide go?](research/location/README.md) | A has a possible membrane anchor at positions 11–29. Its actual location is unknown. |
+| [Which cells have the RNA?](research/celltypes/README.md) | Several neuron cultures show signal. The comparison with astrocytes has one registered sample per type. |
+
+## What changed from 3% to 79%?
+
+One human study assigned RNA reads to two versions of LINC03112. One version contains the full 129-letter sequence. The other lacks it.
+
+| Development stage | Assigned to the version with the sequence | Assigned to both versions in total | Share |
+|---|---:|---:|---:|
+| Stem cells, day 0 | 9 | 277 | 3.25% |
+| Intermediate cells, day 4 | 28 | 259 | 10.81% |
+| Cortical neurons, day 30 | 403 | 508 | 79.33% |
+
+The three cell stocks came from **one donor**. All three showed a large increase by day 30. The percentages measure assignments to RNA models. They do not measure the percentage of cells that make a peptide. The total for both versions per million counts increased by about 23%. See the [original calculation](research/longreads/report.md) and [individual samples](research/longreads/samples.csv).
+
+**We have no independent replication of these percentages in humans or mice.** In 12 other human donors, neurons had more RNA over the 129 letters. A region common to both RNA versions also increased in all 12. A short read can show a local increase without identifying the complete RNA version.
+
+[Read the replication report](research/replication_summary.md) · [Check the calculations](docs/REPRODUCE.md) · [Review the hypotheses](docs/HYPOTHESES.md) · [Follow the research history](docs/LOG.md)
+
+![RNA changes in 12 matched donors](research/neural/donors.svg)
+
+## What controls the change?
+
+- [RNA starts](research/switch/README.md). Four samples showed no NGN2 binding peak within 5,000 bases of either start. Both regions were already accessible in stem cells. The relative signal increased at the start with the 129 letters in three controls.
+- [Timing in brain organoids](research/need/README.md). All five groups with three time points had the highest signal on day 11. All 12 matched groups had less signal on day 31 than on day 11. The shared region also decreased.
+- [RNA lifetime](research/decay/README.md). Both proposed stops meet a distance rule for removal of RNA after translation. We lack direct evidence of removal.
+- [The end of A](research/product/report.md). The last seven amino acids matched in 37 of 38 animal comparisons. These amino acids do not exist yet at position 35. A pause there alone leaves their conservation unexplained.
+
+## Current tests
+
+A is a proposed sequence of 42 amino acids. Its 129 DNA letters include the stop signal. B starts 106 letters earlier. It uses a different grouping of the same letters into sets of three. In humans, B could encode 73 amino acids. The longer RNA model contains both sequences. RNA counts alone cannot tell us which one a ribosome reads.
+
+| Question | Result | Evidence and limit |
+|---|---|---|
+| Does evolution preserve A and B? | Stronger support for A | [Sequence comparison](research/evolution/report.md). Some animals retain A and lack the human B stop at the same position. |
+| Do other human samples contain the longer RNA? | Yes | [Long reads](research/replication/report.md). Two organoid models contain the sequence. The matched ENCODE samples had too few informative reads. |
+| Do short RNA joins show the same increase? | Mixed | [Donor tests](research/neural/report.md). Only 2 of 9 donors increased from stem cells to neurons. From precursors to neurons, 8 of 12 and 15 of 18 groups increased. A shorter RNA can use the same join. |
+| Is the change specific to neural cells? | Open | [Other cells](research/othercells/report.md) and [tissues](research/tissue/junction_report.md). RNA coverage decreased in all 34 donor groups for both liver-like cells and fat cells. |
+| Do mice have the RNA? | Supported | [373,306,028 short read pairs](research/mouse/report.md) and [12,388,039 long reads](research/othercells/mouse_long.md). Six long reads span both joins and all 129 positions. [No single read matches every letter](research/othercells/mouse_consensus.md). We lack counts for a second comparable version. |
+| Do ribosomes change from B to A? | Unresolved | [Pooled human results](human71/report.md) lack individual counts. Only 5 of 135 distinct sequence observations passed the [frame test](research/frames/report.md). All five came from one sample. |
+| Do ribosomes pause at codon 35? | Position uncertain | [Rat calibration](research/pause/report.md). The peak moved when we changed the estimated ribosome position. |
+| Can we detect a finished peptide? | No convincing match | [Published peptides](research/peptide/report.md) and [12 mass spectrometry files](research/spectra/report.md). Known protein fragments scored higher for all ten initial candidates. The tests could miss a rare peptide. |
+| Does age or RNA location matter? | Exploratory | [Side analyses](research/context/README.md). The age groups contain different donors. Some cell fractions have one sample. |
+| Does A control calcium transport or DHRSX? | Untested | [Initial review](LINC03112.md). Sequence similarity and gene position cannot establish a function. |
+
+## Questions from this review
+
+First check [where ribosomes start in human neurons](research/synthesis/README.md#what-could-change-our-conclusion). Check the original reads from GSE180240 for A and B separately. The published tables lack positions. Verify that each start has enough data before comparing them.
+
+In parallel, look for complete RNA molecules from matched stages in additional donors. Require the beginning, all 129 letters and the join to the final section. Retain the [natural loss tests](research/copyloss/README.md) for cases with verified genotypes and outcomes. Further partner simulations have lower priority until a known interaction passes the control.
+
+## Use this record
+
+Run `python3 scripts/check.py` from the repository root for an offline check. The [methods guide](docs/REPRODUCE.md) separates these checks from large downloads. The [research log](docs/LOG.md) explains changes to earlier interpretations. Use the latest report if an early note differs.
+
+This repository contains code, selected reference data, results and source links. Raw study archives and participant metadata stay outside Git. Check each source's terms before reuse. Cite the original studies and the Git commit for this analysis. These exploratory results have no independent peer review.

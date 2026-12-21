@@ -1,0 +1,39 @@
+# Findings and changes in interpretation
+
+[Home](README.md) · [All analyses](experiments/README.md) · [Detailed log](docs/LOG.md)
+
+## The strongest result is in the DNA
+
+In the interior of the recipe, 450 of 460 observed letter differences preserved the predicted amino acid in A. Shifting the grouping by one or two letters gave 16 and 48. Shared ancestry repeats some changes. After the original check collapsed repeated cases, the comparison was 69 of 76 for A, against 4 and 6 for the shifted readings. [Inspect the comparison](experiments/E001.md).
+
+This supports a constraint on the amino acid sequence. It cannot establish which cells make a finished peptide. [The last seven amino acids](experiments/E003.md) also provide a reason to investigate events after the proposed pause.
+
+## Two RNA results answer different questions
+
+[One donor](experiments/E011.md) showed a large change in the fraction assigned to the version containing A and B. [Twelve other donors](experiments/E014.md) showed increased coverage of the target and the shared section. The extent of any selective change across people remains open.
+
+[![Target and shared RNA coverage in 12 donors](research/neural/donors.svg)](research/neural/report.md)
+
+The timing also varies. In [neural organoids](experiments/E016.md), the signal fell from day 11 to day 31 in all 12 paired groups. The organoid study started after neural development had begun. Its day numbers cannot be aligned directly with the first study.
+
+## A tenfold rise led to a more cautious explanation
+
+One stem cell series showed a **10.63-fold** rise over the recipe after withdrawal of RNF2. The cells already lacked active RING1. Other cell markers changed too. [The time course](experiments/E027.md), [other human tests](experiments/E031.md) and [mouse tests](experiments/E032.md) do not establish one universal switch.
+
+## Natural variants offer comparisons without known outcomes
+
+One variant could change the start of A while preserving B's amino acid sequence. Another predicts an early stop in B while preserving A. Two overlapping deletion records might describe the same sample. No verified loss on both copies has a linked outcome in these data. [Variant predictions](experiments/E034.md) · [Deletion evidence](experiments/E036.md) · [Outcome checks](experiments/E037.md)
+
+## Proximity can give the wrong answer
+
+A sarcolipin model came near almost 16 of 18 positions on a pump. On average, it recovered only about 2 of the 28 specific pairs observed in the measured structure. This explains why the earlier LINC03112 comparison of nearby positions carries little weight.
+
+[![Sarcolipin contact recovery by angle](research/sarcolipin/contacts.svg)](research/sarcolipin/README.md)
+
+[Check the control](experiments/E051.md) · [What remains unknown](ROADMAP.md)
+
+## A clue at the beginning of the RNA
+
+A study of [48 samples from four cell lines](experiments/E054.md) had enough measurements in one line to compare the two main RNA starts. Between days 6 and 12, all three repeats shifted towards the start linked to the recipe. We selected this interval after seeing the data.
+
+In [two other studies](experiments/E055.md), the signal over A increased by about the same amount as the next 169 letters. The cell may change its use of an entire first section. A measurement of the beginning cannot establish [where the ribosome begins reading](experiments/E056.md).

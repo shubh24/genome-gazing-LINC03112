@@ -1,0 +1,417 @@
+[
+  {
+    "id": "ref",
+    "name": "Human genome and vertebrate alignments",
+    "accessions": [
+      "GRCh38",
+      "UCSC-multiz100way",
+      "phyloP",
+      "Ensembl-EPO"
+    ],
+    "source": "LINC03112.md"
+  },
+  {
+    "id": "original",
+    "name": "Original conjecture and pooled human data",
+    "accessions": [
+      "Genome-Gazing-25",
+      "SRP048825",
+      "SRP071232",
+      "SRP071235",
+      "SRP109126",
+      "SRP328685",
+      "SRP524765"
+    ],
+    "source": "human71/report.md"
+  },
+  {
+    "id": "rat",
+    "name": "Rat neuron and hippocampus profiling",
+    "accessions": [
+      "SRP211959",
+      "SRP264878"
+    ],
+    "source": "research/pause/report.md"
+  },
+  {
+    "id": "primate",
+    "name": "Small human and macaque file samples",
+    "accessions": [
+      "SRP328685",
+      "ERP111066"
+    ],
+    "source": "research/history/early.md"
+  },
+  {
+    "id": "hesc",
+    "name": "Human stem cells to day 14 and day 50 neural cultures",
+    "accessions": [
+      "GSE100007",
+      "SRP109126"
+    ],
+    "source": "rna-pairs/report.md"
+  },
+  {
+    "id": "atlas",
+    "name": "Human neuronal long RNA atlas, three stocks from one donor",
+    "accessions": [
+      "Zenodo:16897791"
+    ],
+    "source": "research/longreads/report.md"
+  },
+  {
+    "id": "orglong",
+    "name": "Human forebrain organoid long RNA models",
+    "accessions": [
+      "PMC10842930"
+    ],
+    "source": "research/replication/report.md"
+  },
+  {
+    "id": "dev",
+    "name": "Developing cortex RNA models",
+    "accessions": [
+      "Dev_Brain_IsoSeq"
+    ],
+    "source": "research/replication/report.md"
+  },
+  {
+    "id": "pgp",
+    "name": "Long RNA comparisons using the same cell source",
+    "accessions": [
+      "ENCSR676IWT",
+      "ENCSR257JBF",
+      "GSE245324"
+    ],
+    "source": "research/replication/report.md"
+  },
+  {
+    "id": "dozen",
+    "name": "Human RNA from matched donors",
+    "accessions": [
+      "GSE67528",
+      "SRP056822"
+    ],
+    "source": "research/neural/report.md"
+  },
+  {
+    "id": "eighteen",
+    "name": "Human precursors and neurons with corrected sample labels",
+    "accessions": [
+      "GSE106589",
+      "SRP124299"
+    ],
+    "source": "research/othercells/donor_check.md"
+  },
+  {
+    "id": "h1",
+    "name": "Human neural time course",
+    "accessions": [
+      "GSE56785"
+    ],
+    "source": "research/othercells/report.md"
+  },
+  {
+    "id": "org",
+    "name": "Organoid time course from four families",
+    "accessions": [
+      "GSE61476",
+      "SRP047194"
+    ],
+    "source": "research/need/README.md"
+  },
+  {
+    "id": "met",
+    "name": "Liver-like and fat cell development",
+    "accessions": [
+      "GSE90749"
+    ],
+    "source": "research/othercells/report.md"
+  },
+  {
+    "id": "other",
+    "name": "Blood, skeletal muscle, heart and retina",
+    "accessions": [
+      "SRP140509",
+      "SRP191503",
+      "SRP152979",
+      "SRP126289",
+      "ERP104602"
+    ],
+    "source": "research/othercells/report.md"
+  },
+  {
+    "id": "tissue",
+    "name": "Adult tissue and age comparisons",
+    "accessions": [
+      "GTEx",
+      "Snaptron-GTEx-v2"
+    ],
+    "source": "research/tissue/junction_report.md"
+  },
+  {
+    "id": "types",
+    "name": "Neural cell cultures and labelled RNA",
+    "accessions": [
+      "SRP074715",
+      "SRP150394",
+      "SRP063998"
+    ],
+    "source": "research/celltypes/README.md"
+  },
+  {
+    "id": "mouse",
+    "name": "Mouse stem cells, precursors and neurons",
+    "accessions": [
+      "GSE96107",
+      "OZ077248.1"
+    ],
+    "source": "research/mouse/report.md"
+  },
+  {
+    "id": "longmouse",
+    "name": "Pooled mouse neural cells, long RNA reads",
+    "accessions": [
+      "SRP321063"
+    ],
+    "source": "research/othercells/mouse_long.md"
+  },
+  {
+    "id": "binding",
+    "name": "NGN2 binding and DNA accessibility",
+    "accessions": [
+      "GSE201655",
+      "GSE135131"
+    ],
+    "source": "research/switch/README.md"
+  },
+  {
+    "id": "peaks",
+    "name": "Protein association near RNA starts",
+    "accessions": [
+      "ENCSR404BPV",
+      "ENCSR934NHU",
+      "ENCSR198ZYJ",
+      "ENCSR069DPL"
+    ],
+    "source": "research/regulators/README.md"
+  },
+  {
+    "id": "decay",
+    "name": "RNA removal annotations and study screen",
+    "accessions": [
+      "GENCODE-47",
+      "ERP012939",
+      "SRP041788",
+      "SRP074494",
+      "SRP083135",
+      "SRP013565",
+      "SRP092751",
+      "SRP099880",
+      "SRP107780",
+      "SRP120604",
+      "SRP129007"
+    ],
+    "source": "research/decay/README.md"
+  },
+  {
+    "id": "brake",
+    "name": "Human stem cell regulator time course",
+    "accessions": [
+      "GSE104690",
+      "SRP119523"
+    ],
+    "source": "research/brake/README.md"
+  },
+  {
+    "id": "suppression",
+    "name": "Additional regulator screens",
+    "accessions": [
+      "SRP068192",
+      "SRP095403"
+    ],
+    "source": "research/rnfcheck/README.md"
+  },
+  {
+    "id": "h9",
+    "name": "Human neural precursors with altered RING1",
+    "accessions": [
+      "GSE252447",
+      "GSE252485"
+    ],
+    "source": "research/ringpair/README.md"
+  },
+  {
+    "id": "hek",
+    "name": "HEK293FT RNA and newly forming RNA",
+    "accessions": [
+      "GSE175676",
+      "GSE175675"
+    ],
+    "source": "research/ringpair/README.md"
+  },
+  {
+    "id": "hap",
+    "name": "HAP1 regulator comparisons",
+    "accessions": [
+      "GSE110142",
+      "GSE119538",
+      "SRP132194"
+    ],
+    "source": "research/ringpair/README.md"
+  },
+  {
+    "id": "mousechange",
+    "name": "Mouse RNF2 and KDM2B changes",
+    "accessions": [
+      "GSE222464",
+      "PRJNA922155"
+    ],
+    "source": "research/gse222464/README.md"
+  },
+  {
+    "id": "variants",
+    "name": "Single-letter variants in the shared X and Y region",
+    "accessions": [
+      "gnomAD-v4.1-genomes"
+    ],
+    "source": "research/natural/README.md"
+  },
+  {
+    "id": "frequency",
+    "name": "Human panels and alternate copy counts",
+    "accessions": [
+      "TOPMed",
+      "1000-Genomes-Phase-3",
+      "1000-Genomes-high-coverage"
+    ],
+    "source": "research/bothcopies/README.md"
+  },
+  {
+    "id": "loss",
+    "name": "Structural variant calls",
+    "accessions": [
+      "gnomAD-v4.1-SV"
+    ],
+    "source": "research/copyloss/README.md"
+  },
+  {
+    "id": "clinical",
+    "name": "Clinical intervals and outcome searches",
+    "accessions": [
+      "ClinVar",
+      "GWAS-Catalog",
+      "Europe-PMC",
+      "FinnGen"
+    ],
+    "source": "research/healthlinks/README.md"
+  },
+  {
+    "id": "bird",
+    "name": "Bird reference checks near the corresponding locus",
+    "accessions": [
+      "galGal6",
+      "taeGut2",
+      "GCA_009819655.1"
+    ],
+    "source": "research/animalcheck/README.md"
+  },
+  {
+    "id": "cao",
+    "name": "Novel peptide lists and prediction database",
+    "accessions": [
+      "Zenodo:10417233",
+      "PMC10867589"
+    ],
+    "source": "research/peptide/report.md"
+  },
+  {
+    "id": "catalog",
+    "name": "Small protein predictions and catalogs",
+    "accessions": [
+      "GENCODE-Ribo-seq",
+      "Broad-nuORFdb-v1.2"
+    ],
+    "source": "research/finished/README.md"
+  },
+  {
+    "id": "neurms",
+    "name": "Protein measurements from the neuronal atlas",
+    "accessions": [
+      "PXD069736"
+    ],
+    "source": "research/spectra/report.md"
+  },
+  {
+    "id": "hela",
+    "name": "Tagged mouse pump in human cells",
+    "accessions": [
+      "PXD002815"
+    ],
+    "source": "research/sercacheck/README.md"
+  },
+  {
+    "id": "helarna",
+    "name": "RNA in separate human HeLa cultures",
+    "accessions": [
+      "GSE175677"
+    ],
+    "source": "research/sercacheck/context.md"
+  },
+  {
+    "id": "brain",
+    "name": "Human brain extract from one donor, FE65 and APP",
+    "accessions": [
+      "PXD000437"
+    ],
+    "source": "research/brainserca/README.md"
+  },
+  {
+    "id": "tunar",
+    "name": "TUNAR models, protein assignments and controls",
+    "accessions": [
+      "PXD050991",
+      "PXD053100",
+      "PXD069825",
+      "PeptideAtlas"
+    ],
+    "source": "research/tunar/README.md"
+  },
+  {
+    "id": "pump",
+    "name": "Fixed structures and human pump model",
+    "accessions": [
+      "7BT2",
+      "6LLE",
+      "7W7W",
+      "4KYT"
+    ],
+    "source": "research/sercamodel/METHODS.md"
+  },
+  {
+    "id": "sln",
+    "name": "Rabbit pump with sarcolipin",
+    "accessions": [
+      "4H1W",
+      "3W5A"
+    ],
+    "source": "research/sarcolipin/README.md"
+  },
+  {
+    "id": "cage",
+    "name": "Capped RNA beginnings at four times in four cell lines",
+    "accessions": [
+      "FANTOM5",
+      "hg38"
+    ],
+    "source": "research/synthesis/README.md"
+  },
+  {
+    "id": "startmodels",
+    "name": "Additional published RNA model table",
+    "accessions": [
+      "GSE244655"
+    ],
+    "source": "research/synthesis/METHODS.md"
+  }
+]

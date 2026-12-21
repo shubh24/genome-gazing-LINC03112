@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 254" width="940" height="254" role="img" aria-labelledby="title desc">
+<title id="title">Share assigned to the RNA version with the 129 letters</title>
+<desc id="desc">One donor, three cell stocks. All counts are read assignments to two RNA models.</desc>
+<rect width="940" height="254" fill="#102638" rx="14"/>
+<g font-family="system-ui, sans-serif" fill="#f3f8ff">
+<text x="28" y="38" font-size="22" font-weight="600">RNA with the 129 letters</text>
+<text x="912" y="37" font-size="17" fill="#c6d6e5" text-anchor="end">1 donor · 3 cell stocks</text>
+<text x="28" y="88" font-size="18">Day 0 · Stem cells</text>
+<rect x="283" y="71" rx="4" width="386" height="22" fill="#334d62"/>
+<rect x="283" y="71" rx="4" width="12.54" height="22" fill="#5ae1c5"/>
+<text x="762" y="88" text-anchor="end" font-size="21" font-weight="700" fill="#79edd5">3.25%</text>
+<text x="912" y="88" text-anchor="end" font-size="18">9 of 277</text>
+<text x="28" y="138" font-size="18">Day 4 · Intermediate</text>
+<rect x="283" y="121" rx="4" width="386" height="22" fill="#334d62"/>
+<rect x="283" y="121" rx="4" width="41.73" height="22" fill="#5ae1c5"/>
+<text x="762" y="138" text-anchor="end" font-size="21" font-weight="700" fill="#79edd5">10.81%</text>
+<text x="912" y="138" text-anchor="end" font-size="18">28 of 259</text>
+<text x="28" y="188" font-size="18">Day 30 · Cortical neurons</text>
+<rect x="283" y="171" rx="4" width="386" height="22" fill="#334d62"/>
+<rect x="283" y="171" rx="4" width="306.22" height="22" fill="#5ae1c5"/>
+<text x="762" y="188" text-anchor="end" font-size="21" font-weight="700" fill="#79edd5">79.33%</text>
+<text x="912" y="188" text-anchor="end" font-size="18">403 of 508</text>
+<text x="28" y="232" font-size="16" fill="#c6d6e5">Share of reads assigned to the two RNA versions in one human study</text>
+</g></svg>
