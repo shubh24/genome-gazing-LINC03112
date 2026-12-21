@@ -4,6 +4,12 @@
 
 [Genome Gazing conjecture 25](https://conjectures.claude.com/genome-gazing/25) asks whether a conserved sequence in LINC03112 encodes a functional small protein. This repository records independent calculations on public data. Some tests reuse the original studies. We did no laboratory experiments.
 
+## What the RNA data now show
+
+**The cell can change where it starts to copy LINC03112. We still need to find where the ribosome starts to read it.** A [new comparison of 48 FANTOM5 samples](research/synthesis/README.md) found enough data in one of four cell lines. From day 6 to day 12, the signal at the start linked to the 129 letters increased. The signal at the alternative start decreased. All three repeats showed the change. These measurements concern RNA ends. They cannot confirm a complete molecule or reproduce the earlier [3% to 79% estimate](research/longreads/report.md).
+
+In [two human studies](research/synthesis/changes.csv), the median signal over the 129 letters rose about 2.2 times from neural precursors to neurons. Relative to the next 169 letters, the median changes were only 1.03 and 1.04 times. This supports a change in a larger section of RNA. The 186 runs in the analysis came from three earlier studies. They include a separate culture study in which the signal fell after day 11.
+
 ## Sarcolipin control
 
 **We stopped before repeating the LINC03112 simulation.** In [eight simulations with rabbit SERCA1a](research/sarcolipin/README.md), none of four starting angles passed the [decision rule](research/sarcolipin/PLAN.md). The best sarcolipin run reproduced 7.63% of the measured contacts. We required 50% and a 10 percentage point advantage over a shuffle at three angles. A separate test started in the measured arrangement and averaged 65.20%. Keeping a supplied arrangement and recovering it from a different start are separate tests. The failure limits our method. It leaves the human SERCA2 hypothesis open.
@@ -100,9 +106,9 @@ A is a proposed sequence of 42 amino acids. Its 129 DNA letters include the stop
 
 ## Next tests
 
-First check whether the two structural calls represent genuine loss on both chromosomes. Look for published comparisons of carriers and controls for the early stops and changes specific to each reading frame. Check the second copy and RNA expression.
+First check [where ribosomes start in human neurons](research/synthesis/README.md#what-could-change-our-conclusion). Check the original reads from GSE180240 for A and B separately. The published tables lack positions. Verify that each start has enough data before comparing them.
 
-Find independent donors with long reads from matched stem cells, neural precursors and neurons. Count molecules that distinguish both RNA versions. Check the positions where the reads start. Report incomplete reads separately. Apply the same rules to mice only after identification of comparable RNA versions.
+In parallel, look for complete RNA molecules from matched stages in additional donors. Require the beginning, all 129 letters and the join to the final section. Retain the [natural loss tests](research/copyloss/README.md) for cases with verified genotypes and outcomes. Further partner simulations have lower priority until a known interaction passes the control.
 
 ## Use this record
 

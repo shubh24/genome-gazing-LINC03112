@@ -87,3 +87,9 @@ A short match could not distinguish two join positions. We added a longer join t
 - [All eight simulations](../research/sarcolipin/README.md) finished. None of four angles met the two requirements. At 270° sarcolipin approached 15.90 of 18 pump positions on average but recovered only 2.14 of 28 specific pairs. We did not repeat LINC03112. A second experimental structure had 20 reference pairs in common with 4H1W.
 - A [separate test](../research/sarcolipin/BOUND.md) started with the measured coordinates. It averaged 65.20% contact recovery over the final half. Changes in peptide preparation and the membrane limit comparison. This extra test did not change the original decision.
 - All nine initial energy minimizations produced constraint warnings and then converged. The subsequent stages had no such warnings. We kept the original files and verified 386 archived files outside Git.
+
+## 20 December 2026 — Review of RNA starts and translation
+
+- [New public RNA start test](../research/synthesis/README.md). We checked 48 FANTOM5 samples on X and Y. One series supplied 379 tags across three peaks. The other three supplied 3, 8 and 6. The ratio of two start signals rose from day 6 to day 12 in all three repeats of the first series with sufficient data. The direction held for five window sizes. We chose the comparison after inspection.
+- [Reanalysis of 186 runs](../research/synthesis/changes.csv). The median coverage over A rose about 2.2 times from precursors to neurons in each of two studies. Most of the change also occurred in the next section of the same first exon.
+- [Sequence and table checks](../research/synthesis/METHODS.md). Different RNA beginnings can change the start signals available to a ribosome. GSE244655 lacks a model with A in the supplied annotation. The 24 GSE180240 tables lack positions. We now give higher priority to locating translation starts than to further tests of specific binding partners.

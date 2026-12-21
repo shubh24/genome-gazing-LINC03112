@@ -151,3 +151,7 @@ Run `(cd research/sercamodel && python3 check.py)` to check the saved tables. Th
 ## Sarcolipin benchmark
 
 The [reproduction guide](../research/sarcolipin/REPRODUCE.md) covers the fixed decision rule, the eight runs, independent scoring, a second crystal structure and the additional test from the measured position. The main offline check includes all three sarcolipin table checks.
+
+## RNA starts and paired comparisons
+
+The [methods and commands](../research/synthesis/METHODS.md) cover the FANTOM5 tracks, 186 earlier coverage files, the sequence scan and the two archive checks. Run `(cd research/synthesis && python3 check.py)` for an offline check.

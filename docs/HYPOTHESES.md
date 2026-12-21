@@ -6,6 +6,8 @@ The first question concerns RNA structure. The second concerns how ribosomes rea
 
 The [atlas](../research/longreads/report.md) supports this proposal in one donor. An increase in total RNA can also increase coverage of A. In [12 other donors](../research/neural/report.md), the median increase was 3.34 times over A and 2.52 times over the shared region. The median of the individual ratios was 1.11. The ratio of the two medians gives a different statistic.
 
+The [FANTOM5 test](../research/synthesis/README.md) supports a change in the relative signals at two RNA starts in one cell line. Three others lack useful coverage. In two earlier studies, the signal over A largely followed the next 169 bases. We now favor a change in the use of a larger first section over separate selection of the 129 bases. This can occur together with an increase in total RNA. Changes in RNA lifetime remain possible.
+
 For a direct test, select matched human donors before inspecting the counts. Require evidence for the RNA start, the entire sequence and the downstream join. Record shorter versions that share the join. Compare the proportion within each donor at each stage. Report the numbers of ambiguous reads and reads assigned to other versions. Check sensitivity to missing starts, mapping to X and Y, and duplicate reads. A high starting proportion or no change across many donors with sufficient data would weaken the general claim. The exact percentages need not be identical.
 
 ## 2. The increase is specific to neural development
@@ -27,6 +29,8 @@ Use the original study's definition of the ribosome site. Calibrate each fragmen
 ## 5. B produces a second peptide or affects translation of A
 
 The upstream start could divert ribosomes from A. It could also produce a second stable product. The [human frame counts](../research/frames/report.md) cannot distinguish these explanations. The [alignment](../research/evolution/report.md) shows that the upstream start occurs outside primates. The human B stop can disappear while A retains cysteine. This observation weakens the case for one identical B product across mammals.
+
+The [start comparison](../research/synthesis/starts.csv) gives a further prediction. A complete RNA that starts between B and A can supply A without the B start. Neither robust RNA start in this first section lies between B and A. The shortest organoid model could be incomplete. The longest model also contains a possible earlier start for a 26 amino acid sequence. No data here show that a ribosome uses it.
 
 Seek data that distinguish initiation at each start and show the three-letter spacing of ribosomes in the overlap. Compare A translation per RNA molecule with and without the B start. A separate B product requires evidence specific to B. The conservation test must account for constraints on A and shared ancestry.
 

@@ -1,0 +1,4 @@
+id,feature,chrom,strand,start,end,exon_covers_A
+TCONS_00029419,transcript,chrY,-,2566034,2609167,0
+TCONS_00029419,exon,chrY,-,2566034,2567292,0
+TCONS_00029419,exon,chrY,-,2609106,2609167,0
