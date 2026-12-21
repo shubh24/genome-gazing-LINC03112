@@ -1,0 +1,7 @@
+run,stage,A30,first21,upstream3,upstream4,upstream10,upstream20
+SRR5339940,RNAseq_ES_1,0,0,0,0,0,0
+SRR5339941,RNAseq_ES_2,1,0,0,0,0,0
+SRR5339942,RNAseq_NPC_1,8,0,0,0,0,0
+SRR5339943,RNAseq_NPC_2,19,6,6,6,4,0
+SRR5339944,RNAseq_CN_1,1,0,0,0,0,0
+SRR5339945,RNAseq_CN_2,7,1,1,1,0,0

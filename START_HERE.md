@@ -12,7 +12,9 @@ In the LINC03112 gene, a sequence of 129 DNA letters could specify **42 amino ac
 
 There is a second possibility. A ribosome could start 106 letters earlier and group some of the same letters differently. We call that reading **B**. In humans B could specify 73 amino acids. The longer RNA model contains both recipes. Finding that message does not tell us which recipe a ribosome uses.
 
-[See the two readings](experiments/E002.md) · [What ribosome measurements show](experiments/E010.md)
+A [new human study analysis](experiments/E058.md) detected a signal near the start of B. This tells us where some ribosomes may start. We still need to check [which instructions they continue to read](experiments/E059.md).
+
+[See the two readings](experiments/E002.md) · [Earlier ribosome measurements](experiments/E010.md)
 
 ## 2. Why take the recipe seriously?
 

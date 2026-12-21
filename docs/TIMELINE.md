@@ -15,3 +15,5 @@ This is the sequence of research decisions. The dates refer to our review. The s
 | 20 Dec | [Protein searches](../experiments/E046.md) gave no confirmed hit. [Models](../experiments/E049.md) depended on the starting angle. | Can the method recover an experimentally measured interaction? |
 | 20 Dec | [The recovery control failed](../experiments/E051.md). [Retention](../experiments/E053.md) was a different test. | Give limited weight to proximity. Keep the pump question open. |
 | 20 Dec | [RNA beginnings](../experiments/E054.md) changed in one informative series. [Nearby letters](../experiments/E055.md) rose with the recipe in other data. | Can we connect each beginning with a complete message and a measured ribosome start? |
+| 20 Dec | [Human neuron reads](../experiments/E058.md) supported a start near B. [The overlap](../experiments/E059.md) gave different results by length. | Separate initiation from the rest of translation. |
+| 20 Dec | [Human RNA controls](../experiments/E066.md) did not measure lifetime. [Zebrafish](../experiments/E069.md) showed more frequent signal later in development. | Test individual neural cell types and complete RNA copies. |

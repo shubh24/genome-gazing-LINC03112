@@ -6,7 +6,11 @@
       "GRCh38",
       "UCSC-multiz100way",
       "phyloP",
-      "Ensembl-EPO"
+      "Ensembl-EPO",
+      "MANE-1.5",
+      "UCSC-refGene",
+      "rn7",
+      "danRer11"
     ],
     "source": "LINC03112.md"
   },
@@ -415,5 +419,68 @@
       "GSE244655"
     ],
     "source": "research/synthesis/METHODS.md"
+  },
+  {
+    "id": "mxireduction",
+    "name": "Reduction of MXI1 in K562 cells and paired controls",
+    "accessions": [
+      "ENCSR631RKH",
+      "GSE88420",
+      "ENCSR401RKW",
+      "GSE88252",
+      "ENCSR608CVU",
+      "GSE88396",
+      "SRP013565"
+    ],
+    "source": "research/startfactors/METHODS.md"
+  },
+  {
+    "id": "rates",
+    "name": "Related human RNA labelling studies with shared end regions",
+    "accessions": [
+      "GSE212990",
+      "GSE191168"
+    ],
+    "source": "research/turnover/METHODS.md"
+  },
+  {
+    "id": "fishrna",
+    "name": "Zebrafish developmental and brain RNA in DANIO-CODE",
+    "accessions": [
+      "GRCz11",
+      "PRJEB12982",
+      "GSE61108",
+      "GSE62221",
+      "GSE66362",
+      "SRP044781"
+    ],
+    "source": "research/animalstarts/METHODS.md"
+  },
+  {
+    "id": "fishstarts",
+    "name": "DANIO-CODE zebrafish RNA beginnings",
+    "accessions": [
+      "GRCz11",
+      "SRA055273"
+    ],
+    "source": "research/animalstarts/METHODS.md"
+  },
+  {
+    "id": "clones",
+    "name": "UCSC RNA alignments and public animal cDNA records",
+    "accessions": [
+      "galGal6",
+      "rn7",
+      "danRer11",
+      "BX950546.2",
+      "BU371075.1",
+      "BU274803.1",
+      "EB855562.1",
+      "EB857143.1",
+      "EB941837.1",
+      "CB693568.1",
+      "CV116116.1"
+    ],
+    "source": "research/animalstarts/METHODS.md"
   }
 ]

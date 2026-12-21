@@ -9,7 +9,7 @@ Records under one heading can use the same people, samples or reference structur
 
 Zenodo:16897791
 
-[E011](../experiments/E011.md) · [E024](../experiments/E024.md) · [E026](../experiments/E026.md) · [E029](../experiments/E029.md) · [E041](../experiments/E041.md) · [E042](../experiments/E042.md) · [E054](../experiments/E054.md) · [E056](../experiments/E056.md)
+[E011](../experiments/E011.md) · [E024](../experiments/E024.md) · [E026](../experiments/E026.md) · [E029](../experiments/E029.md) · [E041](../experiments/E041.md) · [E042](../experiments/E042.md) · [E054](../experiments/E054.md) · [E056](../experiments/E056.md) · [E058](../experiments/E058.md) · [E061](../experiments/E061.md) · [E063](../experiments/E063.md) · [E065](../experiments/E065.md) · [E066](../experiments/E066.md) · [E067](../experiments/E067.md)
 
 ## binding
 
@@ -25,7 +25,7 @@ GSE201655 · GSE135131
 
 galGal6 · taeGut2 · GCA_009819655.1
 
-[E039](../experiments/E039.md)
+[E039](../experiments/E039.md) · [E067](../experiments/E067.md) · [E068](../experiments/E068.md)
 
 ## brain
 
@@ -49,7 +49,7 @@ GSE104690 · SRP119523
 
 FANTOM5 · hg38
 
-[E054](../experiments/E054.md) · [E056](../experiments/E056.md)
+[E054](../experiments/E054.md) · [E056](../experiments/E056.md) · [E063](../experiments/E063.md)
 
 ## cao
 
@@ -75,13 +75,21 @@ ClinVar · GWAS-Catalog · Europe-PMC · FinnGen
 
 [E037](../experiments/E037.md)
 
+## clones
+
+**[UCSC RNA alignments and public animal cDNA records](../research/animalstarts/METHODS.md)**
+
+galGal6 · rn7 · danRer11 · BX950546.2 · BU371075.1 · BU274803.1 · EB855562.1 · EB857143.1 · EB941837.1 · CB693568.1 · CV116116.1
+
+[E068](../experiments/E068.md)
+
 ## decay
 
 **[RNA removal annotations and study screen](../research/decay/README.md)**
 
 GENCODE-47 · ERP012939 · SRP041788 · SRP074494 · SRP083135 · SRP013565 · SRP092751 · SRP099880 · SRP107780 · SRP120604 · SRP129007
 
-[E026](../experiments/E026.md)
+[E026](../experiments/E026.md) · [E064](../experiments/E064.md) · [E066](../experiments/E066.md)
 
 ## dev
 
@@ -97,7 +105,7 @@ Dev_Brain_IsoSeq
 
 GSE67528 · SRP056822
 
-[E014](../experiments/E014.md) · [E015](../experiments/E015.md) · [E029](../experiments/E029.md) · [E045](../experiments/E045.md) · [E055](../experiments/E055.md)
+[E014](../experiments/E014.md) · [E015](../experiments/E015.md) · [E029](../experiments/E029.md) · [E045](../experiments/E045.md) · [E055](../experiments/E055.md) · [E063](../experiments/E063.md) · [E066](../experiments/E066.md)
 
 ## eighteen
 
@@ -105,7 +113,23 @@ GSE67528 · SRP056822
 
 GSE106589 · SRP124299
 
-[E015](../experiments/E015.md) · [E055](../experiments/E055.md)
+[E015](../experiments/E015.md) · [E055](../experiments/E055.md) · [E063](../experiments/E063.md) · [E066](../experiments/E066.md)
+
+## fishrna
+
+**[Zebrafish developmental and brain RNA in DANIO-CODE](../research/animalstarts/METHODS.md)**
+
+GRCz11 · PRJEB12982 · GSE61108 · GSE62221 · GSE66362 · SRP044781
+
+[E069](../experiments/E069.md)
+
+## fishstarts
+
+**[DANIO-CODE zebrafish RNA beginnings](../research/animalstarts/METHODS.md)**
+
+GRCz11 · SRA055273
+
+[E070](../experiments/E070.md)
 
 ## frequency
 
@@ -177,7 +201,7 @@ GSE100007 · SRP109126
 
 SRP321063
 
-[E022](../experiments/E022.md)
+[E022](../experiments/E022.md) · [E071](../experiments/E071.md)
 
 ## loss
 
@@ -201,7 +225,7 @@ GSE90749
 
 GSE96107 · OZ077248.1
 
-[E021](../experiments/E021.md)
+[E021](../experiments/E021.md) · [E067](../experiments/E067.md) · [E071](../experiments/E071.md)
 
 ## mousechange
 
@@ -210,6 +234,14 @@ GSE96107 · OZ077248.1
 GSE222464 · PRJNA922155
 
 [E032](../experiments/E032.md) · [E033](../experiments/E033.md)
+
+## mxireduction
+
+**[Reduction of MXI1 in K562 cells and paired controls](../research/startfactors/METHODS.md)**
+
+ENCSR631RKH · GSE88420 · ENCSR401RKW · GSE88252 · ENCSR608CVU · GSE88396 · SRP013565
+
+[E064](../experiments/E064.md)
 
 ## neurms
 
@@ -225,7 +257,7 @@ PXD069736
 
 GSE61476 · SRP047194
 
-[E016](../experiments/E016.md) · [E055](../experiments/E055.md)
+[E016](../experiments/E016.md) · [E055](../experiments/E055.md) · [E066](../experiments/E066.md)
 
 ## orglong
 
@@ -257,7 +289,7 @@ SRP140509 · SRP191503 · SRP152979 · SRP126289 · ERP104602
 
 ENCSR404BPV · ENCSR934NHU · ENCSR198ZYJ · ENCSR069DPL
 
-[E025](../experiments/E025.md)
+[E025](../experiments/E025.md) · [E063](../experiments/E063.md)
 
 ## pgp
 
@@ -273,7 +305,7 @@ ENCSR676IWT · ENCSR257JBF · GSE245324
 
 SRP328685 · GSE180240 · PRJNA747247 · ERP111066
 
-[E007](../experiments/E007.md) · [E057](../experiments/E057.md)
+[E007](../experiments/E007.md) · [E057](../experiments/E057.md) · [E058](../experiments/E058.md) · [E059](../experiments/E059.md) · [E060](../experiments/E060.md) · [E061](../experiments/E061.md) · [E062](../experiments/E062.md)
 
 ## pump
 
@@ -289,15 +321,23 @@ SRP328685 · GSE180240 · PRJNA747247 · ERP111066
 
 SRP211959 · SRP264878
 
-[E007](../experiments/E007.md) · [E008](../experiments/E008.md)
+[E007](../experiments/E007.md) · [E008](../experiments/E008.md) · [E067](../experiments/E067.md) · [E072](../experiments/E072.md)
+
+## rates
+
+**[Related human RNA labelling studies with shared end regions](../research/turnover/METHODS.md)**
+
+GSE212990 · GSE191168
+
+[E065](../experiments/E065.md)
 
 ## ref
 
 **[Human genome and vertebrate alignments](../LINC03112.md)**
 
-GRCh38 · UCSC-multiz100way · phyloP · Ensembl-EPO
+GRCh38 · UCSC-multiz100way · phyloP · Ensembl-EPO · MANE-1.5 · UCSC-refGene · rn7 · danRer11
 
-[E001](../experiments/E001.md) · [E002](../experiments/E002.md) · [E003](../experiments/E003.md) · [E004](../experiments/E004.md) · [E005](../experiments/E005.md) · [E012](../experiments/E012.md) · [E039](../experiments/E039.md)
+[E001](../experiments/E001.md) · [E002](../experiments/E002.md) · [E003](../experiments/E003.md) · [E004](../experiments/E004.md) · [E005](../experiments/E005.md) · [E012](../experiments/E012.md) · [E039](../experiments/E039.md) · [E058](../experiments/E058.md) · [E059](../experiments/E059.md) · [E060](../experiments/E060.md) · [E061](../experiments/E061.md) · [E062](../experiments/E062.md) · [E063](../experiments/E063.md) · [E064](../experiments/E064.md) · [E067](../experiments/E067.md) · [E068](../experiments/E068.md) · [E069](../experiments/E069.md) · [E070](../experiments/E070.md) · [E072](../experiments/E072.md)
 
 ## sln
 

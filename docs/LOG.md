@@ -101,3 +101,12 @@ We indexed the existing reports, including failed controls and calculations on s
 ## 20 December 2026 — Table audit and sample overlap
 
 We added [E057](../experiments/E057.md) for the earlier check of 24 GSE180240 count tables. We also [matched all 24](../research/synthesis/overlap.csv) to the SRP328685 records used in [E006](../experiments/E006.md). [E007](../experiments/E007.md) sampled parts of two zero-hour ribosome files from this study. Neither came from the six-hour treatment or its solvent control. The summaries lack fragment positions. The preference for A or B remains open. This is a metadata check. We added no independent biological samples.
+
+## 20 December 2026 — Four parallel tests
+
+- [Human neurons, E058 to E062](../research/initiation/README.md). We processed six ribosome libraries and the six matching RNA libraries. The original SRP328685 study also appears in E006, E007 and E057. These six-hour treatment and control files differ from the two zero-hour files sampled earlier. The main treatment comparison found 13 reads near B and two in solvent. The [separate check](../research/initiation/audit/README.md) uses the same data. We give B more attention as a possible start. Reading preference and completion are unresolved.
+- [Regulation, E063 and E064](../research/startfactors/README.md). We tested 15 candidates against data already used in E025, E054 and E055. The association for MXI1 weakened after a check for cell division. A separate reduction test in K562 cells lacked adequate LINC03112 signal.
+- [RNA lifetime, E065 and E066](../research/turnover/README.md). Two studies used a shared set of measurement regions that excluded the needed section. An indirect reanalysis of E055 found more processed RNA relative to intervening RNA. The increase also affected the shared final section.
+- [Animals, E067 to E072](../research/animalstarts/README.md). The human B start at the same spacing was absent in five sequences from four species. Whole zebrafish showed more frequent RNA signal at later stages. A chicken brain record connected A with six later DHRSX sections. The checks of mouse beginnings and rat frames reused earlier files. Neither established which product occurs in cells.
+
+We verified the counts and checksums for all 12 new human archives. We removed the 22,495,496,861 bytes of temporary SRA archives and kept the matching reads outside Git. The evidence register separates the main observations from controls and repeated analyses.

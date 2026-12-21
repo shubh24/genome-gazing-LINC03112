@@ -1131,5 +1131,383 @@
       "research/synthesis/overlap.py",
       "research/synthesis/overlap.csv"
     ]
+  },
+  {
+    "id": "E058",
+    "topic": "Reading",
+    "kind": "screen",
+    "question": "Does a treatment that marks translation starts reveal A or B?",
+    "method": "Scan 1,147,686,144 reads from the six GSE180240 ribosome libraries. Compare each start with solvent, surrounding positions and known genes.",
+    "result": "Near B we found 13 treated reads and two solvent reads in the main range. A had one and zero. Only B passed the screen.",
+    "limit": "The 13 reads represent seven pairs of ends when counted once per sample. The study overlaps E006 and E057. E007 sampled other runs. No measurement establishes a completed peptide.",
+    "datasets": [
+      "primate",
+      "ref",
+      "atlas"
+    ],
+    "reports": [
+      "research/initiation/README.md",
+      "research/initiation/PLAN.md",
+      "research/initiation/METHODS.md"
+    ],
+    "artifacts": [
+      "research/initiation/files.csv",
+      "research/initiation/calls.csv",
+      "research/initiation/windows.csv",
+      "research/initiation/sensitivity.csv",
+      "research/initiation/run.py",
+      "research/initiation/screen.cpp",
+      "research/initiation/analyse.py"
+    ]
+  },
+  {
+    "id": "E059",
+    "topic": "Reading",
+    "kind": "comparison",
+    "question": "How do ribosomes group the letters inside the overlap?",
+    "method": "Use known coding regions to estimate the three-letter grouping for each fragment length and run. Compare the solvent libraries from E058.",
+    "result": "Only five solvent reads passed the main frame check. In the wider test 15 of 22 fit A, four fit B and three fit neither.",
+    "limit": "The third sample favored B in the wider comparison. Repeated positions, length choice and low counts limit interpretation. The data do not track a single ribosome.",
+    "datasets": [
+      "primate",
+      "ref"
+    ],
+    "reports": [
+      "research/initiation/README.md",
+      "research/initiation/PLAN.md",
+      "research/initiation/METHODS.md"
+    ],
+    "artifacts": [
+      "research/initiation/calibration.csv",
+      "research/initiation/positions.csv",
+      "research/initiation/frames.csv",
+      "research/initiation/analyse.py"
+    ]
+  },
+  {
+    "id": "E060",
+    "topic": "Reading",
+    "kind": "control",
+    "question": "Does the B signal persist if the ends of the fragments are uncertain?",
+    "method": "Estimate distances on half the coding genes and test on the others. Use the first 24 matching bases without trimming the far end.",
+    "result": "In the six E058 files, B had 21 treated reads and six solvent reads. The respective counts fell to six and three different beginnings when counted within each sample.",
+    "limit": "Independent calculation on the same files. The exact position depends on the distance estimate. Read counts can exceed molecule counts.",
+    "datasets": [
+      "primate",
+      "ref"
+    ],
+    "reports": [
+      "research/initiation/audit/README.md",
+      "research/initiation/audit/PLAN.md",
+      "research/initiation/METHODS.md"
+    ],
+    "artifacts": [
+      "research/initiation/audit/test_ends.py",
+      "research/initiation/audit/peaks.csv",
+      "research/initiation/audit/beginnings.csv",
+      "research/initiation/audit/frames.csv",
+      "research/initiation/audit/offsets.csv"
+    ]
+  },
+  {
+    "id": "E061",
+    "topic": "RNA",
+    "kind": "comparison",
+    "question": "Could the supply of RNA explain the human B peak?",
+    "method": "Check six corresponding RNA libraries from the same GSE180240 study as E058 for 31-base matches.",
+    "result": "Each group had 38 reads over the first section. The window around the B start had three treated reads and zero solvent reads.",
+    "limit": "The counts around B are insufficient for normalization. Direction and incomplete copies limit the comparison. No new independent cohort.",
+    "datasets": [
+      "primate",
+      "ref",
+      "atlas"
+    ],
+    "reports": [
+      "research/initiation/README.md",
+      "research/initiation/PLAN.md",
+      "research/initiation/METHODS.md"
+    ],
+    "artifacts": [
+      "research/initiation/rna.csv",
+      "research/initiation/rna.py",
+      "research/initiation/rna.cpp",
+      "research/initiation/fetch_rna.py"
+    ]
+  },
+  {
+    "id": "E062",
+    "topic": "Reading",
+    "kind": "control",
+    "question": "Can this method recover both proposed starts?",
+    "method": "Test simulated fragments and check the observed signal at known starts in the E058 files.",
+    "result": "The main range retained 23 of 24 simulated A fragments and 24 of 24 for B. Treated samples had a greater share of fragments at known starts.",
+    "limit": "The artificial fragments do not test the biological efficiency of recovery. The controls reuse E058.",
+    "datasets": [
+      "ref",
+      "primate"
+    ],
+    "reports": [
+      "research/initiation/README.md",
+      "research/initiation/PLAN.md",
+      "research/initiation/METHODS.md"
+    ],
+    "artifacts": [
+      "research/initiation/recovery.csv",
+      "research/initiation/profiles.csv",
+      "research/initiation/recovery.py",
+      "research/initiation/locations.cpp"
+    ]
+  },
+  {
+    "id": "E063",
+    "topic": "Regulation",
+    "kind": "screen",
+    "question": "Which candidate proteins change with the RNA starts?",
+    "method": "Compare 15 candidates near the starts in E025 and earlier screens. Reuse the E054 series, E055 runs and E011 atlas. Check cell division and other expressed genes.",
+    "result": "MXI1 rose in 11 of 12 repeat pairs and in 12 of 12 donors and 15 of 18 groups. In the 12 donors a correlation of 0.70 fell to 0.11 after adjustment for a cell division marker.",
+    "limit": "Only one series measures both LINC03112 starts well. No association passed correction for the 15 candidates. Binding and RNA measurements come from different experiments.",
+    "datasets": [
+      "peaks",
+      "cage",
+      "dozen",
+      "eighteen",
+      "atlas",
+      "ref"
+    ],
+    "reports": [
+      "research/startfactors/README.md",
+      "research/startfactors/PLAN.md",
+      "research/startfactors/METHODS.md"
+    ],
+    "artifacts": [
+      "research/startfactors/combined.csv",
+      "research/startfactors/binding.csv",
+      "research/startfactors/stage.csv",
+      "research/startfactors/followup.csv",
+      "research/startfactors/association.csv",
+      "research/startfactors/sensitivity.csv",
+      "research/startfactors/specificity.csv"
+    ]
+  },
+  {
+    "id": "E064",
+    "topic": "Regulation",
+    "kind": "comparison",
+    "question": "Does a reduction of MXI1 change the signal over A?",
+    "method": "Check two K562 samples with lower MXI1 and two controls. Compare ENCODE and recount3 representations of the same samples.",
+    "result": "The two treated samples had zero and 81 aligned bases over A. Both controls had zero.",
+    "limit": "All four fell below the minimum of 645. These are blood cancer cells. The source project overlaps the broader E026 screen.",
+    "datasets": [
+      "mxireduction",
+      "decay",
+      "ref"
+    ],
+    "reports": [
+      "research/startfactors/README.md",
+      "research/startfactors/PLAN.md",
+      "research/startfactors/METHODS.md"
+    ],
+    "artifacts": [
+      "research/startfactors/knockdown.csv",
+      "research/startfactors/depth.csv",
+      "research/startfactors/perturb.py",
+      "research/startfactors/recount.py"
+    ]
+  },
+  {
+    "id": "E065",
+    "topic": "Regulation",
+    "kind": "screen",
+    "question": "Can two RNA labelling studies measure LINC03112 lifetime?",
+    "method": "Check eight tables from two studies for the gene and the shared final section from E011. Verify two positive controls.",
+    "result": "None of the 207,316 RNA end regions overlapped the shared final section. Both control genes were present.",
+    "limit": "The studies use the same set of regions. An unassigned end in a removed section cannot measure the required RNA.",
+    "datasets": [
+      "rates",
+      "atlas"
+    ],
+    "reports": [
+      "research/turnover/README.md",
+      "research/turnover/PLAN.md",
+      "research/turnover/METHODS.md"
+    ],
+    "artifacts": [
+      "research/turnover/rates.csv",
+      "research/turnover/rates.py",
+      "research/turnover/sources.csv"
+    ]
+  },
+  {
+    "id": "E066",
+    "topic": "Regulation",
+    "kind": "reanalysis",
+    "question": "Does processed RNA rise relative to a section that the cell removes?",
+    "method": "Reuse the 186 runs from E055. Compare local intervening RNA, retained sections, the RNA join and all measured intervening regions.",
+    "result": "Relative to the intervening section, A rose in 11 of 12 donors and 17 of 18 groups. The shared section rose in 10 of 12 and 15 of 18.",
+    "limit": "The local intervening signal changed with the library. Processing, choice of start and lifetime could all contribute. This is an indirect test.",
+    "datasets": [
+      "dozen",
+      "eighteen",
+      "org",
+      "atlas",
+      "decay"
+    ],
+    "reports": [
+      "research/turnover/README.md",
+      "research/turnover/PLAN.md",
+      "research/turnover/METHODS.md"
+    ],
+    "artifacts": [
+      "research/turnover/intervals.csv",
+      "research/turnover/changes.csv",
+      "research/turnover/controls.csv",
+      "research/turnover/library.csv",
+      "research/turnover/split.py",
+      "research/turnover/controls.py"
+    ]
+  },
+  {
+    "id": "E067",
+    "topic": "Evolution",
+    "kind": "comparison",
+    "question": "Do four other animals have a start at the human B position?",
+    "method": "Compare five sites in mouse, rat, chicken and two zebrafish copies. Check earlier starts and available RNA models. Reuse the E021, E008 and E039 reference regions.",
+    "result": "All five retained the 42 amino acid reading length of A. None had the standard start exactly 106 bases earlier. Chicken and one zebrafish copy matched all 42 human amino acids.",
+    "limit": "Other distances can permit competing starts. These five sites cannot represent all animals. This test does not address human B use directly.",
+    "datasets": [
+      "ref",
+      "bird",
+      "mouse",
+      "rat",
+      "atlas"
+    ],
+    "reports": [
+      "research/animalstarts/README.md",
+      "research/animalstarts/PLAN.md",
+      "research/animalstarts/METHODS.md"
+    ],
+    "artifacts": [
+      "research/animalstarts/sequences.csv",
+      "research/animalstarts/models.csv",
+      "research/animalstarts/intervals.csv",
+      "research/animalstarts/dna.py"
+    ]
+  },
+  {
+    "id": "E068",
+    "topic": "RNA",
+    "kind": "screen",
+    "question": "Do individual animal RNA records contain the complete recipe?",
+    "method": "Check eight public sequence records against the E067 regions. Group duplicate records from a single clone.",
+    "result": "Four complete matches came from three clones. One adult chicken brain RNA connects the full recipe with six later DHRSX sections. The other two come from zebrafish embryo and rat testis.",
+    "limit": "An RNA clone may lack its beginning. This evidence cannot establish translation, neuronal specificity or the same connection to DHRSX in humans.",
+    "datasets": [
+      "clones",
+      "ref",
+      "bird"
+    ],
+    "reports": [
+      "research/animalstarts/README.md",
+      "research/animalstarts/PLAN.md",
+      "research/animalstarts/METHODS.md"
+    ],
+    "artifacts": [
+      "research/animalstarts/clones.csv",
+      "research/animalstarts/alignments.csv",
+      "research/animalstarts/transcript.py"
+    ]
+  },
+  {
+    "id": "E069",
+    "topic": "RNA",
+    "kind": "comparison",
+    "question": "Does the signal over A change as zebrafish develop?",
+    "method": "Check both copies on both strands across 88 samples and 18 stages. Verify coverage of a shared section. Check four separate brain studies.",
+    "result": "Chromosome 1 had signal in 0 of 54 early samples, 3 of 14 intermediate samples and 18 of 20 late samples. The comparison with better coverage gave 0 of 12, 2 of 8 and 14 of 16.",
+    "limit": "Exploratory stage groups. Whole animals change their mixture of tissues. The 31 brain tracks lack strand information. Coverage does not connect the full molecule.",
+    "datasets": [
+      "fishrna",
+      "ref"
+    ],
+    "reports": [
+      "research/animalstarts/README.md",
+      "research/animalstarts/PLAN.md",
+      "research/animalstarts/METHODS.md"
+    ],
+    "artifacts": [
+      "research/animalstarts/fish_summary.csv",
+      "research/animalstarts/fish_stage.csv",
+      "research/animalstarts/fish_rna.csv",
+      "research/animalstarts/fish_words.csv",
+      "research/animalstarts/fish.py"
+    ]
+  },
+  {
+    "id": "E070",
+    "topic": "Regulation",
+    "kind": "comparison",
+    "question": "Do fish RNA beginnings support a change in copying?",
+    "method": "Check 16 zebrafish CAGE files near both models with A and the other start without A. Use the sites from E067.",
+    "result": "A cluster appeared near the alternative start in 13 files. None appeared near the two starts linked to A. Four files had weaker signals near the chromosome 1 start.",
+    "limit": "The weak signal does not establish a switch. RNA ends and coverage in E069 come from different assays.",
+    "datasets": [
+      "fishstarts",
+      "ref"
+    ],
+    "reports": [
+      "research/animalstarts/README.md",
+      "research/animalstarts/PLAN.md",
+      "research/animalstarts/METHODS.md"
+    ],
+    "artifacts": [
+      "research/animalstarts/fish_cage.csv",
+      "research/animalstarts/fish_files.csv",
+      "research/animalstarts/fish_fetch.py"
+    ]
+  },
+  {
+    "id": "E071",
+    "topic": "RNA",
+    "kind": "reanalysis",
+    "question": "How close to A does the mouse RNA begin?",
+    "method": "Recheck the six selected long reads in E022. Compare the sequence before A in E021 short reads.",
+    "result": "All six long reads align from three G letters before A. Four pairs from one precursor sample had at least ten preceding genomic letters in a short read.",
+    "limit": "A library sequence can mimic the beginning in the long reads. The proportions at each stage remain unknown.",
+    "datasets": [
+      "longmouse",
+      "mouse"
+    ],
+    "reports": [
+      "research/animalstarts/README.md",
+      "research/animalstarts/PLAN.md",
+      "research/animalstarts/METHODS.md"
+    ],
+    "artifacts": [
+      "research/animalstarts/mouse_short.csv",
+      "research/animalstarts/mouse_ends.csv",
+      "research/animalstarts/mouse.py"
+    ]
+  },
+  {
+    "id": "E072",
+    "topic": "Reading",
+    "kind": "reanalysis",
+    "question": "Do rat ribosomes use the A frame before position 35?",
+    "method": "Apply the accepted E008 offsets to four partial files. Check different sequences between codons 2 and 34.",
+    "result": "In the file with the most data, 11 of 22 distinct calibrated fragments fit A. Four and seven fit the other two groups.",
+    "limit": "Few other reads passed. These data do not measure the human reading preference.",
+    "datasets": [
+      "rat",
+      "ref"
+    ],
+    "reports": [
+      "research/animalstarts/README.md",
+      "research/animalstarts/PLAN.md",
+      "research/animalstarts/METHODS.md"
+    ],
+    "artifacts": [
+      "research/animalstarts/rat_frame.csv",
+      "research/animalstarts/rat.py"
+    ]
   }
 ]

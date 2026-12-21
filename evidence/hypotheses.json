@@ -44,8 +44,8 @@
     "topic": "Reading",
     "status": "mixed",
     "question": "Does the overlapping recipe B have a role?",
-    "assessment": "A second start exists in several mammals. The human stop does not persist in all of them. B could alter access to A or make a different product.",
-    "test": "Look for ribosomes starting at B and for changes in A when B alone is interrupted.",
+    "assessment": "A human neuron study shows a signal near the B start. None of five additional animal sites had the standard start at the same spacing. We do not know whether B affects A or produces a separate peptide.",
+    "test": "Confirm the B start independently. Measure A when the B start changes and the amount of RNA stays the same.",
     "weakens": "No initiation at B in sensitive matched measurements would weaken both possibilities.",
     "alternative": "A may account for much of the sequence shared with B."
   },
@@ -64,7 +64,7 @@
     "topic": "Regulation",
     "status": "mixed",
     "question": "Does increased production explain the extra RNA?",
-    "assessment": "The whole gene increases inside the nucleus. We cannot separate production from slower removal for the 129 letters.",
+    "assessment": "Processed RNA rose relative to an intervening region. The signal in that region changed with the whole library. Neither RNA labelling study measured the required end. Production, processing and lifetime remain possible.",
     "test": "Measure new RNA from each start alongside RNA lifetime in matched cells.",
     "weakens": "If production is unchanged while RNA lasts longer, production alone cannot explain the rise.",
     "alternative": "RNA processing or slower removal may raise the measured amount."
@@ -134,8 +134,8 @@
     "topic": "Reading",
     "status": "open",
     "question": "Do ribosomes prefer A over B in human cells?",
-    "assessment": "There are too few reliable observations to compare the two readings by cell type. The GSE180240 tables do not give fragment positions.",
-    "test": "Compare the original treatment and control reads at both starts. Check the three-letter spacing and the number of usable reads. Confirm any difference in an independent study.",
+    "assessment": "The human start signal is clearer for B. In the overlap, the main solvent test had only five usable fragments. The wider comparison favored A in two samples and B in one. Preference remains open.",
+    "test": "Use an independent human neural study. Check the start and the three-letter spacing for each recipe in the same samples. Measure the RNA versions.",
     "weakens": "Clear initiation and consistent spacing for B alone would weaken a preference for A.",
     "alternative": "A and B could be read at different stages."
   },
@@ -238,5 +238,35 @@
     "test": "Measure intact capped beginnings and the later RNA join on the same molecule in additional donors at matched stages.",
     "weakens": "An unchanged balance of verified starts in well-covered matched samples would weaken a general start change.",
     "alternative": "RNA lifetime, missing beginnings or shifts in cell composition can affect the counts."
+  },
+  {
+    "id": "H025",
+    "topic": "Regulation",
+    "status": "open",
+    "question": "Does MXI1 control which LINC03112 start a neural cell uses?",
+    "assessment": "MXI1 rose in several studies. The connection weakened after a check for cell division. The available reduction test had too little RNA at this site.",
+    "test": "Compare the two RNA beginnings after an early change in MXI1 in neural cells. Measure cell division and development in the same samples.",
+    "weakens": "No change in the ratio of starts with adequate coverage and a confirmed change in MXI1 would weaken direct control.",
+    "alternative": "Both genes could change as cells stop dividing."
+  },
+  {
+    "id": "H026",
+    "topic": "RNA",
+    "status": "partial",
+    "question": "Does RNA containing A become more common during development in other animals?",
+    "assessment": "Zebrafish show signal over A more often in later samples. The data do not establish a neural change or a share of complete RNA versions.",
+    "test": "Compare full molecules within one neural cell type at matched stages in several species. Check each fish copy separately.",
+    "weakens": "No increase in comparable cells at adequate depth would weaken a shared developmental mechanism.",
+    "alternative": "A changing mixture of cells can explain a whole-animal trend."
+  },
+  {
+    "id": "H027",
+    "topic": "Reading",
+    "status": "partial",
+    "question": "Do human neural ribosomes start reading near B?",
+    "assessment": "A signal occurred near B in treated neurons. It persisted under different length rules. The number of different positions is small.",
+    "test": "Repeat the measurement in other human neural cell lines. Measure the B start separately from subsequent reading.",
+    "weakens": "Absence in independent samples with clear control peaks and enough B-containing RNA would weaken this interpretation.",
+    "alternative": "Repeated fragments or a local pause could affect the peak. A start can also occur without a stable product."
   }
 ]

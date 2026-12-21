@@ -159,3 +159,7 @@ The [methods and commands](../research/synthesis/METHODS.md) cover the FANTOM5 t
 ## Research guide
 
 Run `python3 scripts/guide.py --check` from the root to validate the [JSON registers](../evidence/README.md), regenerate pages in memory and compare them to disk. The main offline check includes this step. Use `--write` only to refresh generated files after editing the registers or the RNA chart inputs.
+
+## Four parallel tests
+
+The [human neuron protocol](../research/initiation/METHODS.md) gives commands for the 12 public SRA files and the [independent position check](../research/initiation/audit/README.md). The [candidate screen](../research/startfactors/METHODS.md), [RNA lifetime comparison](../research/turnover/METHODS.md) and [animal comparison](../research/animalstarts/METHODS.md) have separate inputs. The offline checks use the saved summaries. Run `python3 scripts/check.py` from the repository root.

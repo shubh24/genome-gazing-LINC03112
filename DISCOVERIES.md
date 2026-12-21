@@ -37,3 +37,10 @@ A sarcolipin model came near almost 16 of 18 positions on a pump. On average, it
 A study of [48 samples from four cell lines](experiments/E054.md) had enough measurements in one line to compare the two main RNA starts. Between days 6 and 12, all three repeats shifted towards the start linked to the recipe. We selected this interval after seeing the data.
 
 In [two other studies](experiments/E055.md), the signal over A increased by about the same amount as the next 169 letters. The cell may change its use of an entire first section. A measurement of the beginning cannot establish [where the ribosome begins reading](experiments/E056.md). The [GSE180240 summary tables](experiments/E057.md) also lack these positions.
+## The start and the rest of the recipe
+
+In [human neurons](research/initiation/README.md), the clearest start signal was near B. The reading within the overlap is unresolved. A wider test favored A in two solvent samples and B in the third. These measurements cannot show that one ribosome changed how it read the RNA.
+
+[A change in RNA processing or lifetime](research/turnover/README.md) could contribute to the higher RNA amount. [MXI1](research/startfactors/README.md) rose in multiple studies. Many genes rose as cells matured. The association alone cannot identify the cause.
+
+[Five animal sequences](research/animalstarts/README.md) retain the length of A and lack the standard B start at the human spacing. Other upstream starts are possible. The finding in whole zebrafish supports a developmental pattern. It cannot establish that neural cells caused the change.

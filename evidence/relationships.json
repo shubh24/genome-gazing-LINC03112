@@ -733,5 +733,280 @@
     "experiment": "E057",
     "hypothesis": "H017",
     "direction": "context"
+  },
+  {
+    "experiment": "E058",
+    "hypothesis": "H027",
+    "direction": "supports"
+  },
+  {
+    "experiment": "E058",
+    "hypothesis": "H014",
+    "direction": "inconclusive"
+  },
+  {
+    "experiment": "E058",
+    "hypothesis": "H005",
+    "direction": "context"
+  },
+  {
+    "experiment": "E058",
+    "hypothesis": "H003",
+    "direction": "context"
+  },
+  {
+    "experiment": "E058",
+    "hypothesis": "H023",
+    "direction": "context"
+  },
+  {
+    "experiment": "E059",
+    "hypothesis": "H014",
+    "direction": "inconclusive"
+  },
+  {
+    "experiment": "E059",
+    "hypothesis": "H027",
+    "direction": "context"
+  },
+  {
+    "experiment": "E059",
+    "hypothesis": "H005",
+    "direction": "context"
+  },
+  {
+    "experiment": "E059",
+    "hypothesis": "H004",
+    "direction": "context"
+  },
+  {
+    "experiment": "E060",
+    "hypothesis": "H027",
+    "direction": "supports"
+  },
+  {
+    "experiment": "E060",
+    "hypothesis": "H014",
+    "direction": "inconclusive"
+  },
+  {
+    "experiment": "E060",
+    "hypothesis": "H005",
+    "direction": "context"
+  },
+  {
+    "experiment": "E061",
+    "hypothesis": "H027",
+    "direction": "inconclusive"
+  },
+  {
+    "experiment": "E061",
+    "hypothesis": "H014",
+    "direction": "context"
+  },
+  {
+    "experiment": "E061",
+    "hypothesis": "H023",
+    "direction": "context"
+  },
+  {
+    "experiment": "E062",
+    "hypothesis": "H027",
+    "direction": "context"
+  },
+  {
+    "experiment": "E062",
+    "hypothesis": "H014",
+    "direction": "context"
+  },
+  {
+    "experiment": "E062",
+    "hypothesis": "H023",
+    "direction": "context"
+  },
+  {
+    "experiment": "E063",
+    "hypothesis": "H025",
+    "direction": "mixed"
+  },
+  {
+    "experiment": "E063",
+    "hypothesis": "H024",
+    "direction": "context"
+  },
+  {
+    "experiment": "E063",
+    "hypothesis": "H011",
+    "direction": "context"
+  },
+  {
+    "experiment": "E063",
+    "hypothesis": "H007",
+    "direction": "context"
+  },
+  {
+    "experiment": "E064",
+    "hypothesis": "H025",
+    "direction": "inconclusive"
+  },
+  {
+    "experiment": "E064",
+    "hypothesis": "H024",
+    "direction": "context"
+  },
+  {
+    "experiment": "E065",
+    "hypothesis": "H007",
+    "direction": "inconclusive"
+  },
+  {
+    "experiment": "E065",
+    "hypothesis": "H004",
+    "direction": "context"
+  },
+  {
+    "experiment": "E066",
+    "hypothesis": "H007",
+    "direction": "inconclusive"
+  },
+  {
+    "experiment": "E066",
+    "hypothesis": "H004",
+    "direction": "context"
+  },
+  {
+    "experiment": "E066",
+    "hypothesis": "H001",
+    "direction": "context"
+  },
+  {
+    "experiment": "E066",
+    "hypothesis": "H016",
+    "direction": "context"
+  },
+  {
+    "experiment": "E066",
+    "hypothesis": "H024",
+    "direction": "context"
+  },
+  {
+    "experiment": "E067",
+    "hypothesis": "H013",
+    "direction": "supports"
+  },
+  {
+    "experiment": "E067",
+    "hypothesis": "H005",
+    "direction": "context"
+  },
+  {
+    "experiment": "E067",
+    "hypothesis": "H026",
+    "direction": "context"
+  },
+  {
+    "experiment": "E067",
+    "hypothesis": "H023",
+    "direction": "context"
+  },
+  {
+    "experiment": "E067",
+    "hypothesis": "H027",
+    "direction": "context"
+  },
+  {
+    "experiment": "E068",
+    "hypothesis": "H006",
+    "direction": "context"
+  },
+  {
+    "experiment": "E068",
+    "hypothesis": "H026",
+    "direction": "context"
+  },
+  {
+    "experiment": "E068",
+    "hypothesis": "H002",
+    "direction": "context"
+  },
+  {
+    "experiment": "E068",
+    "hypothesis": "H023",
+    "direction": "context"
+  },
+  {
+    "experiment": "E068",
+    "hypothesis": "H013",
+    "direction": "context"
+  },
+  {
+    "experiment": "E069",
+    "hypothesis": "H026",
+    "direction": "supports"
+  },
+  {
+    "experiment": "E069",
+    "hypothesis": "H002",
+    "direction": "inconclusive"
+  },
+  {
+    "experiment": "E069",
+    "hypothesis": "H016",
+    "direction": "context"
+  },
+  {
+    "experiment": "E069",
+    "hypothesis": "H021",
+    "direction": "context"
+  },
+  {
+    "experiment": "E070",
+    "hypothesis": "H026",
+    "direction": "inconclusive"
+  },
+  {
+    "experiment": "E070",
+    "hypothesis": "H024",
+    "direction": "context"
+  },
+  {
+    "experiment": "E070",
+    "hypothesis": "H023",
+    "direction": "context"
+  },
+  {
+    "experiment": "E071",
+    "hypothesis": "H026",
+    "direction": "inconclusive"
+  },
+  {
+    "experiment": "E071",
+    "hypothesis": "H023",
+    "direction": "context"
+  },
+  {
+    "experiment": "E071",
+    "hypothesis": "H001",
+    "direction": "context"
+  },
+  {
+    "experiment": "E072",
+    "hypothesis": "H013",
+    "direction": "context"
+  },
+  {
+    "experiment": "E072",
+    "hypothesis": "H014",
+    "direction": "context"
+  },
+  {
+    "experiment": "E072",
+    "hypothesis": "H017",
+    "direction": "context"
+  },
+  {
+    "experiment": "E072",
+    "hypothesis": "H003",
+    "direction": "inconclusive"
   }
 ]

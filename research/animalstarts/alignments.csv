@@ -1,0 +1,17 @@
+assembly,chr,track,accession,orientation,blocks,overlap_in_blocks,spans_in_one_block
+danRer11,chr1,all_mrna,none,.,0,0,0
+danRer11,chr1,all_est,EB941837,+,6,43,0
+danRer11,chr9,all_mrna,none,.,0,0,0
+danRer11,chr9,all_est,EX153836,-,3,0,0
+danRer11,chr9,all_est,EV754686,-,9,0,0
+danRer11,chr9,all_est,EB985615,+,4,0,0
+danRer11,chr9,all_est,DN903442,-,4,0,0
+danRer11,chr9,all_est,CT694252,+,4,0,0
+danRer11,chr9,all_est,EB857143,+,2,129,1
+danRer11,chr9,all_est,EB855562,-,7,58,0
+rn7,chr20,all_mrna,none,.,0,0,0
+rn7,chr20,all_est,CV116116,-,2,129,1
+rn7,chr20,all_est,CB693568,+,4,25,0
+galGal6,chr1,all_mrna,BX950546,+,8,129,1
+galGal6,chr1,all_est,BU371075,+,16,129,1
+galGal6,chr1,all_est,BU274803,+,10,113,0

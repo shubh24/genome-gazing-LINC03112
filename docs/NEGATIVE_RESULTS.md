@@ -21,6 +21,10 @@ A failed control limits what a method can tell us. A comparison with too few obs
 | [Break down 71 studies](../experiments/E006.md) and [assign reading frames](../experiments/E010.md) | No study-level breakdown. Only five distinct sequences passed the separate human check. |
 | [Repeat the 3% to 79% change](../experiments/E013.md) | No informative neuron reads in the matched ENCODE files. The [short join](../experiments/E015.md) can miss a change in the beginning. |
 | [Locate the start of reading](../experiments/E057.md) | The 24 summary tables lack positions. Two earlier partial files came from the same study. The original treatment and control reads remain to be checked. |
+| [Choose A or B](../experiments/E059.md) | The main frame check gave only five usable solvent fragments. The [start signal at B](../experiments/E058.md) cannot identify a complete peptide. |
+| [Reduce MXI1](../experiments/E064.md) | Both controls and both treated samples lacked adequate coverage over A. |
+| [Measure RNA lifetime](../experiments/E065.md) | The published end regions missed the final section. The indirect measure cannot isolate lifetime. |
+| [Locate animal starts](../experiments/E070.md) | Weak fish signals and [mouse library sequences](../experiments/E071.md) leave the natural beginnings uncertain. |
 | [Compare RNA removal](../experiments/E026.md) | No screened sample supplied enough marker reads to measure an effect. |
 | [Identify an animal loss](../experiments/E039.md) | A newer reference resolved the zebra finch stop. A search near the correct gene recovered the chicken sequence. |
 | [Identify a person missing both copies](../experiments/E036.md) | Two overlapping calls might describe one sample. Neither establishes a verified loss with an outcome. |

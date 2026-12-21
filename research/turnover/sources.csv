@@ -1,0 +1,12 @@
+file,sha256,url
+GSE191168_SS_and_TR_genes.csv.gz,0a1ce051e43ec74afea8332d9b26ac41bcd11e8a5c7783229b17868d57e6feeb,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE191nnn/GSE191168/suppl/GSE191168_SS_and_TR_genes.csv.gz
+GSE191168_SS_and_TR_pA_sites.csv.gz,519752a4bfe2206dc3fa0f9c3ea937768a04430a70395992b25261da589eed11,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE191nnn/GSE191168/suppl/GSE191168_SS_and_TR_pA_sites.csv.gz
+GSE191168_counts_genes.csv.gz,0e283ba287ae6111830816fa7b01ecef0da3e31ce226f79191e2b8eb0800bfa7,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE191nnn/GSE191168/suppl/GSE191168_counts_genes.csv.gz
+GSE191168_counts_pA_sites.csv.gz,bede59f8b16d5ffa7767454bb7080afb26911fe382d5e2f35e4b17b0d903072c,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE191nnn/GSE191168/suppl/GSE191168_counts_pA_sites.csv.gz
+GSE212990_SS_and_TR_genes.csv.gz,c5b978dabca8f1de5dd00f5e9af0493f3df0e47e27622b787e062d55bcd6117f,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE212nnn/GSE212990/suppl/GSE212990_SS_and_TR_genes.csv.gz
+GSE212990_SS_and_TR_pA_sites.csv.gz,faa9f3c165f6b0809794c8c3a4da2bdc21efbddd8df7b1fc3e5a2454359c0df7,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE212nnn/GSE212990/suppl/GSE212990_SS_and_TR_pA_sites.csv.gz
+GSE212990_counts_genes.csv.gz,36058592d1607b0cd3b716cce6b397d6c22c878a3e9c95678993638f05bc9987,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE212nnn/GSE212990/suppl/GSE212990_counts_genes.csv.gz
+GSE212990_counts_pA_sites.csv.gz,0c07d06dff92e3aff1e59c5a6ee5576a5e107b7b024c34ea28e99cf14fa8cf44,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE212nnn/GSE212990/suppl/GSE212990_counts_pA_sites.csv.gz
+SRP047194.recount_qc.gz,8e526b25155ec10a7c5ba150f8a9818743552e22c38980f8ad6e1a7d53b6b95f,https://recount-opendata.s3.amazonaws.com/recount3/release/human/data_sources/sra/metadata/94/SRP047194/sra.recount_qc.SRP047194.MD.gz
+SRP056822.recount_qc.gz,9da275f8fd20e024cc845283a4b078f573b6cfc4c33f1f4190a21e167a0fa217,https://recount-opendata.s3.amazonaws.com/recount3/release/human/data_sources/sra/metadata/22/SRP056822/sra.recount_qc.SRP056822.MD.gz
+SRP124299.recount_qc.gz,2ee113c3260a3185881b3a31b5e91b27cb37d8c59bca4453029721c29526ae49,https://recount-opendata.s3.amazonaws.com/recount3/release/human/data_sources/sra/metadata/99/SRP124299/sra.recount_qc.SRP124299.MD.gz

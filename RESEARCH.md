@@ -2,7 +2,7 @@
 
 [Home](README.md) · [Research map](MAP.md) · [All analyses](experiments/README.md) · [Current priorities](ROADMAP.md)
 
-This page preserves the detailed overview from the RNA start analysis. Follow the links to the underlying reports for counts, methods and qualifications.
+This page includes the RNA start analysis and the subsequent tests. Follow the links to the underlying reports for counts, methods and qualifications.
 
 **20 December 2026 · The RNA change has partial support. The function of the proposed peptide is unknown.**
 
@@ -10,7 +10,7 @@ This page preserves the detailed overview from the RNA start analysis. Follow th
 
 ## What the RNA data now show
 
-**The cell can change where it starts to copy LINC03112. We still need to find where the ribosome starts to read it.** A [new comparison of 48 FANTOM5 samples](research/synthesis/README.md) found enough data in one of four cell lines. From day 6 to day 12, the signal at the start linked to the 129 letters increased. The signal at the alternative start decreased. All three repeats showed the change. These measurements concern RNA ends. They cannot confirm a complete molecule or reproduce the earlier [3% to 79% estimate](research/longreads/report.md).
+**The RNA beginnings changed in one human series. A separate human neuron study indicates that ribosomes can start near B.** A [new comparison of 48 FANTOM5 samples](research/synthesis/README.md) found enough data in one of four cell lines. From day 6 to day 12, the signal at the start linked to the 129 letters increased. The signal at the alternative start decreased. All three repeats showed the change. These measurements concern RNA ends. They cannot confirm a complete molecule or reproduce the earlier [3% to 79% estimate](research/longreads/report.md).
 
 In [two human studies](research/synthesis/changes.csv), the median signal over the 129 letters rose about 2.2 times from neural precursors to neurons. Relative to the next 169 letters, the median changes were only 1.03 and 1.04 times. This supports a change in a larger section of RNA. The 186 runs in the analysis came from three earlier studies. They include a separate culture study in which the signal fell after day 11.
 
@@ -110,7 +110,9 @@ A is a proposed sequence of 42 amino acids. Its 129 DNA letters include the stop
 
 ## Questions from this review
 
-First check [where ribosomes start in human neurons](research/synthesis/README.md#what-could-change-our-conclusion). Check the original reads from GSE180240 for A and B separately. The [24 published tables](experiments/E057.md) lack positions. All match samples in SRP328685. The early human screen sampled parts of two zero-hour files. Verify that each start has enough data before comparing them.
+We completed the [human neuron start test](research/initiation/README.md) with six ribosome and six RNA files. The B signal passed the main rule. The reading inside the overlap depended on the sample and fragment lengths. Seek independent evidence at both starts and through the coding region. Check for a stable product separately.
+
+The [MXI1 study](research/startfactors/README.md) left a general change in cell division as an alternative. The [RNA lifetime tests](research/turnover/README.md) found more processed RNA relative to a removed region. The available tables could not measure its lifetime. The [animal tests](research/animalstarts/README.md) found developmental change in zebrafish. They also found a connection to DHRSX in one chicken RNA. These observations require direct checks in the same cell type.
 
 In parallel, look for complete RNA molecules from matched stages in additional donors. Require the beginning, all 129 letters and the join to the final section. Retain the [natural loss tests](research/copyloss/README.md) for cases with verified genotypes and outcomes. Further partner simulations have lower priority until a known interaction passes the control.
 

@@ -1,0 +1,9 @@
+study,table,rows,gene_hits,terminal_hits,locus_hits,GAPDH_rows,XG_rows
+GSE212990,SS_and_TR_genes,17226,0,,,1,1
+GSE212990,counts_genes,17226,0,,,1,1
+GSE212990,SS_and_TR_pA_sites,141950,0,0,0,17,2
+GSE212990,counts_pA_sites,207316,0,0,1,17,2
+GSE191168,SS_and_TR_genes,17226,0,,,1,1
+GSE191168,counts_genes,17226,0,,,1,1
+GSE191168,SS_and_TR_pA_sites,141950,0,0,0,17,2
+GSE191168,counts_pA_sites,207316,0,0,1,17,2

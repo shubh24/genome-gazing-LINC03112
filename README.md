@@ -16,7 +16,17 @@ One human study found two versions of the RNA message from LINC03112. One contai
 
 **The large change comes from one donor.** In [12 other donors](experiments/E014.md), neurons had more RNA over the 129 letters. They also had more RNA over the part that both versions share. Those short reads cannot tell us how much the share of complete versions changed. [See the replication tests](research/replication_summary.md).
 
-**A clue about the mechanism.** A [study of RNA beginnings](experiments/E054.md) found a shift towards the start linked to the recipe. Only one of four cell lines had enough data. We still need to learn [where the ribosome starts reading](experiments/E056.md). [The 24 public count tables](experiments/E057.md) lack the positions needed for that test.
+**A clue about the mechanism.** A [study of RNA beginnings](experiments/E054.md) found a shift towards the start linked to the recipe. Only one of four cell lines had enough data. The [human ribosome test](experiments/E058.md) examines the next step.
+
+## Four tests on 20 December 2026
+
+**Human neurons gave a signal near a second reading start.** A ribosome can start reading 106 letters before A. We call that recipe B. In the [main test](research/initiation/README.md), we counted 13 reads near B in treated samples and two in controls. The counts near A were one and zero. The treatment makes starts easier to see. An [independent calculation on the same samples](experiments/E060.md) also found a signal near B. Too few fragments told us [which recipe the ribosome continued to read](experiments/E059.md). We cannot infer which peptide the cell makes more often.
+
+| Question | New evidence |
+|---|---|
+| What could control copying? | [MXI1](hypotheses/H025.md) is a candidate. Changes in cell division could explain the association. |
+| Does RNA last longer? | [Processed RNA increased](experiments/E066.md) relative to a section that cells usually remove. We cannot separate production, processing and lifetime. |
+| Does the pattern occur in other animals? | [Zebrafish](experiments/E069.md) had RNA signal over one copy of A in 0 of 54 early samples and 18 of 20 late samples. These are whole animals. An [adult chicken brain RNA](experiments/E068.md) contains the entire recipe. |
 
 ## What does the evidence support?
 
