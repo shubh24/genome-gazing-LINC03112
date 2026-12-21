@@ -4,6 +4,10 @@
 
 [Genome Gazing conjecture 25](https://conjectures.claude.com/genome-gazing/25) asks whether a conserved sequence in LINC03112 encodes a functional small protein. This repository records independent calculations on public data. Some tests reuse the original studies. We did no laboratory experiments.
 
+## Sarcolipin control
+
+**We stopped before repeating the LINC03112 simulation.** In [eight simulations with rabbit SERCA1a](research/sarcolipin/README.md), none of four starting angles passed the [decision rule](research/sarcolipin/PLAN.md). The best sarcolipin run reproduced 7.63% of the measured contacts. We required 50% and a 10 percentage point advantage over a shuffle at three angles. A separate test started in the measured arrangement and averaged 65.20%. Keeping a supplied arrangement and recovering it from a different start are separate tests. The failure limits our method. It leaves the human SERCA2 hypothesis open.
+
 ## SERCA2 simulations
 
 **The proposed peptide had more contacts than its shuffled control at one starting angle and fewer at the other.** The difference was already present at the end of preparation. The [eight simulations](research/sercamodel/README.md) tested short segments near a proposed site. They do not establish binding or a change in calcium transport. The earlier test with fixed structures also depended on the pump structure. See [methods and checks](research/sercamodel/METHODS.md).

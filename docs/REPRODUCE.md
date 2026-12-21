@@ -147,3 +147,7 @@ The [human RNA methods](../research/ringpair/METHODS.md) include the six H9 raw 
 ## SERCA2 models
 
 Run `(cd research/sercamodel && python3 check.py)` to check the saved tables. The [simulation methods](../research/sercamodel/METHODS.md) give separate commands for the fixed structure scores, the archived trajectories and a new dynamics run. Only the latter two require the local audit archive.
+
+## Sarcolipin benchmark
+
+The [reproduction guide](../research/sarcolipin/REPRODUCE.md) covers the fixed decision rule, the eight runs, independent scoring, a second crystal structure and the additional test from the measured position. The main offline check includes all three sarcolipin table checks.

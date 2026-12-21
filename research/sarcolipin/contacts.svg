@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 498" width="900" height="498" role="img" aria-labelledby="title desc">
+<title id="title">Sarcolipin contact recovery at four starting angles</title>
+<desc id="desc">No displaced start recovered half the contacts. One additional run started at the measured position and averaged 65.2 percent.</desc>
+<rect width="900" height="498" fill="#ffffff"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="32" y="40" font-size="24" fill="#152e42" font-weight="700" text-anchor="start">How many of the 28 known contacts did the model reproduce?</text>
+<text x="32" y="69" font-size="17" fill="#657688" font-weight="400" text-anchor="start">Average during the second half of each one-nanosecond run</text>
+<rect x="32" y="92" width="17.00" height="13" rx="2" fill="#00756c"/>
+<text x="56" y="105" font-size="16" fill="#00756c" font-weight="700" text-anchor="start">Sarcolipin</text>
+<rect x="185" y="92" width="17.00" height="13" rx="2" fill="#657688"/>
+<text x="209" y="105" font-size="16" fill="#657688" font-weight="700" text-anchor="start">Shuffled sequence</text>
+<text x="484" y="105" font-size="16" fill="#884600" font-weight="700" text-anchor="middle">50% minimum</text>
+<text x="32" y="154" font-size="18" fill="#152e42" font-weight="700" text-anchor="start">0° start</text>
+<rect x="183" y="130" width="602.00" height="13" rx="2" fill="#f0f3f6"/>
+<rect x="183" y="130" width="6.32" height="13" rx="2" fill="#00756c"/>
+<text x="856" y="143" font-size="16" fill="#00756c" font-weight="700" text-anchor="end">1.1%</text>
+<rect x="183" y="150" width="602.00" height="13" rx="2" fill="#f0f3f6"/>
+<rect x="183" y="150" width="49.32" height="13" rx="2" fill="#657688"/>
+<text x="856" y="163" font-size="16" fill="#657688" font-weight="700" text-anchor="end">8.2%</text>
+<text x="32" y="212" font-size="18" fill="#152e42" font-weight="700" text-anchor="start">90° start</text>
+<rect x="183" y="188" width="602.00" height="13" rx="2" fill="#f0f3f6"/>
+<rect x="183" y="188" width="0.00" height="13" rx="2" fill="#00756c"/>
+<text x="856" y="201" font-size="16" fill="#00756c" font-weight="700" text-anchor="end">0.0%</text>
+<rect x="183" y="208" width="602.00" height="13" rx="2" fill="#f0f3f6"/>
+<rect x="183" y="208" width="0.00" height="13" rx="2" fill="#657688"/>
+<text x="856" y="221" font-size="16" fill="#657688" font-weight="700" text-anchor="end">0.0%</text>
+<text x="32" y="270" font-size="18" fill="#152e42" font-weight="700" text-anchor="start">180° start</text>
+<rect x="183" y="246" width="602.00" height="13" rx="2" fill="#f0f3f6"/>
+<rect x="183" y="246" width="38.36" height="13" rx="2" fill="#00756c"/>
+<text x="856" y="259" font-size="16" fill="#00756c" font-weight="700" text-anchor="end">6.4%</text>
+<rect x="183" y="266" width="602.00" height="13" rx="2" fill="#f0f3f6"/>
+<rect x="183" y="266" width="17.28" height="13" rx="2" fill="#657688"/>
+<text x="856" y="279" font-size="16" fill="#657688" font-weight="700" text-anchor="end">2.9%</text>
+<text x="32" y="328" font-size="18" fill="#152e42" font-weight="700" text-anchor="start">270° start</text>
+<rect x="183" y="304" width="602.00" height="13" rx="2" fill="#f0f3f6"/>
+<rect x="183" y="304" width="45.95" height="13" rx="2" fill="#00756c"/>
+<text x="856" y="317" font-size="16" fill="#00756c" font-weight="700" text-anchor="end">7.6%</text>
+<rect x="183" y="324" width="602.00" height="13" rx="2" fill="#f0f3f6"/>
+<rect x="183" y="324" width="5.90" height="13" rx="2" fill="#657688"/>
+<text x="856" y="337" font-size="16" fill="#657688" font-weight="700" text-anchor="end">1.0%</text>
+<path d="M484 114 V345" stroke="#a95715" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="32" y="363" width="825.00" height="1" rx="2" fill="#cbd5df"/>
+<text x="32" y="391" font-size="18" fill="#152e42" font-weight="700" text-anchor="start">Separate test with sarcolipin already in the measured position</text>
+<text x="32" y="426" font-size="16" fill="#7643aa" font-weight="700" text-anchor="start">Bound start</text>
+<rect x="183" y="413" width="602.00" height="13" rx="2" fill="#f0f3f6"/>
+<rect x="183" y="413" width="392.48" height="13" rx="2" fill="#7643aa"/>
+<text x="856" y="426" font-size="16" fill="#7643aa" font-weight="700" text-anchor="end">65.2%</text>
+<text x="32" y="468" font-size="16" fill="#657688" font-weight="400" text-anchor="start">The separate test measures how well the model keeps a supplied arrangement.</text>
+</g></svg>

@@ -193,3 +193,5 @@ pump=rows('brainserca/calibration')
 assert [sum(r[k]=='True' for r in pump) for k in ('passes','alternate')]==[8,9]
 print('Human brain results verified')
 subprocess.run([sys.executable,'check.py'],cwd=root/'research/sercamodel',check=True)
+for script in ('check_pairs.py','quality_check.py','check.py'):
+    subprocess.run([sys.executable,script],cwd=root/'research/sarcolipin',check=True)

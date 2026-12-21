@@ -1,0 +1,7 @@
+file,url,sha256
+opm4h1w.pdb,https://storage.googleapis.com/opm-assets/pdb/4h1w.pdb,03929d5dfba14ef2e9b167758b929aaa213b01cb52e01ff084fd4b79b5f62c7a
+4h1w.pdb,https://files.rcsb.org/download/4H1W.pdb,a8e52192fb64a917b80f766878f7a30fa60601ffb2da451af6aa6c0c45acbcec
+martini_v3.0.0.itp,https://raw.githubusercontent.com/marrink-lab/martini-forcefields/main/martini_forcefields/regular/v3.0.0/gmx_files/martini_v3.0.0.itp,0ecbf0ff334b2ec21dc5e3151aca42167b977bc2aed41eb2a44bd8c997754894
+martini_v3.0.0_ions_v1.itp,https://raw.githubusercontent.com/marrink-lab/martini-forcefields/main/martini_forcefields/regular/v3.0.0/gmx_files/martini_v3.0.0_ions_v1.itp,699aba132755b0ef13a0d7b41e6230a27777781bdc8075507413b89499c2be4f
+martini_v3.0.0_phospholipids_v1.itp,https://raw.githubusercontent.com/marrink-lab/martini-forcefields/main/martini_forcefields/regular/v3.0.0/gmx_files/martini_v3.0.0_phospholipids_v1.itp,21fb2eb6d8a1d48854d179dc71981c1210f608486efb3e6644347391ba9cf392
+martini_v3.0.0_solvents_v1.itp,https://raw.githubusercontent.com/marrink-lab/martini-forcefields/main/martini_forcefields/regular/v3.0.0/gmx_files/martini_v3.0.0_solvents_v1.itp,e6a78414b317c38a1a816eded4aee6082a5da1ed229a126359f0cc92314dcb4e
